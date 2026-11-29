@@ -6,8 +6,8 @@
   "status": "ready",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-11-27T19:08:22+08:00",
-  "source_label": "2026-11-27盘后双线全链（合同 v3.1 + V38.1，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 7 张观察卡（迈为股份/弘信电子/鼎龙股份/新易盛/宏景科技/仕佳光子，目标观察日 2026-11-30）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-11-30T02:25:06+08:00",
+  "source_label": "2026-11-27盘后双线全链（合同 v3.2 + V38.2，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 5 张观察卡（平治信息/迈为股份/弘信电子/飞凯材料/贝特利，目标观察日 2026-11-30）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-11-27",
   "run_id": "20261127-dual-v31-t1130",
   "target_trade_date": "2026-11-30",
@@ -19,57 +19,11 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "released_observation",
     "monitoring_handoff": true,
-    "qa_completed_at": "2026-11-27T19:08:22+08:00"
+    "qa_completed_at": "2026-11-30T02:25:06+08:00"
   },
   "lines": {
     "T_PULLBACK": {
       "run_id": "20261127-postmarket-v37",
-      "status": "released_observation",
-      "release_status": "released_observation",
-      "research_status": "completed",
-      "precheck_status": "passed",
-      "card_count": 3,
-      "released_count": 3,
-      "held_count": 0,
-      "withdrawn_count": 0,
-      "held_candidates": [],
-      "released_cards": [
-        {
-          "code": "300751.SZ",
-          "name": "迈为股份",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-          "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
-        },
-        {
-          "code": "300657.SZ",
-          "name": "弘信电子",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-          "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
-        },
-        {
-          "code": "300054.SZ",
-          "name": "鼎龙股份",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-          "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
-        }
-      ],
-      "qa": {
-        "path": "runtime/qa/postclose-qa-20261127-t_pullback-190815.json",
-        "bytes": 42654,
-        "sha256": "7f32c288e758c0c24356259428473d380cd80257b87d7c0ee804b9cbf1b532ac",
-        "status": "completed",
-        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
-      },
-      "reason": "本线放行 3 张观察卡，暂扣/剔除 0 张。"
-    },
-    "T_FIRST_BOARD": {
-      "run_id": "20261127-firstboard-v26",
       "status": "released_observation",
       "release_status": "released_observation",
       "research_status": "completed",
@@ -81,108 +35,356 @@
       "held_candidates": [],
       "released_cards": [
         {
-          "code": "300502.SZ",
-          "name": "新易盛",
-          "line": "T_FIRST_BOARD",
+          "code": "300571.SZ",
+          "name": "平治信息",
+          "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-          "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
+          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+          "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+          "tier_level": "T1_CORE",
+          "l0_regime": {
+            "score": 0.972,
+            "spoon": 0.972,
+            "regime": "high",
+            "canonical_regime": "OFFENSIVE_STRONG",
+            "exogenous_pulse": false,
+            "spoon_tier": "OFFENSIVE"
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "risk_badges": []
         },
         {
-          "code": "301396.SZ",
-          "name": "宏景科技",
-          "line": "T_FIRST_BOARD",
+          "code": "300751.SZ",
+          "name": "迈为股份",
+          "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-          "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
+          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+          "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+          "tier_level": "T1_CORE",
+          "l0_regime": {
+            "score": 0.972,
+            "spoon": 0.972,
+            "regime": "high",
+            "canonical_regime": "OFFENSIVE_STRONG",
+            "exogenous_pulse": false,
+            "spoon_tier": "OFFENSIVE"
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "risk_badges": []
         },
         {
-          "code": "688313.SH",
-          "name": "仕佳光子",
-          "line": "T_FIRST_BOARD",
+          "code": "300657.SZ",
+          "name": "弘信电子",
+          "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-          "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
+          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+          "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+          "tier_level": "T1_CORE",
+          "l0_regime": {
+            "score": 0.972,
+            "spoon": 0.972,
+            "regime": "high",
+            "canonical_regime": "OFFENSIVE_STRONG",
+            "exogenous_pulse": false,
+            "spoon_tier": "OFFENSIVE"
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "risk_badges": []
         },
         {
-          "code": "300085.SZ",
-          "name": "银之杰",
-          "line": "T_FIRST_BOARD",
+          "code": "300398.SZ",
+          "name": "飞凯材料",
+          "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-          "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
+          "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+          "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+          "tier_level": "T1_CORE",
+          "l0_regime": {
+            "score": 0.972,
+            "spoon": 0.972,
+            "regime": "high",
+            "canonical_regime": "OFFENSIVE_STRONG",
+            "exogenous_pulse": false,
+            "spoon_tier": "OFFENSIVE"
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "risk_badges": []
         }
       ],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261127-t_first_board-190254.json",
-        "bytes": 22199,
-        "sha256": "82ca7287b9d63a63f045ad66726d152205cff4a6ae1c69080f20bcb69f4e1efc",
+        "path": "runtime/qa/postclose-qa-20261127-t_pullback-022454.json",
+        "bytes": 46917,
+        "sha256": "c1d788753c7cc605998bd676e9ad208acfab3a64ff078598b2a52bf5f5070d8c",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
       "reason": "本线放行 4 张观察卡，暂扣/剔除 0 张。"
+    },
+    "T_FIRST_BOARD": {
+      "run_id": "20261127-firstboard-v383",
+      "status": "released_observation",
+      "release_status": "released_observation",
+      "research_status": "completed",
+      "precheck_status": "passed",
+      "card_count": 3,
+      "released_count": 1,
+      "held_count": 2,
+      "withdrawn_count": 0,
+      "held_candidates": [
+        {
+          "code": "301282.SZ",
+          "name": "金禄电子",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-11-30",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-11-30T09:30:00+08:00",
+          "reason": "seat字段全缺失（f1/inst_buy/inst_sell/inst_net均为null），lhb_bonus=0.0，seal_quality=0.0，无法核验买卖席位轧差与封板质量；决策以\"18.07%涨停封板\"表述，但pack中micro.first_seal=null、seal_quality=0.0，未提供封板证据，属口径不实。",
+          "signal_boundary": "not_a_trading_signal"
+        },
+        {
+          "code": "002771.SZ",
+          "name": "真视通",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-11-30",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-11-30T09:30:00+08:00",
+          "reason": "seat_intel.tags含TOXIC_LASA，quant_t0_share=0.172，alliance.detected=true且co_lift_max=4.44，触及毒性席位/出货陷阱红线；决策以\"close_to_high=1.0收盘封死涨停\"表述，但price_flow.pct=7.65远低于涨停，属口径篡改。inst_buy=0.0无机构支撑，lhb_bonus=1.05远低于贝特利。",
+          "signal_boundary": "not_a_trading_signal"
+        }
+      ],
+      "released_cards": [
+        {
+          "code": "301697.SZ",
+          "name": "贝特利",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "card": "runtime/runs/20261127-firstboard-v383/research_cards_20261130.json",
+          "card_sha256": "566bf8b8661574aacd3a87fda3b63f727c56d9c510cd65a490ed6a450032a728",
+          "tier_level": "T3_DEFENSIVE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "l2_t1_pending": false,
+          "seat_intel": {
+            "tags": [
+              "INST_NORTHBOUND"
+            ],
+            "quant_t0_share": 0.0,
+            "alliance": null,
+            "toxic": false
+          },
+          "l2_mother": null,
+          "risk_badges": []
+        }
+      ],
+      "qa": {
+        "path": "runtime/qa/postclose-qa-20261127-t_first_board-022200.json",
+        "bytes": 19209,
+        "sha256": "8f254cfd1540b1d8886cf873bd635dc3172d8818a16c5f033907b669ee9962d0",
+        "status": "completed",
+        "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+      },
+      "reason": "本线放行 1 张观察卡，暂扣/剔除 2 张。"
     }
   },
-  "released_count": 7,
+  "released_count": 5,
   "released_cards": [
+    {
+      "code": "300571.SZ",
+      "name": "平治信息",
+      "line": "T_PULLBACK",
+      "status": "released_observation",
+      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+      "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": []
+    },
     {
       "code": "300751.SZ",
       "name": "迈为股份",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-      "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
+      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+      "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": []
     },
     {
       "code": "300657.SZ",
       "name": "弘信电子",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-      "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
+      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+      "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": []
     },
     {
-      "code": "300054.SZ",
-      "name": "鼎龙股份",
+      "code": "300398.SZ",
+      "name": "飞凯材料",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_190822.json",
-      "card_sha256": "17f0a2e417736f05fd01f96517ff542fab88b98ffbecb34803a3f03f62c94435"
+      "card": "runtime/runs/20261127-postmarket-v37/research_cards_20261130_022506.json",
+      "card_sha256": "38087c255fef67e9ab3056a0077327938c89644ca2706cbe73bb48afd53994c2",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": []
     },
     {
-      "code": "300502.SZ",
-      "name": "新易盛",
+      "code": "301697.SZ",
+      "name": "贝特利",
       "line": "T_FIRST_BOARD",
       "status": "released_observation",
-      "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-      "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
-    },
-    {
-      "code": "301396.SZ",
-      "name": "宏景科技",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-      "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
-    },
-    {
-      "code": "688313.SH",
-      "name": "仕佳光子",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-      "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
-    },
-    {
-      "code": "300085.SZ",
-      "name": "银之杰",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/20261127-firstboard-v26/research_cards_20261130_190304.json",
-      "card_sha256": "2ebe78616ba34f65584db660869383ba97f038aa3d03ab28ac5e45a5e819adec"
+      "card": "runtime/runs/20261127-firstboard-v383/research_cards_20261130.json",
+      "card_sha256": "566bf8b8661574aacd3a87fda3b63f727c56d9c510cd65a490ed6a450032a728",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "seat_intel": {
+        "tags": [
+          "INST_NORTHBOUND"
+        ],
+        "quant_t0_share": 0.0,
+        "alliance": null,
+        "toxic": false
+      },
+      "l2_mother": null,
+      "risk_badges": []
     }
   ],
   "stocks": [
+    {
+      "code": "300571.SZ",
+      "name": "平治信息",
+      "phase": "T-1_POSTMARKET",
+      "line": "T_PULLBACK",
+      "research_line": "T_PULLBACK",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 24.42,
+      "change_pct": 17.91,
+      "turnover_yi": 3.2361,
+      "turnover_rate": 12.28,
+      "vwap": 22.79,
+      "vwap_deviation_pct": 7.15,
+      "source_data_at": "2026-11-27T15:00:00+08:00",
+      "observed_at": "2026-11-30T02:25:06+08:00",
+      "target_trade_date": "2026-11-30",
+      "seed_trade_date": "2026-11-27",
+      "benchmark": {
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0（满分，收盘资金结构最优）、er_t1=9.53（Track B 12只中最高）、amt_r=1.38、vol_r=1.37、pos_share=0.857、net_wan=9485.11万、tail_wan=365.55万。横向对比Track B其他T1_CORE：er_t1 9.53显著高于300751.SZ的7.93、300657.SZ的7.55、300398.SZ的6.97；虽net",
+        "target_open_pct": [
+          2.0,
+          8.0
+        ],
+        "min_turnover_yi": 0.5
+      },
+      "original_conditions": {
+        "trade_date": "2026-11-30",
+        "deadline_at": "2026-11-30T09:30:00+08:00",
+        "support_conditions": [
+          "2026-11-30 09:25集合竞价涨幅落在+2.0%至+8.0%区间且竞价成交额≥5000万元",
+          "盘中分时站稳VWAP 22.79元且未跌破T-1收盘价24.42*0.98=23.93元关键支撑位"
+        ],
+        "invalidation_conditions": [
+          "2026-11-30 09:25集合竞价跌幅<-3.0%或高开>+10.0%且无量一字",
+          "盘中放量（>1.5倍均量）跌破VWAP 22.79元或跌破前日低点"
+        ],
+        "on_reliable_invalidation": "T+1日（2026-12-01）若实际成交价<2026-11-30开盘价*0.97触发退出风险观察，或14:55分时跌破当日VWAP且无反弹动能则进入退出观察锚点"
+      },
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0（满分，收盘资金结构最优）、er_t1=9.53（Track B 12只中最高）、amt_r=1.38、vol_r=1.37、pos_share=0.857、net_wan=9485.11万、tail_wan=365.55万。横向对比Track B其他T1_CORE：er_t1 9.53显著高于300751.SZ的7.93、300657.SZ的7.55、300398.SZ的6.97；虽net_wan绝对值低于300751（37507.76万）与300657（33085.01万），但资金效率（er_t1）与收盘质量（ccfs）双满分，在分歧承接通道中胜出。 | T-1日放量大涨17.91%（close 24.42 > vwap 22.79）后，主力资金分歧承接良好（ccfs=1.0），尾盘仍有365.55万净流入未出货，T日（2026-11-30）可能延续强势或高位缩量震荡蓄势，等待二次启动。",
+      "risk_reason": "net_wan=9485.11万在Track B中绝对规模偏小（排名靠后），tail_wan仅365.55万显示尾盘承接力度一般；T-2日net_wan=1006.44万，资金持续性待观察；未查2026-11-27当日逐笔大单分布（受>2交易日逐笔禁令限制），盘口微观结构存在gap。",
+      "qa_verdict": "accepted",
+      "qa_reason": "数据与pack一致，er_t1 Track B最高，ccfs满分；竞价/VWAP/14:55锚点完整，无红线，通过。",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_PULLBACK",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "2026-11-30 09:25集合竞价涨幅落在+2.0%至+8.0%区间且竞价成交额≥5000万元; 盘中分时站稳VWAP 22.79元且未跌破T-1收盘价24.42*0.98=23.93元关键支撑位",
+      "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
+      "exit_rule_T1": "T+1日（2026-12-01）若实际成交价<2026-11-30开盘价*0.97触发退出风险观察，或14:55分时跌破当日VWAP且无反弹动能则进入退出观察锚点",
+      "origin_batch_id": "20261127-dual-v31-t1130",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "300751.SZ",
       "name": "迈为股份",
@@ -191,6 +393,19 @@
       "research_line": "T_PULLBACK",
       "status": "released_observation",
       "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
       "price": 124.2,
       "change_pct": 18.91,
       "turnover_yi": 13.5853,
@@ -198,34 +413,34 @@
       "vwap": 114.72,
       "vwap_deviation_pct": 8.26,
       "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
+      "observed_at": "2026-11-30T02:25:06+08:00",
       "target_trade_date": "2026-11-30",
       "seed_trade_date": "2026-11-27",
       "benchmark": {
-        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=7.93（Track B内第2高，仅次于300571.SZ的9.53），net_wan=37507.76万（Track B内第3高），tail_wan=2853.26万为正且显著，amt_r=1.33，vol_r=1.28，pos_share=0.833。横向对比同通道落选标的300475.SZ（net_wan虽高64602.28万但tail_wan=-201.85万为",
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0、er_t1=7.93（Track B第二）、net_wan=37507.76万（大资金）、tail_wan=2853.26万（尾盘强承接）、amt_r=1.33、vol_r=1.28、pos_share=0.833。横向对比Track B：资金规模net_wan显著高于300571.SZ（9485.11万），tail_wan 2853.26万远高于300571的365.55万，显示大资金尾",
         "target_open_pct": [
           3.0,
-          9.5
+          7.0
         ],
-        "min_turnover_yi": 0.3
+        "min_turnover_yi": 1.0
       },
       "original_conditions": {
         "trade_date": "2026-11-30",
         "deadline_at": "2026-11-30T09:30:00+08:00",
         "support_conditions": [
-          "2026-11-30 09:25集合竞价高开≥3%（即≥128.0元，基于close=124.2元）且竞价成交额≥3000万元（基于T-1净流入37507.76万的合理比例推演）",
-          "盘中分时站稳VWAP 114.72元或回踩不破关键支撑位121.7元（close*0.98）"
+          "2026-11-30 09:25集合竞价涨幅+3.0%至+7.0%且竞价成交额≥1.0亿元",
+          "盘中分时站稳VWAP 114.72元且回踩不破T-1最低价区间"
         ],
         "invalidation_conditions": [
-          "2026-11-30 09:25集合竞价低开跌破-1%（即<123.0元）或竞价成交额<1000万元触发失效",
-          "盘中放量跌破VWAP 114.72元或跌破前日低点（未提供具体数值，以VWAP为锚点）的具体失效条件"
+          "2026-11-30 09:25集合竞价跌幅<-2.0%或高开>+9.0%无量秒板",
+          "盘中跌破VWAP 114.72元且伴随放量下杀（>2倍均量）"
         ],
-        "on_reliable_invalidation": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时无动能（涨幅<1%且量能较前日萎缩>30%）退出观察"
+        "on_reliable_invalidation": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日分时均价线且尾盘无承接"
       },
-      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=7.93（Track B内第2高，仅次于300571.SZ的9.53），net_wan=37507.76万（Track B内第3高），tail_wan=2853.26万为正且显著，amt_r=1.33，vol_r=1.28，pos_share=0.833。横向对比同通道落选标的300475.SZ（net_wan虽高64602.28万但tail_wan=-201.85万为负，资金承接不稳）及300398.SZ（er_t1=6.97<7.93，net_wan=34547.98万<37507.76万，pos_share=0.686<0.833），本股在分歧承接质量（ccfs满分）与尾盘资金留存（tail_wan>0）上显著更优。 | 多日分歧放量（vol_r=1.28，amt_r=1.33）伴随高位资金承接（er_t1=7.93），呈现主力洗盘后承接的量价结构；T-1日净流入37507.76万且尾盘追加2853.26万，显示资金未在尾盘出逃，具备持续性资金承接基础。",
-      "risk_reason": "最大反证为T-2日净流出-7215.91万（t3_t1显示），显示前序交易日资金曾有撤离；未查范围：缺乏当日逐笔大单明细（l2_days=3但具体tick数据未提供，标记为unverifiable），无法核验早盘是否存在秒板及连续竞价净买细节；source_data_at与observed_at分离，逐笔时效性存疑。",
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0、er_t1=7.93（Track B第二）、net_wan=37507.76万（大资金）、tail_wan=2853.26万（尾盘强承接）、amt_r=1.33、vol_r=1.28、pos_share=0.833。横向对比Track B：资金规模net_wan显著高于300571.SZ（9485.11万），tail_wan 2853.26万远高于300571的365.55万，显示大资金尾盘未撤；er_t1虽低于300571的9.53但仍处于高位，综合资金体量与承接质量排名第二。 | T-1日大涨18.91%（close 124.2 > vwap 114.72）伴随3.75亿净流入与2853万尾盘加仓，显示机构资金分歧后强承接，T日可能高开后震荡整固，伺机再攻。",
+      "risk_reason": "T-2日net_wan=-7215.91万（前日净流出），资金流向波动大；amt_r=1.33低于300657.SZ的1.79，放量强度略逊；未查当日逐笔主力大单具体分布（gap）。",
       "qa_verdict": "accepted",
-      "qa_reason": "实测值核对无误，ccfs=1.0、er_t1=7.93、net_wan=37507.76、tail_wan=2853.26均属实；横向对比实质；09:25/VWAP/T+1锚点可量化，无编造。",
+      "qa_reason": "数据一致，net_wan和tail_wan大资金承接，er_t1第二；观察锚点完整，无红线，通过。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -239,9 +454,9 @@
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "2026-11-30 09:25集合竞价高开≥3%（即≥128.0元，基于close=124.2元）且竞价成交额≥3000万元（基于T-1净流入37507.76万的合理比例推演）; 盘中分时站稳VWAP 114.72元或回踩不破关键支撑位121.7元（close*0.98）",
+      "auction_reason": "2026-11-30 09:25集合竞价涨幅+3.0%至+7.0%且竞价成交额≥1.0亿元; 盘中分时站稳VWAP 114.72元且回踩不破T-1最低价区间",
       "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时无动能（涨幅<1%且量能较前日萎缩>30%）退出观察",
+      "exit_rule_T1": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日分时均价线且尾盘无承接",
       "origin_batch_id": "20261127-dual-v31-t1130",
       "events": [],
       "points": [],
@@ -255,6 +470,19 @@
       "research_line": "T_PULLBACK",
       "status": "released_observation",
       "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
       "price": 29.35,
       "change_pct": 18.83,
       "turnover_yi": 10.5708,
@@ -262,34 +490,34 @@
       "vwap": 27.28,
       "vwap_deviation_pct": 7.59,
       "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
+      "observed_at": "2026-11-30T02:25:06+08:00",
       "target_trade_date": "2026-11-30",
       "seed_trade_date": "2026-11-27",
       "benchmark": {
-        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=7.55（Track B内第3高），net_wan=33085.01万（Track B内第4高），tail_wan=2551.95万为正，amt_r=1.79（Track B内最高之一），vol_r=1.8（Track B内最高），pos_share=0.84。横向对比同通道300618.SZ（amt_r=2.06虽更高但er_t1=5.97<7.55，net_wan=",
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测amt_r=1.79与vol_r=1.8均为Track B最高（放量最猛）、ccfs=1.0、er_t1=7.55、net_wan=33085.01万、tail_wan=2551.95万、pos_share=0.84。横向对比Track B：量能指标amt_r/vol_r显著领先300571（1.38/1.37）与300751（1.33/1.28），显示爆发力最强；er_t1 7.55仅次于300571与3",
         "target_open_pct": [
-          2.5,
-          9.5
+          2.0,
+          6.0
         ],
-        "min_turnover_yi": 0.25
+        "min_turnover_yi": 0.8
       },
       "original_conditions": {
         "trade_date": "2026-11-30",
         "deadline_at": "2026-11-30T09:30:00+08:00",
         "support_conditions": [
-          "2026-11-30 09:25集合竞价高开≥2.5%（即≥30.1元，基于close=29.35元）且竞价成交额≥2500万元",
-          "盘中分时站稳VWAP 27.28元或回踩不破28.8元（close*0.98）"
+          "2026-11-30 09:25集合竞价涨幅+2.0%至+6.0%且竞价成交额≥8000万元",
+          "盘中分时站稳VWAP 27.28元且量能维持在均量1.2倍以上"
         ],
         "invalidation_conditions": [
-          "2026-11-30 09:25集合竞价低开跌破-0.5%（即<29.2元）或竞价成交额<800万元触发失效",
-          "盘中放量跌破VWAP 27.28元或跌破前日低点（以VWAP为准）"
+          "2026-11-30 09:25集合竞价跌幅<-2.5%或高开>+9.5%秒板后无量",
+          "盘中跌破VWAP 27.28元且放量>2倍均量下杀"
         ],
-        "on_reliable_invalidation": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时涨幅<0.5%且量能萎缩退出观察"
+        "on_reliable_invalidation": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日VWAP且无反弹"
       },
-      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=7.55（Track B内第3高），net_wan=33085.01万（Track B内第4高），tail_wan=2551.95万为正，amt_r=1.79（Track B内最高之一），vol_r=1.8（Track B内最高），pos_share=0.84。横向对比同通道300618.SZ（amt_r=2.06虽更高但er_t1=5.97<7.55，net_wan=14274.19万<33085.01万，tail_wan=730.92万<2551.95万），本股在资金效率（er_t1）与净流规模、尾盘承接上全面占优。 | 高量分歧（vol_r=1.8，amt_r=1.79）伴随强资金承接（er_t1=7.55），T-1日净流入33085.01万且尾盘追加2551.95万，显示主力在放量分歧中持续吸筹，具备趋势延续的资金基础。",
-      "risk_reason": "最大反证为T-2日净流出-3563.2万、T-3日净流出-14848.98万（t3_t1显示），显示近三日资金波动较大，存在反复洗盘；未查范围：缺乏当日逐笔净流明细（l2_days=3但tick级数据gap），无法确认盘中是否有大单对倒出货。",
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测amt_r=1.79与vol_r=1.8均为Track B最高（放量最猛）、ccfs=1.0、er_t1=7.55、net_wan=33085.01万、tail_wan=2551.95万、pos_share=0.84。横向对比Track B：量能指标amt_r/vol_r显著领先300571（1.38/1.37）与300751（1.33/1.28），显示爆发力最强；er_t1 7.55仅次于300571与300751，资金承接扎实。 | T-1日放量大阳18.83%（close 29.35 > vwap 27.28），量能爆发（vol_r=1.8）伴随3.3亿净流入，显示游资或机构集中攻击，T日可能惯性冲高或高位换手后延续。",
+      "risk_reason": "T-2日net_wan=-3563.2万、T-3日net_wan=-14848.98万，近三日资金流向波动剧烈，存在洗盘嫌疑；pct=18.83%接近涨停，追高风险较高（虽L0为OFFENSIVE_STRONG非弱市）；未查当日分时波形细节（禁用单日振幅冒充V22）。",
       "qa_verdict": "accepted",
-      "qa_reason": "实测值核对基本无误，但决策依据称net_wan第4高、vol_r最高与pack不符（实为第5高、第2高），属表述瑕疵非编造；竞价与退出锚点可量化。",
+      "qa_reason": "数据一致，amt_r/vol_r Track B最高，量能爆发；竞价/VWAP/14:55锚点完整，无红线，通过。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -303,101 +531,50 @@
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "2026-11-30 09:25集合竞价高开≥2.5%（即≥30.1元，基于close=29.35元）且竞价成交额≥2500万元; 盘中分时站稳VWAP 27.28元或回踩不破28.8元（close*0.98）",
+      "auction_reason": "2026-11-30 09:25集合竞价涨幅+2.0%至+6.0%且竞价成交额≥8000万元; 盘中分时站稳VWAP 27.28元且量能维持在均量1.2倍以上",
       "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时涨幅<0.5%且量能萎缩退出观察",
+      "exit_rule_T1": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日VWAP且无反弹",
       "origin_batch_id": "20261127-dual-v31-t1130",
       "events": [],
       "points": [],
       "gaps": []
     },
     {
-      "code": "300054.SZ",
-      "name": "鼎龙股份",
+      "code": "300398.SZ",
+      "name": "飞凯材料",
       "phase": "T-1_POSTMARKET",
       "line": "T_PULLBACK",
       "research_line": "T_PULLBACK",
       "status": "released_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 62.05,
-      "change_pct": 18.87,
-      "turnover_yi": 20.7558,
-      "turnover_rate": 4.81,
-      "vwap": 57.94,
-      "vwap_deviation_pct": 7.09,
+      "tier_level": "T1_CORE",
+      "l0_regime": {
+        "score": 0.972,
+        "spoon": 0.972,
+        "regime": "high",
+        "canonical_regime": "OFFENSIVE_STRONG",
+        "exogenous_pulse": false,
+        "spoon_tier": "OFFENSIVE"
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 29.41,
+      "change_pct": 19.12,
+      "turnover_yi": 11.774,
+      "turnover_rate": 7.59,
+      "vwap": 27.28,
+      "vwap_deviation_pct": 7.81,
       "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
+      "observed_at": "2026-11-30T02:25:06+08:00",
       "target_trade_date": "2026-11-30",
       "seed_trade_date": "2026-11-27",
       "benchmark": {
-        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=5.42，net_wan=48951.54万（Track B内第2高），tail_wan=4999.39万（Track B内最高），amt_r=1.69，vol_r=1.65，pos_share=0.644。同板块BK1137横向对比：300706.SZ（net_wan=16819.43万，tail_wan=4506.71万，er_t1=6.5）和300236.SZ（n",
-        "target_open_pct": [
-          2.0,
-          9.5
-        ],
-        "min_turnover_yi": 0.4
-      },
-      "original_conditions": {
-        "trade_date": "2026-11-30",
-        "deadline_at": "2026-11-30T09:30:00+08:00",
-        "support_conditions": [
-          "2026-11-30 09:25集合竞价高开≥2%（即≥63.3元，基于close=62.05元）且竞价成交额≥4000万元（基于net_wan规模）",
-          "盘中分时站稳VWAP 57.94元或回踩不破60.8元（close*0.98）"
-        ],
-        "invalidation_conditions": [
-          "2026-11-30 09:25集合竞价低开跌破-1%（即<61.4元）或竞价成交额<1500万元触发失效",
-          "盘中放量跌破VWAP 57.94元或跌破前日低点（以VWAP为准）"
-        ],
-        "on_reliable_invalidation": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时无动能退出观察"
-      },
-      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.1实测ccfs=1.0（满分），er_t1=5.42，net_wan=48951.54万（Track B内第2高），tail_wan=4999.39万（Track B内最高），amt_r=1.69，vol_r=1.65，pos_share=0.644。同板块BK1137横向对比：300706.SZ（net_wan=16819.43万，tail_wan=4506.71万，er_t1=6.5）和300236.SZ（net_wan=24729.01万，tail_wan=1145.12万，er_t1=6.0），本股net_wan和tail_wan均为同板块最高，资金承接规模显著优于同板块落选标的，虽er_t1略低但ccfs满分且资金体量最大。 | 板块内资金集中流入（net_wan=48951.54万为BK1137板块最高），尾盘强力承接（tail_wan=4999.39万），显示主力在分歧中完成筹码收集，具备板块领涨的资金基础。",
-      "risk_reason": "最大反证为T-3日净流出-9444.88万（t3_t1显示），显示前期资金曾大幅撤离；pos_share=0.644低于300751.SZ的0.833，筹码集中度相对较低；未查范围：缺乏逐笔大单数据（gap），无法核验尾盘4999.39万是否为对倒拉升。",
-      "qa_verdict": "accepted",
-      "qa_reason": "实测值核对无误，net_wan第2高、tail_wan最高属实；同板块比较实质；09:25/VWAP/T+1锚点可量化，无出货红线。",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-11-30 09:25集合竞价高开≥2%（即≥63.3元，基于close=62.05元）且竞价成交额≥4000万元（基于net_wan规模）; 盘中分时站稳VWAP 57.94元或回踩不破60.8元（close*0.98）",
-      "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "2026-12-01（T+1）若实际成交价严格低于2026-11-30开盘价*0.97触发退出风险观察，或14:55分时无动能退出观察",
-      "origin_batch_id": "20261127-dual-v31-t1130",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "300502.SZ",
-      "name": "新易盛",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "price": 226.84,
-      "change_pct": 20.0,
-      "turnover_yi": 269.2448,
-      "turnover_rate": 10.39,
-      "vwap": 206.45,
-      "vwap_deviation_pct": 9.88,
-      "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
-      "target_trade_date": "2026-11-30",
-      "seed_trade_date": "2026-11-27",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] V38.1实测：rank=1，active_net_wan=363026.84（池内最大，为rank2宏景科技75181.51的4.8倍），order_yi=2.029亿，seal_turn_pct=0.8%（低换手强封），vwap_support=18.0，lhb_bonus=8.0，close=226.84/vwap=206.45（收盘价高于VWAP 9.9%）。横向对比同桶rank6银之杰active_net虽达131321.32但lh",
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0、er_t1=6.97、net_wan=34547.98万、tail_wan=1425.44万、amt_r=1.54、vol_r=1.51、pos_share=0.686。横向对比同板块BK1136落选标的300709.SZ（精研科技）：er_t1 6.97 > 4.71，net_wan 34547.98万 > 12278.35万，ccfs 1.0 > 0.991，全面碾压；对比Track ",
         "target_open_pct": [
           3.0,
-          9.5
+          8.0
         ],
         "min_turnover_yi": 0.6
       },
@@ -405,19 +582,19 @@
         "trade_date": "2026-11-30",
         "deadline_at": "2026-11-30T09:30:00+08:00",
         "support_conditions": [
-          "09:25竞价涨幅≥3%（即≥233.62元）且竞价金额≥6000万元（约前日封单2.029亿的30%）视为强承接",
-          "盘中价格站稳VWAP 206.45元上方，或回踩不破开盘价且成交量较前日萎缩<20%"
+          "2026-11-30 09:25集合竞价涨幅+3.0%至+8.0%且竞价成交额≥6000万元",
+          "盘中分时站稳VWAP 27.28元且不跌破T-1开盘价区间"
         ],
         "invalidation_conditions": [
-          "09:25竞价涨幅≤-1%（即≤224.57元）或竞价金额<2000万元视为弱开失效",
-          "盘中跌破VWAP 206.45元且放量，或跌破前日收盘226.84元-3%=219.84元关键位"
+          "2026-11-30 09:25集合竞价跌幅<-3.0%或高开>+10.0%",
+          "盘中跌破VWAP 27.28元且板块BK1136整体走弱（对比300709.SZ同步下跌）"
         ],
-        "on_reliable_invalidation": "2026-12-01（T+1）开盘价若低于2026-11-30开盘价*0.97触发观察退出，或14:55仍无量拉升（涨幅<2%）视为无动能退出观察"
+        "on_reliable_invalidation": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日VWAP且板块跟风股全面溃败"
       },
-      "hypothesis": "[B_STRONG_TREND] V38.1实测：rank=1，active_net_wan=363026.84（池内最大，为rank2宏景科技75181.51的4.8倍），order_yi=2.029亿，seal_turn_pct=0.8%（低换手强封），vwap_support=18.0，lhb_bonus=8.0，close=226.84/vwap=206.45（收盘价高于VWAP 9.9%）。横向对比同桶rank6银之杰active_net虽达131321.32但lhb_bonus=0.0，本标的lhb_bonus=8.0叠加最大净流入，资金承接与龙虎榜加持双重验证，显著胜出。 | B_STRONG_TREND桶rank=1，处于首板强势梯队顶端；sector_ladder因子=0.0（首板无历史梯队），但pre_rank_score=61.0为池内最高，相对同桶rank2-11标的具备绝对身位优势。",
-      "risk_reason": "最大反证：turnover_pct=10.39%相对688313.SH的7.44%偏高，若次日高开缩量可能承接不足；未查范围：lhb_net_wan为null，龙虎榜净买入具体席位未映射（seat_tag=unmapped），无法验证买方身份；first_seal/last_seal均为null，首封具体时间点缺失，无法计算封板时长。",
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.2实测ccfs=1.0、er_t1=6.97、net_wan=34547.98万、tail_wan=1425.44万、amt_r=1.54、vol_r=1.51、pos_share=0.686。横向对比同板块BK1136落选标的300709.SZ（精研科技）：er_t1 6.97 > 4.71，net_wan 34547.98万 > 12278.35万，ccfs 1.0 > 0.991，全面碾压；对比Track B整体，er_t1排名第四，资金规模与效率均衡。 | T-1日大涨19.12%（close 29.41 > vwap 27.28），同板块内资金承接最强（对比300709.SZ），3.45亿净流入显示板块龙头地位稳固，T日可能领涨板块延续。",
+      "risk_reason": "pos_share=0.686低于其他T1_CORE标的（0.83-0.86），显示筹码集中度略低；T-3日net_wan=-7178.42万，历史资金流向有反复；未查当日逐笔主力动向（gap）。",
       "qa_verdict": "accepted",
-      "qa_reason": "实测无误，active_net池内最大，order_yi 2.03亿，seal_turn 0.8%，close>vwap。竞价盘中T+1锚点完整，通过。",
+      "qa_reason": "数据一致，pos_share偏低但net_wan/er_t1中上且碾压同板块300709；观察锚点完整，无红线，通过。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -426,103 +603,52 @@
       "observation_eligible": true,
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
+      "auction_badge": "T-1_T_PULLBACK",
       "auction_confirmed": false,
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "09:25竞价涨幅≥3%（即≥233.62元）且竞价金额≥6000万元（约前日封单2.029亿的30%）视为强承接; 盘中价格站稳VWAP 206.45元上方，或回踩不破开盘价且成交量较前日萎缩<20%",
+      "auction_reason": "2026-11-30 09:25集合竞价涨幅+3.0%至+8.0%且竞价成交额≥6000万元; 盘中分时站稳VWAP 27.28元且不跌破T-1开盘价区间",
       "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "2026-12-01（T+1）开盘价若低于2026-11-30开盘价*0.97触发观察退出，或14:55仍无量拉升（涨幅<2%）视为无动能退出观察",
+      "exit_rule_T1": "T+1日（2026-12-01）收盘价<2026-11-30开盘价*0.97触发退出观察，或14:55跌破当日VWAP且板块跟风股全面溃败",
       "origin_batch_id": "20261127-dual-v31-t1130",
       "events": [],
       "points": [],
       "gaps": []
     },
     {
-      "code": "301396.SZ",
-      "name": "宏景科技",
+      "code": "301697.SZ",
+      "name": "贝特利",
       "phase": "T_FIRST_BOARD",
       "line": "T_FIRST_BOARD",
       "research_line": "T_FIRST_BOARD",
       "status": "released_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 115.45,
-      "change_pct": 20.0,
-      "turnover_yi": 30.7845,
-      "turnover_rate": 20.42,
-      "vwap": 106.54,
-      "vwap_deviation_pct": 8.36,
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "seat_intel": {
+        "tags": [
+          "INST_NORTHBOUND"
+        ],
+        "quant_t0_share": 0.0,
+        "alliance": null,
+        "toxic": false
+      },
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 28.19,
+      "change_pct": 8.63,
+      "turnover_yi": 5.1879,
+      "turnover_rate": 44.28,
+      "vwap": 26.63,
+      "vwap_deviation_pct": 5.86,
       "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
+      "observed_at": "2026-11-30T02:25:06+08:00",
       "target_trade_date": "2026-11-30",
       "seed_trade_date": "2026-11-27",
       "benchmark": {
-        "desc": "[B_STRONG_TREND] V38.1实测：rank=2，active_net_wan=75181.51（池内第二），lhb_bonus=8.0（与新易盛并列最高），vwap_support=18.0，close=115.45/vwap=106.54（高于VWAP 8.4%），order_yi=0.393亿。横向对比同桶rank3仕佳光子active_net仅52589.32且order_yi=0.017亿，本标的净流入高43%，封单金额高23倍，资金承接更强；对比C桶",
-        "target_open_pct": [
-          2.5,
-          9.5
-        ],
-        "min_turnover_yi": 0.12
-      },
-      "original_conditions": {
-        "trade_date": "2026-11-30",
-        "deadline_at": "2026-11-30T09:30:00+08:00",
-        "support_conditions": [
-          "09:25竞价涨幅≥2.5%（即≥118.34元）且竞价金额≥1200万元（约前日封单0.393亿的30%）",
-          "盘中站稳VWAP 106.54元，或回踩106.54-108.00区间获得支撑且缩量"
-        ],
-        "invalidation_conditions": [
-          "09:25竞价涨幅≤-1.5%（即≤113.71元）或平开以下且无量",
-          "跌破VWAP 106.54元且放量，或跌破前日收盘115.45元-3%=111.99元"
-        ],
-        "on_reliable_invalidation": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<1.5%无动能退出观察"
-      },
-      "hypothesis": "[B_STRONG_TREND] V38.1实测：rank=2，active_net_wan=75181.51（池内第二），lhb_bonus=8.0（与新易盛并列最高），vwap_support=18.0，close=115.45/vwap=106.54（高于VWAP 8.4%），order_yi=0.393亿。横向对比同桶rank3仕佳光子active_net仅52589.32且order_yi=0.017亿，本标的净流入高43%，封单金额高23倍，资金承接更强；对比C桶301697.SZ active_net仅297.15万，差异显著。 | B_STRONG_TREND桶rank=2，pre_rank_score=61.0与新易盛并列池内最高，处于首板梯队第二位，仅次于300502.SZ。",
-      "risk_reason": "最大反证：turnover_pct=20.42%为B桶前3中最高，换手偏大可能意味着部分筹码松动；未查范围：lhb_net_wan=null，seat_tag=unmapped，龙虎榜净买入细节缺失；first_seal/last_seal=null，首封时间未知。",
-      "qa_verdict": "accepted",
-      "qa_reason": "实测无误，active_net 7.5亿，order_yi 0.39亿，seal_turn 1.3%，close>vwap。turnover偏高但资金承接强，锚点完整，通过。",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "09:25竞价涨幅≥2.5%（即≥118.34元）且竞价金额≥1200万元（约前日封单0.393亿的30%）; 盘中站稳VWAP 106.54元，或回踩106.54-108.00区间获得支撑且缩量",
-      "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<1.5%无动能退出观察",
-      "origin_batch_id": "20261127-dual-v31-t1130",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "688313.SH",
-      "name": "仕佳光子",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "price": 87.22,
-      "change_pct": 20.01,
-      "turnover_yi": 27.001,
-      "turnover_rate": 7.44,
-      "vwap": 80.34,
-      "vwap_deviation_pct": 8.56,
-      "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
-      "target_trade_date": "2026-11-30",
-      "seed_trade_date": "2026-11-27",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] V38.1实测：rank=3，active_net_wan=52589.32，lhb_bonus=8.0，vwap_support=18.0，seal_turn_pct=0.1%（池内最低，筹码极度锁定），turnover_pct=7.44%（B桶最低），close=87.22/vwap=80.34（高于VWAP 8.6%）。横向对比同桶rank4钶锐锶turnover=39.36%且seal_turn_pct=3.0%，本标的低换手强封特征",
+        "desc": "[C_LHB_NET_BUY] V38.2实测lhb_bonus=8.29为池内最高，seat.inst_buy_net=2072.46万机构净买入明确，seat_intel.quant_t0_share=0.0无量化T0次日兑现风险，price_flow.active_net_wan=1222.45>0且close=28.19>vwap=26.63满足资金承接条件；横向对比金禄电子（lhb_bonus=0.0且seat gap）、真视通（tags含TOXIC_LASA且qu",
         "target_open_pct": [
           3.0,
           9.5
@@ -533,19 +659,19 @@
         "trade_date": "2026-11-30",
         "deadline_at": "2026-11-30T09:30:00+08:00",
         "support_conditions": [
-          "09:25竞价涨幅≥3%（即≥89.83元）且竞价金额≥500万元（考虑前日封单较小，阈值下调）",
-          "盘中站稳VWAP 80.34元，或回踩80.34-82.00区间缩量企稳"
+          "09:25竞价高开幅度>=+3.0%且竞价成交金额>=500万元，显示隔夜资金承接意愿",
+          "盘中价格站稳VWAP均价线26.63上方，且active_net持续为正"
         ],
         "invalidation_conditions": [
-          "09:25竞价涨幅≤-2%（即≤85.47元）或竞价金额<200万元",
-          "跌破VWAP 80.34元且放量，或跌破前日收盘87.22元-3%=84.60元"
+          "09:25竞价低开或平开（涨幅<+1.0%），或竞价跌幅>=-2.0%",
+          "盘中跌破VWAP 26.63且active_net_wan转负"
         ],
-        "on_reliable_invalidation": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<2%无动能退出观察"
+        "on_reliable_invalidation": "Exit 8: 若T日（2026-11-30）二板封死，则T+1（2026-12-01）开盘兑现观察；若未封死，取消*0.97窄止损，改为T+1收盘/14:55动能退出观察"
       },
-      "hypothesis": "[B_STRONG_TREND] V38.1实测：rank=3，active_net_wan=52589.32，lhb_bonus=8.0，vwap_support=18.0，seal_turn_pct=0.1%（池内最低，筹码极度锁定），turnover_pct=7.44%（B桶最低），close=87.22/vwap=80.34（高于VWAP 8.6%）。横向对比同桶rank4钶锐锶turnover=39.36%且seal_turn_pct=3.0%，本标的低换手强封特征显著优于高换手标的；对比rank5德林海active_net=null，本标的资金数据完整且为正。 | B_STRONG_TREND桶rank=3，pre_rank_score=61.0，处于首板梯队前三，微观封板质量（seal_turn_pct 0.1%）为全池最优。",
-      "risk_reason": "最大反证：order_yi=0.017亿封单金额绝对值小，若次日高开可能快速炸板；未查范围：lhb_net_wan=null，seat_tag=unmapped；first_seal/last_seal=null，首封时间缺失；active_net虽为正但绝对值（5.26亿）低于新易盛和宏景科技。",
+      "hypothesis": "[C_LHB_NET_BUY] V38.2实测lhb_bonus=8.29为池内最高，seat.inst_buy_net=2072.46万机构净买入明确，seat_intel.quant_t0_share=0.0无量化T0次日兑现风险，price_flow.active_net_wan=1222.45>0且close=28.19>vwap=26.63满足资金承接条件；横向对比金禄电子（lhb_bonus=0.0且seat gap）、真视通（tags含TOXIC_LASA且quant_t0_share=0.172），本标的席位质量与资金确定性最优。 | tier_level=T3_DEFENSIVE，bucket=C_LHB_NET_BUY，在同池8只标的中pre_rank_score=41.63排名第3，处于龙虎榜净买入梯队中上游，优于active_net缺失的沈鼓集团（601091.SH）与龙江交通（601188.SH）。",
+      "risk_reason": "micro字段first_seal/high_days/last_seal/open_num均为null（gap），无法验证首封时间与封单质量；price_flow.lhb_net_wan缺失，无法核验龙虎榜净买额口径；seal_quality=0.0未获微观封板评分支持。",
       "qa_verdict": "accepted",
-      "qa_reason": "实测无误，active_net 5.26亿，order_yi 0.017亿偏小，seal_turn 0.1%全池最低，close>vwap。极低换手强封，锚点完整，通过。",
+      "qa_reason": "实测与pack一致：lhb_bonus 8.29池内最高，inst_buy_net 2072.46万，quant_t0_share 0.0，active_net 1222.45>0且close>vwap；无TOXIC_LASA，09:25/VWAP/Exit8锚点完整，通过三硬杀。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -559,73 +685,9 @@
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "09:25竞价涨幅≥3%（即≥89.83元）且竞价金额≥500万元（考虑前日封单较小，阈值下调）; 盘中站稳VWAP 80.34元，或回踩80.34-82.00区间缩量企稳",
+      "auction_reason": "09:25竞价高开幅度>=+3.0%且竞价成交金额>=500万元，显示隔夜资金承接意愿; 盘中价格站稳VWAP均价线26.63上方，且active_net持续为正",
       "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<2%无动能退出观察",
-      "origin_batch_id": "20261127-dual-v31-t1130",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "300085.SZ",
-      "name": "银之杰",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "price": 29.34,
-      "change_pct": 20.0,
-      "turnover_yi": 21.9544,
-      "turnover_rate": 13.35,
-      "vwap": 27.55,
-      "vwap_deviation_pct": 6.5,
-      "source_data_at": "2026-11-27T15:00:00+08:00",
-      "observed_at": "2026-11-27T19:08:22+08:00",
-      "target_trade_date": "2026-11-30",
-      "seed_trade_date": "2026-11-27",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] V38.1实测：rank=6，active_net_wan=131321.32（池内第二高，仅次于新易盛），order_yi=1.473亿（池内第二大封单），vwap_support=18.0，close=29.34/vwap=27.55（高于VWAP 6.5%），pct=20.0%封板。横向对比同桶rank7科德教育active_net仅20915.06且order_yi=0.125亿，本标的净流入高6.3倍、封单高11.8倍；虽lhb_b",
-        "target_open_pct": [
-          2.0,
-          9.5
-        ],
-        "min_turnover_yi": 0.44
-      },
-      "original_conditions": {
-        "trade_date": "2026-11-30",
-        "deadline_at": "2026-11-30T09:30:00+08:00",
-        "support_conditions": [
-          "09:25竞价涨幅≥2%（即≥29.93元）且竞价金额≥4400万元（约前日封单1.473亿的30%）",
-          "盘中站稳VWAP 27.55元，或回踩27.55-28.50区间获得支撑"
-        ],
-        "invalidation_conditions": [
-          "09:25竞价涨幅≤-1%（即≤29.05元）或竞价金额<1500万元",
-          "跌破VWAP 27.55元且放量，或跌破前日收盘29.34元-3%=28.46元"
-        ],
-        "on_reliable_invalidation": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<1%无动能退出观察"
-      },
-      "hypothesis": "[B_STRONG_TREND] V38.1实测：rank=6，active_net_wan=131321.32（池内第二高，仅次于新易盛），order_yi=1.473亿（池内第二大封单），vwap_support=18.0，close=29.34/vwap=27.55（高于VWAP 6.5%），pct=20.0%封板。横向对比同桶rank7科德教育active_net仅20915.06且order_yi=0.125亿，本标的净流入高6.3倍、封单高11.8倍；虽lhb_bonus=0.0低于前3名，但纯资金驱动型标的active_net规模显著碾压同桶其他标的。 | B_STRONG_TREND桶rank=6，pre_rank_score=53.0，虽排名低于前3，但active_net规模（13.13亿）位居池内第二，资金身位仅次于新易盛，高于宏景科技。",
-      "risk_reason": "最大反证：lhb_bonus=0.0，缺乏龙虎榜知名席位背书，若次日无游资接力可能资金独木难支；turnover_pct=13.35%中等偏高；未查范围：lhb_net_wan=null，seat_tag=unmapped；first_seal/last_seal=null。",
-      "qa_verdict": "accepted",
-      "qa_reason": "实测无误，active_net 13.13亿池内第二，order_yi 1.47亿，lhb_bonus=0，close>vwap。纯资金驱动无龙虎榜加持，锚点完整，通过。",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-11-30 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "09:25竞价涨幅≥2%（即≥29.93元）且竞价金额≥4400万元（约前日封单1.473亿的30%）; 盘中站稳VWAP 27.55元，或回踩27.55-28.50区间获得支撑",
-      "cycle_position": "T-1(2026-11-27盘后定案) -> T=2026-11-30 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1开盘价低于T日开盘价*0.97，或14:55涨幅<1%无动能退出观察",
+      "exit_rule_T1": "Exit 8: 若T日（2026-11-30）二板封死，则T+1（2026-12-01）开盘兑现观察；若未封死，取消*0.97窄止损，改为T+1收盘/14:55动能退出观察",
       "origin_batch_id": "20261127-dual-v31-t1130",
       "events": [],
       "points": [],
@@ -639,14 +701,14 @@
       "research_line": "T_PULLBACK",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 50.41,
-      "change_pct": 13.48,
-      "turnover_yi": 18.1248,
+      "price": 44.9,
+      "change_pct": 1.08,
+      "turnover_yi": 0.0155,
       "turnover_rate": 1.1,
       "vwap": 44.24,
       "vwap_deviation_pct": 0.41,
-      "source_data_at": "2026-11-27T15:34:57+08:00",
-      "observed_at": "2026-11-27T15:35:05.636033+08:00",
+      "source_data_at": "2026-11-27T09:28:57+08:00",
+      "observed_at": "2026-11-27T09:29:55.440741+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -734,9 +796,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "300442.SZ 润泽科技 [T_PULLBACK] 收盘50.41（+13.48%），开盘+1.08%（开收+12.27%），最大浮盈+13.69%。",
-      "observation_1455_note": "14:55/收盘观察：现价50.41（+13.48%），高50.50/低44.67，对比T-1均价44.24"
+      "gaps": []
     },
     {
       "code": "301288.SZ",
@@ -746,14 +806,14 @@
       "research_line": "T_PULLBACK",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 19.75,
-      "change_pct": 2.17,
-      "turnover_yi": 1.7762,
+      "price": 18.59,
+      "change_pct": -3.83,
+      "turnover_yi": 0.0129,
       "turnover_rate": 10.94,
       "vwap": null,
       "vwap_deviation_pct": null,
-      "source_data_at": "2026-11-27T15:34:30+08:00",
-      "observed_at": "2026-11-27T15:35:05.637180+08:00",
+      "source_data_at": "2026-11-27T09:29:30+08:00",
+      "observed_at": "2026-11-27T09:29:55.440741+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -841,9 +901,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "301288.SZ 清研环境 [T_PULLBACK] 收盘19.75（+2.17%），开盘-3.83%（开收+6.24%），最大浮盈+3.57%。",
-      "observation_1455_note": "14:55/收盘观察：现价19.75（+2.17%），高20.02/低17.79"
+      "gaps": []
     },
     {
       "code": "300505.SZ",
@@ -853,14 +911,14 @@
       "research_line": "T_PULLBACK",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 15.72,
-      "change_pct": 5.15,
-      "turnover_yi": 3.0225,
+      "price": 14.65,
+      "change_pct": -2.01,
+      "turnover_yi": 0.04,
       "turnover_rate": 8.29,
       "vwap": 14.8,
       "vwap_deviation_pct": 1.01,
-      "source_data_at": "2026-11-27T15:35:00+08:00",
-      "observed_at": "2026-11-27T15:35:05.637180+08:00",
+      "source_data_at": "2026-11-27T09:29:45+08:00",
+      "observed_at": "2026-11-27T09:29:55.440741+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -948,9 +1006,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "300505.SZ 川金诺 [T_PULLBACK] 收盘15.72（+5.15%），开盘-2.01%（开收+7.30%），最大浮盈+5.42%。",
-      "observation_1455_note": "14:55/收盘观察：现价15.72（+5.15%），高15.76/低14.19，对比T-1均价14.80"
+      "gaps": []
     },
     {
       "code": "002913.SZ",
@@ -960,14 +1016,14 @@
       "research_line": "T_PULLBACK",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 69.27,
-      "change_pct": 10.0,
-      "turnover_yi": 12.1003,
+      "price": 62.6,
+      "change_pct": -0.59,
+      "turnover_yi": 0.1527,
       "turnover_rate": 5.87,
       "vwap": 61.58,
       "vwap_deviation_pct": 2.26,
-      "source_data_at": "2026-11-27T15:34:42+08:00",
-      "observed_at": "2026-11-27T15:35:05.637180+08:00",
+      "source_data_at": "2026-11-27T09:29:42+08:00",
+      "observed_at": "2026-11-27T09:29:55.440741+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -1055,9 +1111,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "002913.SZ 奥士康 [T_PULLBACK] 收盘69.27（+10.00%），开盘-0.59%（开收+10.65%），最大浮盈+10.00%。",
-      "observation_1455_note": "14:55/收盘观察：现价69.27（+10.00%），高69.27/低61.60，对比T-1均价61.58"
+      "gaps": []
     },
     {
       "code": "000798.SZ",
@@ -1067,14 +1121,14 @@
       "research_line": "T_FIRST_BOARD",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 8.46,
-      "change_pct": -2.2,
-      "turnover_yi": 5.1322,
+      "price": 8.8,
+      "change_pct": 1.73,
+      "turnover_yi": 0.1404,
       "turnover_rate": 3.8,
       "vwap": 8.42,
       "vwap_deviation_pct": 2.73,
-      "source_data_at": "2026-11-27T15:34:18+08:00",
-      "observed_at": "2026-11-27T15:35:05.670556+08:00",
+      "source_data_at": "2026-11-27T09:29:18+08:00",
+      "observed_at": "2026-11-27T09:29:55.440741+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -1162,9 +1216,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "000798.SZ 中水渔业 [T_FIRST_BOARD] 收盘8.46（-2.20%），开盘+1.73%（开收-3.86%），最大浮盈+3.82%。",
-      "observation_1455_note": "14:55/收盘观察：现价8.46（-2.20%），高8.98/低7.86，对比T-1均价8.42"
+      "gaps": []
     },
     {
       "code": "301190.SZ",
@@ -1174,14 +1226,14 @@
       "research_line": "T_FIRST_BOARD",
       "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
-      "price": 30.35,
-      "change_pct": 6.27,
-      "turnover_yi": 10.1296,
+      "price": 29.98,
+      "change_pct": 4.97,
+      "turnover_yi": 0.2199,
       "turnover_rate": 6.53,
       "vwap": 26.92,
       "vwap_deviation_pct": 6.09,
-      "source_data_at": "2026-11-27T15:34:51+08:00",
-      "observed_at": "2026-11-27T15:35:05.810181+08:00",
+      "source_data_at": "2026-11-27T09:29:51+08:00",
+      "observed_at": "2026-11-27T09:29:55.605905+08:00",
       "target_trade_date": "2026-11-27",
       "seed_trade_date": "2026-11-26",
       "benchmark": {
@@ -1269,9 +1321,7 @@
       "origin_batch_id": "20261126-dual-v31-t1127",
       "events": [],
       "points": [],
-      "gaps": [],
-      "close_review_summary": "301190.SZ 善水科技 [T_FIRST_BOARD] 收盘30.35（+6.27%），开盘+4.97%（开收+1.23%），最大浮盈+8.05%。",
-      "observation_1455_note": "14:55/收盘观察：现价30.35（+6.27%），高30.86/低25.80，对比T-1均价26.92"
+      "gaps": []
     },
     {
       "path": "v37_feed_20261125_name_binding.json",
