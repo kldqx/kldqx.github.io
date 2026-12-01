@@ -293,7 +293,7 @@
           try {
             const staticFeed = await request("./%73niper-feed.json", expectedGeneration);
             if (expectedGeneration !== generation) return;
-            if (validFeed(staticFeed, "live") && hasLifecyclePhases(staticFeed)) feed = staticFeed;
+            if (validFeed(staticFeed, "live")) feed = staticFeed;
           } catch (aliasError) { /* 静态别名不可用时保留运行时快照 */ }
         }
         if (lastQuotes?.run_id === feed.run_id
