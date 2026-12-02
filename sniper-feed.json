@@ -6,8 +6,8 @@
   "status": "ready",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-02T01:47:42+08:00",
-  "source_label": "2026-12-01盘后双线全链（合同 v3.2 + V38.4，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 2 张观察卡（森麒麟/超声电子，目标观察日 2026-12-02）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-02T13:37:02+08:00",
+  "source_label": "2026-12-01盘后双线全链（合同 v3.2 + V38.4，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 4 张观察卡（紫金龙净/森麒麟/超声电子/神宇股份，目标观察日 2026-12-02）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-01",
   "run_id": "20261201-dual-v31-t1202",
   "target_trade_date": "2026-12-02",
@@ -19,7 +19,7 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "released_observation",
     "monitoring_handoff": true,
-    "qa_completed_at": "2026-12-02T01:47:42+08:00"
+    "qa_completed_at": "2026-12-02T13:37:02+08:00"
   },
   "lines": {
     "T_PULLBACK": {
@@ -28,14 +28,14 @@
       "release_status": "released_observation",
       "research_status": "completed",
       "precheck_status": "passed",
-      "card_count": 4,
-      "released_count": 1,
-      "held_count": 3,
+      "card_count": 3,
+      "released_count": 2,
+      "held_count": 1,
       "withdrawn_count": 0,
       "held_candidates": [
         {
-          "code": "603389.SH",
-          "name": "亚振家居",
+          "code": "000970.SZ",
+          "name": "中科三环",
           "research_line": "T_PULLBACK",
           "target_trade_date": "2026-12-02",
           "status": "held_not_released",
@@ -43,44 +43,41 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-02T09:30:00+08:00",
-          "reason": "47.50元支撑位未在pack提供，属凭空编造；l2_days=0缺L2主动净买/尾盘净流实测；er_t1=-1.47有出货压力。",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "600388.SH",
-          "name": "紫金龙净",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-02",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-02T09:30:00+08:00",
-          "reason": "16.40元支撑位未在pack提供；缺尾盘净流/VWAP实测；ccfs=0.456偏低。",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "002842.SZ",
-          "name": "翔鹭钨业",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-02",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-02T09:30:00+08:00",
-          "reason": "弱市up_ratio=0.287下pct=7.86触及脉冲追高红线；22.50元支撑位未提供；l2_days=2数据陈旧。",
+          "reason": "决策依据称net_wan最大与pack中000795.SZ(3757.24>3346.15)不符；同Track B内002984.SZ ccfs更高、tail_wan更大、pct更低，000970明显劣于同梯队，属凑数弱卡。",
           "signal_boundary": "not_a_trading_signal"
         }
       ],
       "released_cards": [
         {
+          "code": "600388.SH",
+          "name": "紫金龙净",
+          "line": "T_PULLBACK",
+          "status": "released_observation",
+          "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202_133702.json",
+          "card_sha256": "8ab3cbf2765fbbc45feab724ddd665b1765b725b2e826a2f90071208ada5de01",
+          "tier_level": "T3_DEFENSIVE",
+          "l0_regime": {
+            "regime": "NEUTRAL_ROTATION",
+            "spoon": 0.569445,
+            "up_ratio": 0.287193,
+            "amt_vs_ma5": 1.0944,
+            "prev_lu_oc": -0.8368,
+            "seal_rate": null,
+            "seal_rate_gap": "closing_limit_summary_missing",
+            "exogenous_pulse": false
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "risk_badges": []
+        },
+        {
           "code": "002984.SZ",
           "name": "森麒麟",
           "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202.json",
-          "card_sha256": "a7ed3be766966611f7f65e9fc79a966e9c15ea93f4424682fca7da4286004cf2",
+          "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202_133702.json",
+          "card_sha256": "8ab3cbf2765fbbc45feab724ddd665b1765b725b2e826a2f90071208ada5de01",
           "tier_level": "T1_CORE",
           "l0_regime": {
             "regime": "NEUTRAL_ROTATION",
@@ -103,13 +100,13 @@
         }
       ],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261201-t_pullback.json",
-        "bytes": 59010,
-        "sha256": "534ea5c51caa4a515278abd840cbeb48d9f01f9948b907a7f643a60531ddd08b",
+        "path": "runtime/qa/postclose-qa-20261201-t_pullback-133658.json",
+        "bytes": 58129,
+        "sha256": "f9bac330d88f9b5cbb7efc699d6931e57577315503e4d6c7c0b2db48a37b608d",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 1 张观察卡，暂扣/剔除 3 张。"
+      "reason": "本线放行 2 张观察卡，暂扣/剔除 1 张。"
     },
     "T_FIRST_BOARD": {
       "run_id": "20261201-firstboard-v26",
@@ -117,46 +114,19 @@
       "release_status": "released_observation",
       "research_status": "completed",
       "precheck_status": "passed",
-      "card_count": 3,
-      "released_count": 1,
-      "held_count": 2,
+      "card_count": 2,
+      "released_count": 2,
+      "held_count": 0,
       "withdrawn_count": 0,
-      "held_candidates": [
-        {
-          "code": "600743.SH",
-          "name": "华远控股",
-          "research_line": "T_FIRST_BOARD",
-          "target_trade_date": "2026-12-02",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-02T09:30:00+08:00",
-          "reason": "09:25秒板且处于NEUTRAL_ROTATION弱市，active_net<0并伴随inst_buy_net<0，触发弱市独食秒板红线",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "002868.SZ",
-          "name": "绿康生化",
-          "research_line": "T_FIRST_BOARD",
-          "target_trade_date": "2026-12-02",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-02T09:30:00+08:00",
-          "reason": "seat字段完全缺失，无法核验机构席位轧差，active_net<0且lhb_bonus=0，同池T3无实质优势",
-          "signal_boundary": "not_a_trading_signal"
-        }
-      ],
+      "held_candidates": [],
       "released_cards": [
         {
           "code": "000823.SZ",
           "name": "超声电子",
           "line": "T_FIRST_BOARD",
           "status": "released_observation",
-          "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202.json",
-          "card_sha256": "f3115d8cfa5f831fa9c02e3c553774ad49b2878daa90013d1b14e07cc9cc9d2a",
+          "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202_133258.json",
+          "card_sha256": "efa36838db1943e5c9766d58eb942faf9d9a965071a88e9fb6a8a592fb06bbd1",
           "tier_level": "T1_CORE",
           "l0_regime": "NEUTRAL_ROTATION",
           "l2_t1_pending": false,
@@ -172,27 +142,73 @@
           },
           "l2_mother": null,
           "risk_badges": []
+        },
+        {
+          "code": "300563.SZ",
+          "name": "神宇股份",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202_133258.json",
+          "card_sha256": "efa36838db1943e5c9766d58eb942faf9d9a965071a88e9fb6a8a592fb06bbd1",
+          "tier_level": "T3_DEFENSIVE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "l2_t1_pending": false,
+          "seat_intel": {
+            "tags": [
+              "HOTMONEY_CORE",
+              "INST_NORTHBOUND"
+            ],
+            "alliance": {
+              "detected": true,
+              "co_lift_max": 4.34
+            }
+          },
+          "l2_mother": null,
+          "risk_badges": []
         }
       ],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261201-t_first_board.json",
-        "bytes": 30553,
-        "sha256": "afc0a2f0051d0087399ca6139b28dacd31a88d130f31c00c8da37e2d52a20658",
+        "path": "runtime/qa/postclose-qa-20261201-t_first_board-133255.json",
+        "bytes": 29649,
+        "sha256": "2db075ba3b3e1d597242ab7f957ac8acf2baef88809fa46c6b0a53b9f9f94b9d",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 1 张观察卡，暂扣/剔除 2 张。"
+      "reason": "本线放行 2 张观察卡，暂扣/剔除 0 张。"
     }
   },
-  "released_count": 2,
+  "released_count": 4,
   "released_cards": [
+    {
+      "code": "600388.SH",
+      "name": "紫金龙净",
+      "line": "T_PULLBACK",
+      "status": "released_observation",
+      "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202_133702.json",
+      "card_sha256": "8ab3cbf2765fbbc45feab724ddd665b1765b725b2e826a2f90071208ada5de01",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "spoon": 0.569445,
+        "up_ratio": 0.287193,
+        "amt_vs_ma5": 1.0944,
+        "prev_lu_oc": -0.8368,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": []
+    },
     {
       "code": "002984.SZ",
       "name": "森麒麟",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202.json",
-      "card_sha256": "a7ed3be766966611f7f65e9fc79a966e9c15ea93f4424682fca7da4286004cf2",
+      "card": "runtime/runs/20261201-postmarket-v37/research_cards_20261202_133702.json",
+      "card_sha256": "8ab3cbf2765fbbc45feab724ddd665b1765b725b2e826a2f90071208ada5de01",
       "tier_level": "T1_CORE",
       "l0_regime": {
         "regime": "NEUTRAL_ROTATION",
@@ -218,8 +234,8 @@
       "name": "超声电子",
       "line": "T_FIRST_BOARD",
       "status": "released_observation",
-      "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202.json",
-      "card_sha256": "f3115d8cfa5f831fa9c02e3c553774ad49b2878daa90013d1b14e07cc9cc9d2a",
+      "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202_133258.json",
+      "card_sha256": "efa36838db1943e5c9766d58eb942faf9d9a965071a88e9fb6a8a592fb06bbd1",
       "tier_level": "T1_CORE",
       "l0_regime": "NEUTRAL_ROTATION",
       "l2_t1_pending": false,
@@ -235,9 +251,112 @@
       },
       "l2_mother": null,
       "risk_badges": []
+    },
+    {
+      "code": "300563.SZ",
+      "name": "神宇股份",
+      "line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "card": "runtime/runs/20261201-firstboard-v26/research_cards_20261202_133258.json",
+      "card_sha256": "efa36838db1943e5c9766d58eb942faf9d9a965071a88e9fb6a8a592fb06bbd1",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "seat_intel": {
+        "tags": [
+          "HOTMONEY_CORE",
+          "INST_NORTHBOUND"
+        ],
+        "alliance": {
+          "detected": true,
+          "co_lift_max": 4.34
+        }
+      },
+      "l2_mother": null,
+      "risk_badges": []
     }
   ],
   "stocks": [
+    {
+      "code": "600388.SH",
+      "name": "紫金龙净",
+      "phase": "T-1_POSTMARKET",
+      "line": "T_PULLBACK",
+      "research_line": "T_PULLBACK",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "spoon": 0.569445,
+        "up_ratio": 0.287193,
+        "amt_vs_ma5": 1.0944,
+        "prev_lu_oc": -0.8368,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 16.7,
+      "change_pct": -0.36,
+      "turnover_yi": 1.1682,
+      "turnover_rate": null,
+      "vwap": null,
+      "vwap_deviation_pct": null,
+      "source_data_at": "2026-12-01T15:00:00+08:00",
+      "observed_at": "2026-12-02T13:37:02+08:00",
+      "target_trade_date": "2026-12-02",
+      "seed_trade_date": "2026-12-01",
+      "benchmark": {
+        "desc": "[TRACK_A_PULLBACK] Track A 内部横向对比：本股 V38.4 实测 vol_r=0.69、amt_r=0.71 符合缩量回踩（vol_r<=0.75），ccfs=0.456，er_t1=+0.32 为 Track A 唯一正值，pos_share=0.8；关键胜出点为 l2.active_net_yuan=+145.63（唯一正值），对比 603389.SH(-2610.46)、600499.SH(-1592.35)、603978.SH(-2186.1",
+        "target_open_pct": [
+          -1.0,
+          2.0
+        ],
+        "min_turnover_yi": 0.005,
+        "max_vwap_pullback_pct": 20.0
+      },
+      "original_conditions": {
+        "trade_date": "2026-12-02",
+        "deadline_at": "2026-12-02T09:30:00+08:00",
+        "support_conditions": [
+          "2026-12-02 09:25 集合竞价涨幅在 -1.0% 至 +2.0% 区间，且竞价成交额 >= 50 万元",
+          "盘中分时站稳前日收盘 16.70 或关键支撑 16.50，且站上当日 VWAP（若可获取）"
+        ],
+        "invalidation_conditions": [
+          "2026-12-02 09:25 集合竞价低开跌破 -2.0%（即低于 16.36）触发失效",
+          "盘中放量跌破 16.50 支撑位或跌破当日 VWAP 且成交量放大超 20%"
+        ],
+        "on_reliable_invalidation": "T+1 日（2026-12-03）若 14:55 价格低于当日开盘价*0.97，或收盘价低于开盘价*0.97，触发退出观察锚点"
+      },
+      "hypothesis": "[TRACK_A_PULLBACK] Track A 内部横向对比：本股 V38.4 实测 vol_r=0.69、amt_r=0.71 符合缩量回踩（vol_r<=0.75），ccfs=0.456，er_t1=+0.32 为 Track A 唯一正值，pos_share=0.8；关键胜出点为 l2.active_net_yuan=+145.63（唯一正值），对比 603389.SH(-2610.46)、600499.SH(-1592.35)、603978.SH(-2186.15)、600853.SH(-4981.58)、600802.SH(-5337.27) 均为负，300498.SZ 虽正但 close<vwap；pct=-0.36% 回踩温和。l2 字段 gap=unreadable_trade_fields 如实注明。 | 缩量回踩蓄势假说：在 NEUTRAL_ROTATION 弱市中，资金小幅净流入（+145.63 万）且 er_t1 为正，显示回踩过程有承接，次日若竞价平稳可能延续修复。",
+      "risk_reason": "最大反证：l2 逐笔字段 gap=unreadable_trade_fields，无法核验盘中分时承接细节；l2_days=1 数据距今 1 交易日，非当日逐笔；未查范围：无当日 minute 级资金流、无封单数据。",
+      "qa_verdict": "accepted",
+      "qa_reason": "实测值与pack一致，Track A唯一正主动净买+唯一正er_t1，回踩温和，跨股优势实质，09:25/盘中/T+1 14:55阈值量化，可通过。",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_PULLBACK",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-12-02 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "2026-12-02 09:25 集合竞价涨幅在 -1.0% 至 +2.0% 区间，且竞价成交额 >= 50 万元; 盘中分时站稳前日收盘 16.70 或关键支撑 16.50，且站上当日 VWAP（若可获取）",
+      "cycle_position": "T-1(2026-12-01盘后定案) -> T=2026-12-02 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
+      "exit_rule_T1": "T+1 日（2026-12-03）若 14:55 价格低于当日开盘价*0.97，或收盘价低于开盘价*0.97，触发退出观察锚点",
+      "origin_batch_id": "20261201-dual-v31-t1202",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "002984.SZ",
       "name": "森麒麟",
@@ -268,38 +387,38 @@
       "price": 13.22,
       "change_pct": 2.32,
       "turnover_yi": 2.3468,
-      "turnover_rate": 2.52,
+      "turnover_rate": null,
       "vwap": 13.07,
       "vwap_deviation_pct": 1.15,
       "source_data_at": "2026-12-01T15:00:00+08:00",
-      "observed_at": "2026-12-02T01:47:42+08:00",
+      "observed_at": "2026-12-02T13:37:02+08:00",
       "target_trade_date": "2026-12-02",
       "seed_trade_date": "2026-12-01",
       "benchmark": {
-        "desc": "[TRACK_B_DIVERGENCE_ABSORB] Track B内部横向对比：ccfs=0.771为全池18只中最高，tier_level=T1_CORE，amt_r=1.3/vol_r=1.27温和放量；net_wan=2451.09万，tail_wan=1208.77万显示尾盘资金持续流入，close=13.22>vwap=13.07量价健康；对比中科三环(ccfs=0.704)、英洛华(ccfs=0.651)资金集中度更高。l2_mother实测：cancel_r",
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] Track B 内部横向对比：V38.4 实测 ccfs=0.771 为 Track B 最高（高于 000970.SZ 的 0.704、000795.SZ 的 0.651），er_t1=2.13，vol_r=1.27、amt_r=1.3 放量温和；资金承接强：net_wan=2451.09、tail_wan=+1208.77（尾盘净流入），close=13.22>vwap=13.07 收盘站上均价；pct=2.32% ",
         "target_open_pct": [
-          1.0,
-          4.0
+          0.0,
+          3.0
         ],
-        "min_turnover_yi": 0.2
+        "min_turnover_yi": 0.05
       },
       "original_conditions": {
         "trade_date": "2026-12-02",
         "deadline_at": "2026-12-02T09:30:00+08:00",
         "support_conditions": [
-          "2026-12-02 09:25集合竞价涨幅在+1.0%至+4.0%区间且竞价成交额>=2000万元",
-          "盘中分时站稳VWAP 13.07元且不跌破13.00元整数关口，量能维持>前日均量*1.2"
+          "2026-12-02 09:25 集合竞价涨幅在 0% 至 +3.0% 区间，且竞价成交额 >= 500 万元",
+          "盘中分时站稳 VWAP=13.07 且不跌破前日低点 12.90"
         ],
         "invalidation_conditions": [
-          "2026-12-02 09:25集合竞价跌幅<-2.0%或高开>+6.0%（弱市追高）触发失效",
-          "盘中放量跌破VWAP 13.07元且尾盘30分钟无资金回流（tail_wan转负）"
+          "2026-12-02 09:25 集合竞价高开超过 +5.0%（追高失效）或低开跌破 -2.0%",
+          "盘中放量跌破 VWAP=13.07 且跌破 12.90 支撑位"
         ],
-        "on_reliable_invalidation": "T+1日(2026-12-03)实际成交价低于2026-12-02开盘价*0.97触发退出风险观察，或14:55分量能萎缩<前日30%执行退出观察"
+        "on_reliable_invalidation": "T+1 日（2026-12-03）若 14:55 价格低于当日开盘价*0.97，或收盘价低于开盘价*0.97，触发退出观察锚点"
       },
-      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] Track B内部横向对比：ccfs=0.771为全池18只中最高，tier_level=T1_CORE，amt_r=1.3/vol_r=1.27温和放量；net_wan=2451.09万，tail_wan=1208.77万显示尾盘资金持续流入，close=13.22>vwap=13.07量价健康；对比中科三环(ccfs=0.704)、英洛华(ccfs=0.651)资金集中度更高。l2_mother实测：cancel_r=0.461、eq_reg=0.169、max_m_wan=260.3万，母单整度中等但可接受。 | 分歧中承接吸收形态，主力资金尾盘加仓(tail_wan=1208.77万>0)且收盘站稳VWAP，T1_CORE层级显示核心地位，次日有惯性溢价预期。",
-      "risk_reason": "最大反证：l2_days=2使用的是2个交易日前数据，逐笔新鲜度不足（红线边界）；eq_reg=0.169手规整度偏低，大单拆分较多；pct=2.32%已有一定涨幅。未查范围：2026-12-01 14:30后逐笔大单未提供。",
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] Track B 内部横向对比：V38.4 实测 ccfs=0.771 为 Track B 最高（高于 000970.SZ 的 0.704、000795.SZ 的 0.651），er_t1=2.13，vol_r=1.27、amt_r=1.3 放量温和；资金承接强：net_wan=2451.09、tail_wan=+1208.77（尾盘净流入），close=13.22>vwap=13.07 收盘站上均价；pct=2.32% 在弱市中不追高。l2_mother 实测 cancel_r=0.461、eq_reg=0.169、max_m_wan=260.3 万，撤单率偏高但母单存在。对比 002842.SZ（pct=7.86% 过高）、688835.SH（涨停出货）胜出。 | 分歧承接假说：放量分歧中资金净流入且尾盘有承接（tail_wan 正），ccfs 高显示筹码集中度好，次日若竞价平稳可能延续强势。",
+      "risk_reason": "最大反证：l2_mother.cancel_r=0.461 撤单率较高，显示盘口挂单不稳定；l2 逐笔字段 gap=unreadable_trade_fields；l2_days=2 数据非当日逐笔；未查范围：无当日逐笔净流明细、无封单数据。",
       "qa_verdict": "accepted",
-      "qa_reason": "L2数值真实可核，ccfs=0.771全池最高，tail_wan>0，09:25/14:55/T+1锚点完整，通过。",
+      "qa_reason": "实测值与pack一致，Track B ccfs最高、tail_wan大且正、close>vwap、pct仅2.32%，跨股优于000970/000795，09:25/盘中/T+1 14:55阈值量化，可通过。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -313,9 +432,9 @@
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-12-02 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "2026-12-02 09:25集合竞价涨幅在+1.0%至+4.0%区间且竞价成交额>=2000万元; 盘中分时站稳VWAP 13.07元且不跌破13.00元整数关口，量能维持>前日均量*1.2",
+      "auction_reason": "2026-12-02 09:25 集合竞价涨幅在 0% 至 +3.0% 区间，且竞价成交额 >= 500 万元; 盘中分时站稳 VWAP=13.07 且不跌破前日低点 12.90",
       "cycle_position": "T-1(2026-12-01盘后定案) -> T=2026-12-02 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日(2026-12-03)实际成交价低于2026-12-02开盘价*0.97触发退出风险观察，或14:55分量能萎缩<前日30%执行退出观察",
+      "exit_rule_T1": "T+1 日（2026-12-03）若 14:55 价格低于当日开盘价*0.97，或收盘价低于开盘价*0.97，触发退出观察锚点",
       "origin_batch_id": "20261201-dual-v31-t1202",
       "events": [],
       "points": [],
@@ -346,38 +465,32 @@
       "risk_badges": [],
       "price": 24.24,
       "change_pct": 9.98,
-      "turnover_yi": 50.7403,
-      "turnover_rate": 36.18,
+      "turnover_yi": null,
+      "turnover_rate": null,
       "vwap": 23.57,
       "vwap_deviation_pct": 2.84,
       "source_data_at": "2026-12-01T15:00:00+08:00",
-      "observed_at": "2026-12-02T01:47:42+08:00",
+      "observed_at": "2026-12-02T13:37:02+08:00",
       "target_trade_date": "2026-12-02",
       "seed_trade_date": "2026-12-01",
       "benchmark": {
-        "desc": "[A_FIRST_BOARD] V38.4实测因子：lhb_bonus=8.0、seal_quality=20.58、sector_ladder=10.0、vwap_support=19.89，tier_level=T1_CORE为当轮聚焦池唯一T1标的。横向对比同桶落选标的600743.SH（T3_DEFENSIVE，inst_buy_net=-1302.31万），本股seat.inst_buy_net=+27643.1万且inst_sell=0.0，机构席位轧差显著优于华",
-        "target_open_pct": [
-          2.0,
-          5.0
-        ]
+        "desc": "[A_FIRST_BOARD] V38.4 实测横向对比：同为 A_FIRST_BOARD 桶，本股 tier_level=T1_CORE 高于 600743/002868/002265/600738/600505 的 T3_DEFENSIVE；lhb_bonus=8.0 与 300563.SZ 并列池内最高（其余首板均为 0~3.93）；seat.inst_net_wan=+27643.1 且 inst_sell=0.0、f1_buy1_share=0.2651，机构席位单"
       },
       "original_conditions": {
         "trade_date": "2026-12-02",
         "deadline_at": "2026-12-02T09:30:00+08:00",
         "support_conditions": [
-          "09:25竞价高开幅度在+2%至+5%区间且竞价金额>5000万元，体现尾盘回封后的溢价承接",
-          "盘中回踩VWAP均价线23.57元不破，或站稳24.00元整数关口且量能持续"
+          "盘中站稳 VWAP 23.57 元，或回踩 24.00~24.24 区间获得主动买承接且 l2.active_net_ratio 转正，视为有效；"
         ],
         "invalidation_conditions": [
-          "09:25竞价低开超过-2%或高开超过+8%（弱市追高风险），视为失效",
-          "盘中跌破VWAP 23.57元且反弹无力，或跌幅超过-3%"
+          "盘中跌破 VWAP 23.57 元且主动净流出持续放大（active_net_ratio < -0.05），则失效；"
         ],
-        "on_reliable_invalidation": "Exit 8：若T日二板封死（+10%涨停封单），T+1开盘集合竞价兑现观察；若T日未封死，取消*0.97窄止损，改为T+1收盘前14:55动能退出观察"
+        "on_reliable_invalidation": "Exit 8：若 T 日 2026-12-02 收盘封死涨停，T+1 开盘即兑现观察；若未封死，则于 T+1 14:55 动能退出观察，或跌破 0.97×24.24=23.51 元窄止损位触发退出观察。"
       },
-      "hypothesis": "[A_FIRST_BOARD] V38.4实测因子：lhb_bonus=8.0、seal_quality=20.58、sector_ladder=10.0、vwap_support=19.89，tier_level=T1_CORE为当轮聚焦池唯一T1标的。横向对比同桶落选标的600743.SH（T3_DEFENSIVE，inst_buy_net=-1302.31万），本股seat.inst_buy_net=+27643.1万且inst_sell=0.0，机构席位轧差显著优于华远控股；seat_intel标签HOTMONEY_CORE+INST_NORTHBOUND，alliance.co_lift_max=1.56检测到协同抬轿。虽price_flow.active_net_wan=-5779.37为负，但close=24.24>vwap=23.57，未触发active_net<0且close<vwap的出货陷阱红线，保留入选资格。 | 板块梯队中位（sector_ladder=10.0），低于绿康生化的16.0，但机构资金承接（inst_buy_net 27643.1万）显著优于绿康生化的seat gap缺失状态，资金维度胜出。",
-      "risk_reason": "最大反证：active_net_wan=-5779.37万显示散户/游资净流出，与机构席位净买入形成背离；open_num=3炸板次数多，封板质量20.58低于华远控股的31.5；turnover_pct与order_yi字段缺失（gap），未查范围：无当日逐笔数据核验14:50:33回封的真实委托量，无法排除尾盘对倒回封嫌疑。",
+      "hypothesis": "[A_FIRST_BOARD] V38.4 实测横向对比：同为 A_FIRST_BOARD 桶，本股 tier_level=T1_CORE 高于 600743/002868/002265/600738/600505 的 T3_DEFENSIVE；lhb_bonus=8.0 与 300563.SZ 并列池内最高（其余首板均为 0~3.93）；seat.inst_net_wan=+27643.1 且 inst_sell=0.0、f1_buy1_share=0.2651，机构席位单边净买入 2.76 亿元，而同桶 600743 机构净卖出 -1302.31 万、其余四只机构字段缺失；l2.active_net_ratio=-0.0114 接近多空平衡，远优于 600738 的 -1.0、600505 的 -0.5451、002868 的 -0.4272、002265 的 -0.3099；close=24.24>vwap=23.57 未触发 close<vwap 陷阱，vwap_support=19.89；micro 首封 09:52:06 非早盘秒板（优于 600743/600738 的 09:25:00 秒板），open_num=3；seat_intel 检测到 alliance co_lift_max=1.56 且 tags 含 HOTMONEY_CORE/INST_NORTHBOUND，资金承接有联盟抬轿实证。 | sector_ladder=10.0 处于 A_FIRST_BOARD 桶中段偏上，与 300563.SZ(10.0) 同档，高于 600743(10.0 持平但秒板) 与 600505/600738(13.0 但资金负流出)；同桶梯队对比中本股是唯一 T1_CORE+机构单边净买+非秒板首封的组合。",
+      "risk_reason": "最大反证：l2.active_net_yuan=-5779.37 万、price_flow.active_net_wan=-5779.37 为负，主动净流出与机构净买并存，若次日竞价主动卖放大则承接存疑；l2 逐笔字段 gap=unreadable_trade_fields，封单明细、撤单率 cancel_rate=0.0 无法核验真实封板厚度，未查范围包括逐笔委托队列与封单金额；seat_tag=known_non_lasa 仅说明非 LASA席位，不代表持续性。",
       "qa_verdict": "accepted",
-      "qa_reason": "T1_CORE唯一，inst_buy_net+27643.1万，close>vwap未触发出货陷阱，09:52首封非秒板，09:25/VWAP/14:55锚点完整，核验通过。",
+      "qa_reason": "pack数值一致，T1_CORE+机构单边净买+非秒板，close>vwap未触出货陷阱；l2 ratio -0.0114近平衡。具备09:30竞价、VWAP/ratio失效及T+1 14:55/23.51止损锚点，三支柱通过。",
       "adversarial_verdict": "NVIDIA 3.5 独审通过",
       "buy_permission": false,
       "recommendation": "observe_candidate",
@@ -391,9 +504,81 @@
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-12-02 09:25 竞价核验)",
       "auction_evaluation": null,
-      "auction_reason": "09:25竞价高开幅度在+2%至+5%区间且竞价金额>5000万元，体现尾盘回封后的溢价承接; 盘中回踩VWAP均价线23.57元不破，或站稳24.00元整数关口且量能持续",
+      "auction_reason": "盘中站稳 VWAP 23.57 元，或回踩 24.00~24.24 区间获得主动买承接且 l2.active_net_ratio 转正，视为有效；",
       "cycle_position": "T-1(2026-12-01盘后定案) -> T=2026-12-02 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "Exit 8：若T日二板封死（+10%涨停封单），T+1开盘集合竞价兑现观察；若T日未封死，取消*0.97窄止损，改为T+1收盘前14:55动能退出观察",
+      "exit_rule_T1": "Exit 8：若 T 日 2026-12-02 收盘封死涨停，T+1 开盘即兑现观察；若未封死，则于 T+1 14:55 动能退出观察，或跌破 0.97×24.24=23.51 元窄止损位触发退出观察。",
+      "origin_batch_id": "20261201-dual-v31-t1202",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
+    {
+      "code": "300563.SZ",
+      "name": "神宇股份",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "seat_intel": {
+        "tags": [
+          "HOTMONEY_CORE",
+          "INST_NORTHBOUND"
+        ],
+        "alliance": {
+          "detected": true,
+          "co_lift_max": 4.34
+        }
+      },
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 24.6,
+      "change_pct": 20.0,
+      "turnover_yi": null,
+      "turnover_rate": null,
+      "vwap": 23.69,
+      "vwap_deviation_pct": 3.84,
+      "source_data_at": "2026-12-01T15:00:00+08:00",
+      "observed_at": "2026-12-02T13:37:02+08:00",
+      "target_trade_date": "2026-12-02",
+      "seed_trade_date": "2026-12-01",
+      "benchmark": {
+        "desc": "[A_FIRST_BOARD] V38.4 实测横向对比：A_FIRST_BOARD 桶内 lhb_bonus=8.0 并列最高，vwap_support=21.57 为全池最高，seal_quality=20.71；首封 10:03:42、open_num=3，明显晚于 600743/600738 的 09:25 秒板，非早盘秒板；seat_intel 检测 alliance co_lift_max=4.34（全池最高，高于 000823 的 1.56），tags 含 HO"
+      },
+      "original_conditions": {
+        "trade_date": "2026-12-02",
+        "deadline_at": "2026-12-02T09:30:00+08:00",
+        "support_conditions": [
+          "盘中站稳 VWAP 23.69 元，或回踩 24.00~24.60 区间获得主动买承接且 active_net_ratio 转正，视为有效；"
+        ],
+        "invalidation_conditions": [
+          "盘中跌破 VWAP 23.69 元且主动净流出持续（active_net_ratio < -0.03 放大），则失效；"
+        ],
+        "on_reliable_invalidation": "Exit 8：若 T 日 2026-12-02 收盘封死 20cm 涨停，T+1 开盘即兑现观察；若未封死，则于 T+1 14:55 动能退出观察，或跌破 0.97×24.60=23.86 元窄止损位触发退出观察。"
+      },
+      "hypothesis": "[A_FIRST_BOARD] V38.4 实测横向对比：A_FIRST_BOARD 桶内 lhb_bonus=8.0 并列最高，vwap_support=21.57 为全池最高，seal_quality=20.71；首封 10:03:42、open_num=3，明显晚于 600743/600738 的 09:25 秒板，非早盘秒板；seat_intel 检测 alliance co_lift_max=4.34（全池最高，高于 000823 的 1.56），tags 含 HOTMONEY_CORE/INST_NORTHBOUND，f1_buy1_share=0.4635 高于 000823 的 0.2651；创业板 20cm pct=20.0%，close=24.6 远高于 vwap=23.69（+3.84%），未触发 active_net<0 且 close<vwap 的出货陷阱（active_net_wan=-1771.88 为负但收盘价显著高于均价）；l2.active_net_ratio=-0.0308 接近平衡，优于同桶多数负值标的。 | sector_ladder=10.0 与 000823.SZ 同档处于首板桶上游；创业板 20cm 板块身位具备更高溢价弹性，但同桶对比中 600743 虽 lhb_bonus=3.93 但秒板+机构净卖，002868/002265/600505 均为负流出且 ratio 更差，本股梯队位置最优。",
+      "risk_reason": "最大反证：price_flow.active_net_wan=-1771.88、l2.active_net_yuan=-1771.88 为负，l2.active_net_ratio=-0.0308，主动资金净流出，与 HOTMONEY 标签存在背离，次日若竞价主动卖放大则承接证伪；l2 逐笔 gap=unreadable_trade_fields，封单金额、撤单明细 unverifiable，未查范围含逐笔委托与封板厚度；seat_tag=known_non_lasa；20cm 高弹性伴随高波动，T 日若炸板则 T+1 兑现风险集中。",
+      "qa_verdict": "accepted",
+      "qa_reason": "pack数值一致，vwap_support池内最高，非秒板，close>vwap未触出货陷阱；虽主动净流出但未触双负红线。具备09:30竞价、VWAP/ratio失效及T+1 14:55/23.86止损锚点，通过。",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_FIRST_BOARD",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-12-02 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "盘中站稳 VWAP 23.69 元，或回踩 24.00~24.60 区间获得主动买承接且 active_net_ratio 转正，视为有效；",
+      "cycle_position": "T-1(2026-12-01盘后定案) -> T=2026-12-02 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
+      "exit_rule_T1": "Exit 8：若 T 日 2026-12-02 收盘封死 20cm 涨停，T+1 开盘即兑现观察；若未封死，则于 T+1 14:55 动能退出观察，或跌破 0.97×24.60=23.86 元窄止损位触发退出观察。",
       "origin_batch_id": "20261201-dual-v31-t1202",
       "events": [],
       "points": [],
