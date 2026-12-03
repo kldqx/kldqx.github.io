@@ -10,7 +10,20 @@
     const d=new Date(s+'T00:00:00Z');
     return Number.isFinite(d.getTime()) && d.toISOString().slice(0,10)===s ? s : null;
   };
-  const today = () => new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const today = () => {
+    const parts = Object.fromEntries(
+      new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hour12: false
+      }).formatToParts(new Date()).map(p => [p.type, p.value])
+    );
+    const cal = `${parts.year}-${parts.month}-${parts.day}`;
+    const mins = (Number(parts.hour) % 24) * 60 + Number(parts.minute);
+    if (trading(cal) === true && mins < 9 * 60 + 15) {
+      return shiftDay(cal, -1) || cal;
+    }
+    return cal;
+  };
   function trading(day) {
     if(!isoDay(day)||day<calendar.valid_from||day>calendar.valid_through)return null;
     const weekday=new Date(day+'T00:00:00Z').getUTCDay();
