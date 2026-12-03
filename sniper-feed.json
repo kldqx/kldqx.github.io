@@ -6,7 +6,7 @@
   "status": "held_not_released",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-04T00:02:27+08:00",
+  "generated_at": "2026-12-04T00:46:48+08:00",
   "source_label": "2026-12-03盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-04）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-03",
   "run_id": "20261203-dual-v31-t1204",
@@ -19,7 +19,7 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "held_not_released",
     "monitoring_handoff": false,
-    "qa_completed_at": "2026-12-04T00:02:27+08:00"
+    "qa_completed_at": "2026-12-04T00:46:48+08:00"
   },
   "lines": {
     "T_PULLBACK": {
@@ -28,24 +28,11 @@
       "release_status": "held_not_released",
       "research_status": "qa_all_rejected",
       "precheck_status": "passed",
-      "card_count": 4,
+      "card_count": 3,
       "released_count": 0,
-      "held_count": 4,
+      "held_count": 3,
       "withdrawn_count": 0,
       "held_candidates": [
-        {
-          "code": "601177.SH",
-          "name": "杭齿前进",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-04",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-04T09:30:00+08:00",
-          "reason": "L2缺失无法核验主动净买/VWAP/尾盘净流/席位轧差/封成比，违背可观测性硬杀；同池克隆卡且无独立实测支撑。",
-          "signal_boundary": "not_a_trading_signal"
-        },
         {
           "code": "002949.SZ",
           "name": "华阳国际",
@@ -56,12 +43,12 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-04T09:30:00+08:00",
-          "reason": "L2缺失无法核验关键口径，违背可观测性硬杀；T-2/T-3为null，多日结构不可验证。",
+          "reason": "L2缺失无法核验主动净买与席位轧差，且tail_wan=-88.55尾盘流出，er_t1=-1.49效率弱，违背出货陷阱红线；close=vwap无站稳支撑。",
           "signal_boundary": "not_a_trading_signal"
         },
         {
-          "code": "000533.SZ",
-          "name": "顺钠股份",
+          "code": "603516.SH",
+          "name": "淳中科技",
           "research_line": "T_PULLBACK",
           "target_trade_date": "2026-12-04",
           "status": "held_not_released",
@@ -69,12 +56,12 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-04T09:30:00+08:00",
-          "reason": "L2缺失无法核验关键口径，违背可观测性硬杀；T-3为null，多日结构不可验证。",
+          "reason": "L2缺失，net_wan=-102.4负流入且tail_wan=-475.39尾盘大流出，er_t1=-2.73效率差，构成出货陷阱特征，一票否决。",
           "signal_boundary": "not_a_trading_signal"
         },
         {
-          "code": "301261.SZ",
-          "name": "恒工精密",
+          "code": "000070.SZ",
+          "name": "特发信息",
           "research_line": "T_PULLBACK",
           "target_trade_date": "2026-12-04",
           "status": "held_not_released",
@@ -82,19 +69,19 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-04T09:30:00+08:00",
-          "reason": "L2缺失无法核验关键口径，违背可观测性硬杀；同板块内全项劣于601177.SH，明显凑数弱卡。",
+          "reason": "L2缺失，close=12.63<vwap=12.67未站稳均价，tail_wan=-122.02尾盘流出，vol_r=0.64缩量不足，劣于同池强卡。",
           "signal_boundary": "not_a_trading_signal"
         }
       ],
       "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261203-t_pullback.json",
-        "bytes": 65164,
-        "sha256": "0b4d594dd06bd56e8e3802d265aa203cf5d7bc12e59332c2850550141e943ba6",
+        "path": "runtime/qa/postclose-qa-20261203-t_pullback-004648.json",
+        "bytes": 67305,
+        "sha256": "16198c6a0856fe1642ea67593398bcf28739e277b38be469409ac5f041bf0e5d",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 4 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 3 张。"
     },
     "T_FIRST_BOARD": {
       "run_id": "20261203-t_first_board",
