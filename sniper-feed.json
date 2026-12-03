@@ -6,7 +6,7 @@
   "status": "held_not_released",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-03T04:19:15+08:00",
+  "generated_at": "2026-12-03T09:59:03+08:00",
   "source_label": "2026-12-02盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-03）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-02",
   "run_id": "20261202-dual-v31-t1203",
@@ -19,7 +19,7 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "held_not_released",
     "monitoring_handoff": false,
-    "qa_completed_at": "2026-12-03T04:19:15+08:00"
+    "qa_completed_at": "2026-12-03T09:59:03+08:00"
   },
   "lines": {
     "T_PULLBACK": {
@@ -28,9 +28,9 @@
       "release_status": "held_not_released",
       "research_status": "qa_all_rejected",
       "precheck_status": "passed",
-      "card_count": 4,
+      "card_count": 2,
       "released_count": 0,
-      "held_count": 4,
+      "held_count": 2,
       "withdrawn_count": 0,
       "held_candidates": [
         {
@@ -43,12 +43,12 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-03T09:30:00+08:00",
-          "reason": "克隆dig_8b与T-2净流异常，缺竞价/席位/封成比/VWAP实测，无可量化09:25与失效阈值",
+          "reason": "提交时已过目标日09:25竞价截点，且卡内无盘中可观察条件（intraday_support/invalidation），失效条件不可验证",
           "signal_boundary": "not_a_trading_signal"
         },
         {
-          "code": "605288.SH",
-          "name": "凯迪股份",
+          "code": "002957.SZ",
+          "name": "科瑞技术",
           "research_line": "T_PULLBACK",
           "target_trade_date": "2026-12-03",
           "status": "held_not_released",
@@ -56,63 +56,77 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-03T09:30:00+08:00",
-          "reason": "主动净买-3795.66且尾盘-48.51，克隆模式，缺席位与封成比，无可量化竞价锚点",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "600189.SH",
-          "name": "泉阳泉",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-03",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-03T09:30:00+08:00",
-          "reason": "T-2净流-4648.16出逃，克隆dig_8b，缺乏席位/封成比/VWAP，无可量化失效阈值",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "600033.SH",
-          "name": "福建高速",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-03",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-03T09:30:00+08:00",
-          "reason": "sector_rel_strength_3d=-1.733弱市独食，克隆模式，缺席位与封成比，无可量化竞价锚点",
+          "reason": "提交时已过目标日09:25竞价截点，且卡内无盘中可观察条件（intraday_support/invalidation），失效条件不可验证",
           "signal_boundary": "not_a_trading_signal"
         }
       ],
       "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261202-t_pullback.json",
-        "bytes": 45957,
-        "sha256": "18e5909249afadeb07c7662ee4d1ef383f1d7fe872d04521f1edf64b85420021",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 4 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 2 张。"
     },
     "T_FIRST_BOARD": {
       "run_id": "20261202-firstboard-v26",
       "status": "held_not_released",
       "release_status": "held_not_released",
-      "research_status": "rejected_by_local_v38_gate",
+      "research_status": "qa_all_rejected",
       "precheck_status": "passed",
-      "card_count": 0,
+      "card_count": 3,
       "released_count": 0,
-      "held_count": 0,
+      "held_count": 3,
       "withdrawn_count": 0,
-      "held_candidates": [],
+      "held_candidates": [
+        {
+          "code": "600198.SH",
+          "name": "大唐电信",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-12-03",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-12-03T09:30:00+08:00",
+          "reason": "主动净卖-5935.75万且dig_8b trap_risk，席位全缺失，违背出货陷阱红线；close-vwap仅+0.09支撑脆弱，非可量化竞价锚点。",
+          "signal_boundary": "not_a_trading_signal"
+        },
+        {
+          "code": "603881.SH",
+          "name": "数据港",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-12-03",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-12-03T09:30:00+08:00",
+          "reason": "主动净卖-30648.6万池内第2大且trap_risk，席位全缺失，出货陷阱一票否决；炸板重封open_num=1非可量化T+1失效阈值。",
+          "signal_boundary": "not_a_trading_signal"
+        },
+        {
+          "code": "300366.SZ",
+          "name": "创意信息",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-12-03",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-12-03T09:30:00+08:00",
+          "reason": "主动净卖-31950.18万池内最大且trap_risk，20cm涨停次日回落风险高，席位缺失，违背脉冲追高/出货红线。",
+          "signal_boundary": "not_a_trading_signal"
+        }
+      ],
       "released_cards": [],
       "qa": {
+        "path": "runtime/qa/postclose-qa-20261202-t_first_board.json",
+        "bytes": 38199,
+        "sha256": "b0fae263038644806c7fe8f9ed8023db180cf34dbb480549cf413b9e7d3c418c",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 3 张。"
     }
   },
   "released_count": 0,
