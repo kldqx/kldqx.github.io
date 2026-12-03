@@ -3,11 +3,11 @@
   "signal_boundary": "not_a_trading_signal",
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
-  "status": "held_not_released",
-  "phase": "T-1_POSTMARKET",
+  "status": "ready",
+  "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-03T09:59:03+08:00",
-  "source_label": "2026-12-02盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-03）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-03T10:52:10+08:00",
+  "source_label": "2026-12-03 09:25首板T线快车道（合同 v3.6 + V38.8）：放行 4 张观察卡（先锋电子/秦川物联/丰立智能/金杨精密）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-02",
   "run_id": "20261202-dual-v31-t1203",
   "target_trade_date": "2026-12-03",
@@ -17,8 +17,8 @@
     "research_date": "2026-12-02",
     "target_trade_date": "2026-12-03",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "held_not_released",
-    "monitoring_handoff": false,
+    "status": "released_observation",
+    "monitoring_handoff": true,
     "qa_completed_at": "2026-12-03T09:59:03+08:00"
   },
   "lines": {
@@ -69,12 +69,12 @@
     },
     "T_FIRST_BOARD": {
       "run_id": "20261202-firstboard-v26",
-      "status": "held_not_released",
-      "release_status": "held_not_released",
+      "status": "released_observation",
+      "release_status": "released_observation",
       "research_status": "qa_all_rejected",
       "precheck_status": "passed",
       "card_count": 3,
-      "released_count": 0,
+      "released_count": 4,
       "held_count": 3,
       "withdrawn_count": 0,
       "held_candidates": [
@@ -118,7 +118,44 @@
           "signal_boundary": "not_a_trading_signal"
         }
       ],
-      "released_cards": [],
+      "released_cards": [
+        {
+          "code": "002767.SZ",
+          "name": "先锋电子",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T1_CORE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": []
+        },
+        {
+          "code": "688528.SH",
+          "name": "秦川物联",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T1_CORE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": []
+        },
+        {
+          "code": "301368.SZ",
+          "name": "丰立智能",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": []
+        },
+        {
+          "code": "301210.SZ",
+          "name": "金杨精密",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": []
+        }
+      ],
       "qa": {
         "path": "runtime/qa/postclose-qa-20261202-t_first_board.json",
         "bytes": 38199,
@@ -126,12 +163,256 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 3 张。"
+      "reason": "09:25首板快车道放行 4 张观察卡（先锋电子/秦川物联/丰立智能/金杨精密）。"
     }
   },
   "released_count": 0,
   "released_cards": [],
   "stocks": [
+    {
+      "code": "002767.SZ",
+      "name": "先锋电子",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [],
+      "price": 15.68,
+      "change_pct": 5.02,
+      "source_data_at": "2026-12-03T09:25:00+08:00",
+      "observed_at": "2026-12-03T10:52:10+08:00",
+      "target_trade_date": "2026-12-03",
+      "seed_trade_date": "2026-12-03",
+      "benchmark": {
+        "open_pct": 5.02,
+        "sectors": [
+          "BK0545"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+        "auction_gate_authority": "system_deterministic_v388_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0545)领涨开盘+5.02%，结合V38.8与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.6+V38.8)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "CONFIRMED(09:25强势板块首板快车道 +5.02%)",
+      "auction_reason": "开盘涨幅+0.0%~+5.5%; 09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+      "cycle_position": "T=2026-12-03 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "origin_batch_id": "20261203-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
+    {
+      "code": "688528.SH",
+      "name": "秦川物联",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [],
+      "price": 8.07,
+      "change_pct": 4.8,
+      "source_data_at": "2026-12-03T09:25:00+08:00",
+      "observed_at": "2026-12-03T10:52:10+08:00",
+      "target_trade_date": "2026-12-03",
+      "seed_trade_date": "2026-12-03",
+      "benchmark": {
+        "open_pct": 4.8,
+        "sectors": [
+          "BK0545"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+        "auction_gate_authority": "system_deterministic_v388_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0545)领涨开盘+4.80%，结合V38.8与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.6+V38.8)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "CONFIRMED(09:25强势板块首板快车道 +4.80%)",
+      "auction_reason": "开盘涨幅+0.0%~+5.5%; 09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+      "cycle_position": "T=2026-12-03 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "origin_batch_id": "20261203-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
+    {
+      "code": "301368.SZ",
+      "name": "丰立智能",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [],
+      "price": 39.5,
+      "change_pct": 4.19,
+      "source_data_at": "2026-12-03T09:25:00+08:00",
+      "observed_at": "2026-12-03T10:52:10+08:00",
+      "target_trade_date": "2026-12-03",
+      "seed_trade_date": "2026-12-03",
+      "benchmark": {
+        "open_pct": 4.19,
+        "sectors": [
+          "BK0545"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+        "auction_gate_authority": "system_deterministic_v388_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0545)领涨开盘+4.19%，结合V38.8与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.6+V38.8)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "CONFIRMED(09:25强势板块首板快车道 +4.19%)",
+      "auction_reason": "开盘涨幅+0.0%~+5.5%; 09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+      "cycle_position": "T=2026-12-03 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "origin_batch_id": "20261203-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
+    {
+      "code": "301210.SZ",
+      "name": "金杨精密",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [],
+      "price": 31.0,
+      "change_pct": 3.44,
+      "source_data_at": "2026-12-03T09:25:00+08:00",
+      "observed_at": "2026-12-03T10:52:10+08:00",
+      "target_trade_date": "2026-12-03",
+      "seed_trade_date": "2026-12-03",
+      "benchmark": {
+        "open_pct": 3.44,
+        "sectors": [
+          "BK1033"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+        "auction_gate_authority": "system_deterministic_v388_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK1033)领涨开盘+3.44%，结合V38.8与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.6+V38.8)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "CONFIRMED(09:25强势板块首板快车道 +3.44%)",
+      "auction_reason": "开盘涨幅+0.0%~+5.5%; 09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+      "cycle_position": "T=2026-12-03 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日开盘/冲高兑现观察；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割）",
+      "origin_batch_id": "20261203-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "600388.SH",
       "name": "紫金龙净",
