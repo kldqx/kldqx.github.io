@@ -98,6 +98,7 @@
       <div class="detail-metrics"><div><small>目标日收盘基准</small><strong>${n(r.baseline?.price)}</strong></div><div><small>${before?'选中日成交额':'原协议防守参考价'}</small><strong>${before?(M.numeric(selectedDay?.amount)?n(selectedDay.amount/1e8)+' 亿':'—'):n(def.line)}</strong></div><div><small>选中日距日高</small><strong class="${tone(pullback)}">${pct(pullback)}</strong></div><div><small>${before?'原依据版本':'相对记录离场价'}</small><strong>${before?1+(r.revisions?.length||0):pct(M.afterExit(r,selectedDay))}</strong></div></div></section>
       <section class="panel"><div class="section-head"><h3>${before?'三日证据对照':'逐日跟踪记录'}</h3><small>${before?'价格和成交量是事实；不自动推导资金主体或洗盘结论':'涨跌为基准对比，非账户收益；事后高点不代表可成交机会'}</small></div><div class="table-scroll">${dayTable(r)}</div></section>
       <div class="evidence-grid"><section class="panel"><div class="section-head"><h3>${before?'已存依据与记录':'原离场协议与记录'}</h3><small>原文保留</small></div><div class="copy">${before?originalBlock(r):exitBlock(r,def)}</div></section><section class="panel"><div class="section-head"><h3>${before?'目标日状态与实际表现':'事件与后续验证'}</h3><small>按已取得的记录展示</small></div><div class="copy">${before?tDayBlock(r):eventsBlock(r,def)}</div></section></div>
+      ${liveDigBlock(r)}
       <section class="panel"><details><summary>数据来源、时间口径与后续修订 (${r.revisions?.length||0})</summary><p>目标日归属：${esc(r.date_basis)}\n原依据首次保存：${esc(briefTime(r.first_observed_at))}（采集保存时间，不代替研究发布时间）\n批次：${esc(r.batch_id)}\n日线：本地工程日线缓存；当前采样：腾讯行情；分钟回填：保留原 feed 来源。\n${esc(r.calendar_available?'交易日历覆盖本观察窗口。':'交易日历未覆盖完整窗口，未推算未知日期。')}\n数据生成时间不代表行情实时；缺少日期的资金、板块与异常因子不拆分填入每日。</p>${(r.revisions||[]).map(v=>`<p>后续版本 · ${esc(briefTime(v.observed_at))}\n${esc(text(v.hypothesis))}</p>`).join('')}</details></section>`;
     $('detail').querySelectorAll('[data-scope]').forEach(b=>b.onclick=()=>{scope=b.dataset.scope;renderDetail(r);});
   }
@@ -111,6 +112,17 @@
   function tDayBlock(r) {
     const d=r.days?.['0']||{};
     return `<dl><dt>目标日 / 行情日期</dt><dd>${esc(r.t_date)} / ${esc(d.date||'缺数据')}</dd><dt>开盘 / 最新或收盘</dt><dd>${n(d.open)} / ${n(M.value(d))}</dd><dt>日内最高 / 最低</dt><dd>${n(d.high)} / ${n(d.low)}</dd><dt>竞价与条件记录（原文）</dt><dd>${esc(text(r.original?.auction_reason))}</dd></dl><p>个股资金、板块每日变化和异常特征，需要带日期的原始证据；现有三日汇总不冒充逐日验证。</p>`;
+  }
+  function liveDigBlock(r) {
+    const ld=r.live_dig_8b;
+    if(!ld || typeof ld!=='object')return '';
+    const hintMap={ENTRY_CONFIRM:'强势特征一致 (非交易信号)',CAUTION_TRAP:'诱多/撤单风险提示',EXIT_WARNING:'量化对倒/派发警示',NEUTRAL:'中性观察'};
+    const hintLabel=hintMap[ld.signal_hint]||ld.signal_hint||'中性观察';
+    const cases=Array.isArray(ld.similar_cases)?ld.similar_cases:[];
+    const casesHtml=cases.length
+      ? `<ul class="timeline">${cases.map(c=>`<li><strong>${esc(c.case_id||'历史案卷')}</strong> · ${esc(c.pattern||'—')} (相似度 ${c.sim!=null?esc(String(c.sim)):'—'}${c.t1_ret!=null?' · T+1 '+esc(String(c.t1_ret))+'%':''})</li>`).join('')}</ul>`
+      : '<p class="sub">暂无历史相似案卷命中（未建库或低于相似度阈值）。</p>';
+    return `<section class="panel"><div class="section-head"><h3>L2 微观行为与历史案卷挖坟 (8B)</h3><small>${esc(ld.phase||'live')} · ${esc(ld.signal_boundary||'not_a_trading_signal')}</small></div><div class="copy"><dl><dt>行为原型 / 相似度</dt><dd>${esc(ld.pattern||'—')} (${ld.sim!=null?esc(String(ld.sim)):'—'})</dd><dt>相对 Margin / 分层</dt><dd>${ld.margin!=null?esc(String(ld.margin)):'—'} · ${esc(ld.pattern_tier||'NEUTRAL')}</dd><dt>盘口提示 (非下单信号)</dt><dd>${esc(hintLabel)}</dd></dl>${casesHtml}</div></section>`;
   }
   function eventsBlock(r,def) {
     return `<ol class="timeline"><li><strong>目标日 ${esc(r.t_date)}</strong><br>收盘基准 ${n(r.baseline?.price)}，未用作实际入场价。</li><li><strong>目标日后第 1 日 · 原条件观察</strong><br>${def.at?'首次记录价位触及 '+esc(briefTime(def.at)):'未取得可定位的首次触发时间。'}<br>${r.exit?.reported?esc(r.exit.note || '原记录已报告离场'):'尚无明确离场记录。'}</li><li><strong>目标日后第 2～3 日 · 后续验证</strong><br>${r.exit?.price?'对照记录离场价观察后续变化。':'缺少记录离场价，暂不计算“卖早 / 避开回撤”的幅度。'}<br>行情缺失或未到观察日时保持空白。</li></ol>`;

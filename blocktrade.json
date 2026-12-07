@@ -1,9 +1,9 @@
 {
  "signal_boundary": "not_a_trading_signal",
- "generated_at": "2026-11-30T21:47:44.955293+08:00",
- "generated_at_utc": "2026-11-30T13:47:44.955293+00:00",
+ "generated_at": "2026-12-07T21:45:12.440873+08:00",
+ "generated_at_utc": "2026-12-07T13:45:12.440873+00:00",
  "collector_role": "Gemini 3.8 采集子代理",
- "task_date": "2026-11-30",
+ "task_date": "2026-12-07",
  "note": "当日2026-11-11大宗交易DFCF盘中未发布(源返回空), 本文件为最新完整日2026-11-10; 机构专用标记=买/卖方营业部含'机构专用'",
  "schema": "macro-blocktrade/v1",
  "category": "大宗交易",
@@ -14,72 +14,12 @@
    "page": "https://data.eastmoney.com/dzjy/dzjy_mrmx.html"
   }
  ],
- "trade_date": "2026-11-30",
- "count": 89,
+ "trade_date": "2026-12-07",
+ "count": 82,
  "total_count_source": 90,
  "rows": [
   {
-   "trade_date": "2026-11-30",
-   "code": "300750",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "002475",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "002371",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "000301",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688256",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "159980",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
    "code": "563360",
    "name": null,
    "price": null,
@@ -89,17 +29,7 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "517180",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
    "code": "603766",
    "name": null,
    "price": null,
@@ -109,8 +39,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688783",
+   "trade_date": "2026-12-07",
+   "code": "301263",
    "name": null,
    "price": null,
    "vol": null,
@@ -119,8 +49,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "159977",
+   "trade_date": "2026-12-07",
+   "code": "180601",
    "name": null,
    "price": null,
    "vol": null,
@@ -129,8 +59,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "300918",
+   "trade_date": "2026-12-07",
+   "code": "603358",
    "name": null,
    "price": null,
    "vol": null,
@@ -139,8 +69,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "603681",
+   "trade_date": "2026-12-07",
+   "code": "002594",
    "name": null,
    "price": null,
    "vol": null,
@@ -149,8 +79,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688097",
+   "trade_date": "2026-12-07",
+   "code": "601677",
    "name": null,
    "price": null,
    "vol": null,
@@ -159,8 +89,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600221",
+   "trade_date": "2026-12-07",
+   "code": "688795",
    "name": null,
    "price": null,
    "vol": null,
@@ -169,8 +99,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920157",
+   "trade_date": "2026-12-07",
+   "code": "688795",
    "name": null,
    "price": null,
    "vol": null,
@@ -179,8 +109,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688535",
+   "trade_date": "2026-12-07",
+   "code": "688795",
    "name": null,
    "price": null,
    "vol": null,
@@ -189,8 +119,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "001233",
+   "trade_date": "2026-12-07",
+   "code": "601328",
    "name": null,
    "price": null,
    "vol": null,
@@ -199,8 +129,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688727",
+   "trade_date": "2026-12-07",
+   "code": "601066",
    "name": null,
    "price": null,
    "vol": null,
@@ -209,8 +139,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688082",
+   "trade_date": "2026-12-07",
+   "code": "600919",
    "name": null,
    "price": null,
    "vol": null,
@@ -219,8 +149,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "601005",
+   "trade_date": "2026-12-07",
+   "code": "603358",
    "name": null,
    "price": null,
    "vol": null,
@@ -229,8 +159,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688698",
+   "trade_date": "2026-12-07",
+   "code": "601377",
    "name": null,
    "price": null,
    "vol": null,
@@ -239,8 +169,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920171",
+   "trade_date": "2026-12-07",
+   "code": "688795",
    "name": null,
    "price": null,
    "vol": null,
@@ -249,8 +179,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "600547",
    "name": null,
    "price": null,
    "vol": null,
@@ -259,8 +189,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "159977",
+   "trade_date": "2026-12-07",
+   "code": "300827",
    "name": null,
    "price": null,
    "vol": null,
@@ -269,8 +199,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301571",
+   "trade_date": "2026-12-07",
+   "code": "688603",
    "name": null,
    "price": null,
    "vol": null,
@@ -279,8 +209,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688205",
+   "trade_date": "2026-12-07",
+   "code": "001221",
    "name": null,
    "price": null,
    "vol": null,
@@ -289,8 +219,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "603370",
+   "trade_date": "2026-12-07",
+   "code": "001221",
    "name": null,
    "price": null,
    "vol": null,
@@ -299,8 +229,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600436",
+   "trade_date": "2026-12-07",
+   "code": "688795",
    "name": null,
    "price": null,
    "vol": null,
@@ -309,7 +239,107 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
+   "code": "600988",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301267",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301127",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "688036",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "300331",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "688575",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "688795",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301267",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301267",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301267",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
    "code": "127112",
    "name": null,
    "price": null,
@@ -319,8 +349,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "127112",
+   "trade_date": "2026-12-07",
+   "code": "600988",
    "name": null,
    "price": null,
    "vol": null,
@@ -329,8 +359,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
+   "trade_date": "2026-12-07",
+   "code": "688603",
    "name": null,
    "price": null,
    "vol": null,
@@ -339,8 +369,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "688603",
    "name": null,
    "price": null,
    "vol": null,
@@ -349,8 +379,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "688765",
    "name": null,
    "price": null,
    "vol": null,
@@ -359,8 +389,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "603091",
+   "trade_date": "2026-12-07",
+   "code": "920475",
    "name": null,
    "price": null,
    "vol": null,
@@ -369,8 +399,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "000100",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -379,8 +409,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
+   "trade_date": "2026-12-07",
+   "code": "508059",
    "name": null,
    "price": null,
    "vol": null,
@@ -389,8 +419,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
+   "trade_date": "2026-12-07",
+   "code": "300331",
    "name": null,
    "price": null,
    "vol": null,
@@ -399,8 +429,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600887",
+   "trade_date": "2026-12-07",
+   "code": "688603",
    "name": null,
    "price": null,
    "vol": null,
@@ -409,8 +439,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "603091",
+   "trade_date": "2026-12-07",
+   "code": "300832",
    "name": null,
    "price": null,
    "vol": null,
@@ -419,8 +449,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688727",
+   "trade_date": "2026-12-07",
+   "code": "002438",
    "name": null,
    "price": null,
    "vol": null,
@@ -429,8 +459,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "517180",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -439,8 +469,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "601127",
+   "trade_date": "2026-12-07",
+   "code": "301127",
    "name": null,
    "price": null,
    "vol": null,
@@ -449,8 +479,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600519",
+   "trade_date": "2026-12-07",
+   "code": "301127",
    "name": null,
    "price": null,
    "vol": null,
@@ -459,8 +489,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600030",
+   "trade_date": "2026-12-07",
+   "code": "301127",
    "name": null,
    "price": null,
    "vol": null,
@@ -469,8 +499,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920009",
+   "trade_date": "2026-12-07",
+   "code": "301127",
    "name": null,
    "price": null,
    "vol": null,
@@ -479,8 +509,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920171",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -489,8 +519,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
+   "trade_date": "2026-12-07",
+   "code": "600620",
    "name": null,
    "price": null,
    "vol": null,
@@ -499,8 +529,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "002947",
+   "trade_date": "2026-12-07",
+   "code": "603638",
    "name": null,
    "price": null,
    "vol": null,
@@ -509,67 +539,7 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688141",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "002493",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "127027",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688293",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688293",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688205",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
    "code": "300073",
    "name": null,
    "price": null,
@@ -579,8 +549,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688503",
+   "trade_date": "2026-12-07",
+   "code": "688603",
    "name": null,
    "price": null,
    "vol": null,
@@ -589,8 +559,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "127027",
+   "trade_date": "2026-12-07",
+   "code": "601318",
    "name": null,
    "price": null,
    "vol": null,
@@ -599,8 +569,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920009",
+   "trade_date": "2026-12-07",
+   "code": "300059",
    "name": null,
    "price": null,
    "vol": null,
@@ -609,8 +579,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "516630",
    "name": null,
    "price": null,
    "vol": null,
@@ -619,8 +589,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
+   "trade_date": "2026-12-07",
+   "code": "603501",
    "name": null,
    "price": null,
    "vol": null,
@@ -629,8 +599,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688009",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -639,8 +609,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688729",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -649,8 +619,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688181",
+   "trade_date": "2026-12-07",
+   "code": "601318",
    "name": null,
    "price": null,
    "vol": null,
@@ -659,8 +629,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "508029",
+   "trade_date": "2026-12-07",
+   "code": "002955",
    "name": null,
    "price": null,
    "vol": null,
@@ -669,8 +639,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "002415",
+   "trade_date": "2026-12-07",
+   "code": "002955",
    "name": null,
    "price": null,
    "vol": null,
@@ -679,8 +649,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "603195",
+   "trade_date": "2026-12-07",
+   "code": "002713",
    "name": null,
    "price": null,
    "vol": null,
@@ -689,8 +659,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "600551",
+   "trade_date": "2026-12-07",
+   "code": "002955",
    "name": null,
    "price": null,
    "vol": null,
@@ -699,8 +669,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "300033",
+   "trade_date": "2026-12-07",
+   "code": "003040",
    "name": null,
    "price": null,
    "vol": null,
@@ -709,8 +679,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688293",
+   "trade_date": "2026-12-07",
+   "code": "003040",
    "name": null,
    "price": null,
    "vol": null,
@@ -719,8 +689,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "003040",
    "name": null,
    "price": null,
    "vol": null,
@@ -729,8 +699,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "003010",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -739,7 +709,47 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
+   "code": "002955",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "002955",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "002955",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "301019",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
    "code": "603370",
    "name": null,
    "price": null,
@@ -749,8 +759,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688293",
+   "trade_date": "2026-12-07",
+   "code": "301267",
    "name": null,
    "price": null,
    "vol": null,
@@ -759,8 +769,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688293",
+   "trade_date": "2026-12-07",
+   "code": "002235",
    "name": null,
    "price": null,
    "vol": null,
@@ -769,8 +779,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301288",
+   "trade_date": "2026-12-07",
+   "code": "601686",
    "name": null,
    "price": null,
    "vol": null,
@@ -779,8 +789,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688105",
+   "trade_date": "2026-12-07",
+   "code": "508050",
    "name": null,
    "price": null,
    "vol": null,
@@ -789,8 +799,8 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "688105",
+   "trade_date": "2026-12-07",
+   "code": "180607",
    "name": null,
    "price": null,
    "vol": null,
@@ -799,97 +809,7 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "301328",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688727",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688727",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688727",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688727",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "688727",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "300371",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "920429",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
-   "code": "123262",
-   "name": null,
-   "price": null,
-   "vol": null,
-   "amt": null,
-   "buyer": null,
-   "seller": null
-  },
-  {
-   "trade_date": "2026-11-30",
+   "trade_date": "2026-12-07",
    "code": "123088",
    "name": null,
    "price": null,
@@ -899,8 +819,18 @@
    "seller": null
   },
   {
-   "trade_date": "2026-11-30",
-   "code": "920819",
+   "trade_date": "2026-12-07",
+   "code": "508017",
+   "name": null,
+   "price": null,
+   "vol": null,
+   "amt": null,
+   "buyer": null,
+   "seller": null
+  },
+  {
+   "trade_date": "2026-12-07",
+   "code": "180701",
    "name": null,
    "price": null,
    "vol": null,
