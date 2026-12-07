@@ -160,7 +160,7 @@
    "l2_mother": null,
    "l2_seat_fp": null,
    "risk_badges": [],
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "t_close": 10.4,
    "t_chg": -4.67,
    "t1_open": 10.22,
@@ -192,7 +192,7 @@
    "l2_mother": null,
    "l2_seat_fp": null,
    "risk_badges": [],
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "t_close": 10.8,
    "t_chg": 3.95,
    "t1_open": 10.69,
@@ -224,7 +224,7 @@
    "l2_mother": null,
    "l2_seat_fp": null,
    "risk_badges": [],
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "t_close": 14.02,
    "t_chg": 0.86,
    "t1_open": 13.4,
@@ -238,7 +238,7 @@
   {
    "code": "002949.SZ",
    "name": "华阳国际",
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "line": "T_PULLBACK",
    "research_line": "T_PULLBACK",
    "status": "released_observation",
@@ -329,7 +329,7 @@
   {
    "code": "002987.SZ",
    "name": "京北方",
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "line": "T_PULLBACK",
    "research_line": "T_PULLBACK",
    "status": "released_observation",
@@ -420,7 +420,7 @@
   {
    "code": "000948.SZ",
    "name": "南天信息",
-   "phase": "T+1_EXIT_DONE",
+   "phase": "T-1_POSTMARKET",
    "line": "T_PULLBACK",
    "research_line": "T_PULLBACK",
    "status": "released_observation",
@@ -3012,6 +3012,6 @@
   "status": "clean",
   "critical_alert_count": 0
  },
- "manual_sync_at": "2026-12-07T11:00:00+08:00",
+ "manual_sync_at": "2026-12-07T11:05:00+08:00",
  "manual_sync_note": "handoff断链期间手工同步T/T+1真实数据, 21:30正式流程恢复后覆盖"
 }
