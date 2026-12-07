@@ -3,11 +3,11 @@
   "signal_boundary": "not_a_trading_signal",
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
-  "status": "ready",
+  "status": "held_not_released",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-08T00:01:13+08:00",
-  "source_label": "2026-12-07盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（长川科技，目标观察日 2026-12-08）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-08T00:57:17+08:00",
+  "source_label": "2026-12-07盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-08）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-07",
   "run_id": "20261207-dual-v31-t1208",
   "target_trade_date": "2026-12-08",
@@ -17,70 +17,28 @@
     "research_date": "2026-12-07",
     "target_trade_date": "2026-12-08",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "released_observation",
-    "monitoring_handoff": true,
-    "qa_completed_at": "2026-12-08T00:01:13+08:00"
+    "status": "held_not_released",
+    "monitoring_handoff": false,
+    "qa_completed_at": "2026-12-08T00:57:17+08:00"
   },
   "lines": {
     "T_PULLBACK": {
       "run_id": "20261207-postmarket-v37",
-      "status": "released_observation",
-      "release_status": "released_observation",
-      "research_status": "completed",
+      "status": "held_not_released",
+      "release_status": "held_not_released",
+      "research_status": "empty_input_pool",
       "precheck_status": "passed",
-      "card_count": 2,
-      "released_count": 1,
-      "held_count": 1,
+      "card_count": 0,
+      "released_count": 0,
+      "held_count": 0,
       "withdrawn_count": 0,
-      "held_candidates": [
-        {
-          "code": "002093.SZ",
-          "name": "国脉科技",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-08",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-08T09:30:00+08:00",
-          "reason": "DEFENSIVE_WEAK弱市中pct=3.22%且close<vwap、tail_wan<0，构成脉冲追高/出货陷阱红线；l2缺失无法核验席位指纹，override_evidence凭空断言非出货陷阱，一票否决。",
-          "signal_boundary": "not_a_trading_signal"
-        }
-      ],
-      "released_cards": [
-        {
-          "code": "300604.SZ",
-          "name": "长川科技",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261207-postmarket-v37/research_cards_20261208.json",
-          "card_sha256": "ca0169ef7e6027486a3ab0d1050ea99c91aeeaef87471451653bf4ed9c92cde6",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": {
-            "regime": "DEFENSIVE_WEAK",
-            "spoon": 0.361111,
-            "up_ratio": 0.327332,
-            "amt_vs_ma5": 0.4969,
-            "prev_lu_oc": -1.2055,
-            "seal_rate": null,
-            "seal_rate_gap": "closing_limit_summary_missing",
-            "exogenous_pulse": false
-          },
-          "l2_t1_pending": true,
-          "seat_intel": null,
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        }
-      ],
+      "held_candidates": [],
+      "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261207-t_pullback.json",
-        "bytes": 16085,
-        "sha256": "8065ab40a137ae73100cf68d61878c89389b5d5cbde66bfe828ce4b265874180",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 1 张观察卡，暂扣/剔除 1 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
       "run_id": "20261207-firstboard-v26",
@@ -88,37 +46,11 @@
       "release_status": "held_not_released",
       "research_status": "qa_all_rejected",
       "precheck_status": "passed",
-      "card_count": 3,
+      "card_count": 2,
       "released_count": 0,
-      "held_count": 3,
+      "held_count": 2,
       "withdrawn_count": 0,
       "held_candidates": [
-        {
-          "code": "002195.SZ",
-          "name": "岩山科技",
-          "research_line": "T_FIRST_BOARD",
-          "target_trade_date": "2026-12-08",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-08T09:30:00+08:00",
-          "reason": "l2缺失且active_net_wan/seat全缺，无法核验出货陷阱与盘中资金斜率；sector_rel_strength_3d=0.699弱于绿康生化2.182，同梯队劣卡；竞价/VWAP/失效阈值缺少可量化T日09:25支撑。",
-          "signal_boundary": "not_a_trading_signal"
-        },
-        {
-          "code": "603118.SH",
-          "name": "共进股份",
-          "research_line": "T_FIRST_BOARD",
-          "target_trade_date": "2026-12-08",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-08T09:30:00+08:00",
-          "reason": "sector_rel_strength_3d=-1.144板块拖累且l2/seat/active_net_wan全缺，无法核验出货与盘中支撑；同池绿康生化板块强度2.182更优，明显劣卡。",
-          "signal_boundary": "not_a_trading_signal"
-        },
         {
           "code": "002868.SZ",
           "name": "绿康生化",
@@ -129,128 +61,37 @@
           "observation_eligible": false,
           "monitoring_eligible": false,
           "deadline": "2026-12-08T09:30:00+08:00",
-          "reason": "l2/seat/active_net_wan全缺，无法核验出货陷阱与盘中资金；题材冷门关注度低，次日跟风不足兑现压力大；缺少可量化T日09:25竞价与失效阈值。",
+          "reason": "缺失Venvoo L2主动净买、尾盘净流、买卖席位轧差、封成比与VWAP实测值，凭空编造vwap_support=19.25与seal_quality=30.65，违背事实口径真实性；无09:25竞价与T+1 Exit 8/14:55可量化失效阈值，不可观测。",
+          "signal_boundary": "not_a_trading_signal"
+        },
+        {
+          "code": "003005.SZ",
+          "name": "竞业达",
+          "research_line": "T_FIRST_BOARD",
+          "target_trade_date": "2026-12-08",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-12-08T09:30:00+08:00",
+          "reason": "缺失Venvoo L2主动净买、尾盘净流、买卖席位轧差、封成比与VWAP实测值，凭空编造vwap_support=20.45与seal_quality=26.67，违背事实口径真实性；无09:25竞价与T+1 Exit 8/14:55可量化失效阈值，不可观测。",
           "signal_boundary": "not_a_trading_signal"
         }
       ],
       "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261207-t_first_board.json",
-        "bytes": 32532,
-        "sha256": "d124122798074fce479a15f3446a33d5e956df9e26a2953db4a61ac4c4e7c938",
+        "path": "runtime/qa/postclose-qa-20261207-t_first_board-005717.json",
+        "bytes": 31033,
+        "sha256": "25bd25110da059d52b46282ea6c5821f75fad7b3fbfebc27a2250ced93b101c7",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 3 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 2 张。"
     }
   },
-  "released_count": 1,
-  "released_cards": [
-    {
-      "code": "300604.SZ",
-      "name": "长川科技",
-      "line": "T_PULLBACK",
-      "status": "released_observation",
-      "card": "runtime/runs/20261207-postmarket-v37/research_cards_20261208.json",
-      "card_sha256": "ca0169ef7e6027486a3ab0d1050ea99c91aeeaef87471451653bf4ed9c92cde6",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": {
-        "regime": "DEFENSIVE_WEAK",
-        "spoon": 0.361111,
-        "up_ratio": 0.327332,
-        "amt_vs_ma5": 0.4969,
-        "prev_lu_oc": -1.2055,
-        "seal_rate": null,
-        "seal_rate_gap": "closing_limit_summary_missing",
-        "exogenous_pulse": false
-      },
-      "l2_t1_pending": true,
-      "seat_intel": null,
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
-    }
-  ],
+  "released_count": 0,
+  "released_cards": [],
   "stocks": [
-    {
-      "code": "300604.SZ",
-      "name": "长川科技",
-      "phase": "T-1_POSTMARKET",
-      "line": "T_PULLBACK",
-      "research_line": "T_PULLBACK",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": {
-        "regime": "DEFENSIVE_WEAK",
-        "spoon": 0.361111,
-        "up_ratio": 0.327332,
-        "amt_vs_ma5": 0.4969,
-        "prev_lu_oc": -1.2055,
-        "seal_rate": null,
-        "seal_rate_gap": "closing_limit_summary_missing",
-        "exogenous_pulse": false
-      },
-      "l2_t1_pending": true,
-      "seat_intel": null,
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": 229.68,
-      "change_pct": 1.79,
-      "turnover_yi": 32.5198,
-      "turnover_rate": 4.69,
-      "vwap": 228.46,
-      "vwap_deviation_pct": 0.53,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T00:01:13+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[TRACK_A_PULLBACK] 所属BK1326板块，虽sector_rel_strength_3d=-0.549为负但相对同板块北方华创（-0.782）更优。V38.8实测：vol_r=0.46<=0.75符合缩量回踩特征，ccfs=0.704高于同通道北方华创的0.654，close=229.68>vwap=228.46站稳均价线，net_wan=12788.78>0资金净流入，er_t1=2.77为正。横向对比同通道落选标的北方华创（close<vwap, er_",
-        "target_open_pct": [
-          -2.5,
-          2.0
-        ]
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "开盘涨幅-2.5%~+2.0%",
-          "盘中分时站稳VWAP=228.46或前日低点，且量能维持vol_r<=0.75的缩量结构"
-        ],
-        "invalidation_conditions": [
-          "开盘涨幅<-2.5%",
-          "开盘涨幅>+2.0%",
-          "盘中放量跌破VWAP=228.46或跌破前日低点，且伴随tail_wan持续负值放大"
-        ],
-        "on_reliable_invalidation": "T+1日（2026-12-09）实际成交价严格低于2026-12-08开盘价*0.97触发退出风险观察，或14:55无动能退出观察"
-      },
-      "hypothesis": "[TRACK_A_PULLBACK] 所属BK1326板块，虽sector_rel_strength_3d=-0.549为负但相对同板块北方华创（-0.782）更优。V38.8实测：vol_r=0.46<=0.75符合缩量回踩特征，ccfs=0.704高于同通道北方华创的0.654，close=229.68>vwap=228.46站稳均价线，net_wan=12788.78>0资金净流入，er_t1=2.77为正。横向对比同通道落选标的北方华创（close<vwap, er_t1=-0.3, pct=-1.28%），长川科技在价格承接与资金效率上显著胜出。 | 缩量回踩蓄势形态，资金在VWAP上方持续承接，等待板块轮动或催化剂触发启动，尾盘小幅流出为正常洗盘。",
-      "risk_reason": "tail_wan=-3264.83<0显示尾盘存在资金流出；l2逐笔数据缺失（missing_venvoo_trade_file）无法核验盘中分时承接细节与席位指纹；sector_rel_strength_3d=-0.549为负，板块整体处于弱势，未覆盖T-3~T-5板块启动的具体催化验证。",
-      "qa_verdict": "accepted",
-      "qa_reason": "实测值与pack一致，缩量回踩且close>vwap，优于同池北方华创；具备09:25竞价涨幅-2.5%~+2.0%与VWAP=228.46失效阈值，T+1开盘价*0.97及14:55退出锚点清晰，通过三硬杀。",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳VWAP=228.46或前日低点，且量能维持vol_r<=0.75的缩量结构",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日（2026-12-09）实际成交价严格低于2026-12-08开盘价*0.97触发退出风险观察，或14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
     {
       "code": "002767.SZ",
       "name": "先锋电子",
