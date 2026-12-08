@@ -6,8 +6,8 @@
   "status": "ready",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-08T04:16:15+08:00",
-  "source_label": "2026-12-07盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 9 张观察卡（国脉科技/长川科技/北方华创/至纯科技/青海春天/山西汾酒，目标观察日 2026-12-08）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-08T09:03:56+08:00",
+  "source_label": "2026-12-07盘后双线全链（合同 v3.6 + V38.8，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 4 张观察卡（国脉科技/长川科技/北方华创/至纯科技，目标观察日 2026-12-08）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-07",
   "run_id": "20261207-dual-v31-t1208",
   "target_trade_date": "2026-12-08",
@@ -19,7 +19,7 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "released_observation",
     "monitoring_handoff": true,
-    "qa_completed_at": "2026-12-08T04:16:15+08:00"
+    "qa_completed_at": "2026-12-08T09:03:56+08:00"
   },
   "lines": {
     "T_PULLBACK": {
@@ -138,126 +138,25 @@
       "reason": "本线放行 4 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
-      "run_id": "20261207-firstboard-v26",
-      "status": "released_observation",
-      "release_status": "released_observation",
-      "research_status": "completed",
+      "run_id": "20261207-t_first_board",
+      "status": "held_not_released",
+      "release_status": "held_not_released",
+      "research_status": "unknown",
       "precheck_status": "passed",
-      "card_count": 5,
-      "released_count": 5,
+      "card_count": 0,
+      "released_count": 0,
       "held_count": 0,
       "withdrawn_count": 0,
       "held_candidates": [],
-      "released_cards": [
-        {
-          "code": "600381.SH",
-          "name": "青海春天",
-          "line": "T_FIRST_BOARD",
-          "status": "released_observation",
-          "card": "runtime/runs/postclose-research-20261207.receipt.json",
-          "card_sha256": "41e16f31ef701e789c054ecfc4bd32f1e3feaf208ebfec7a2c7366a23e64772f",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": "NEUTRAL_ROTATION",
-          "l2_t1_pending": false,
-          "seat_intel": {
-            "tags": [],
-            "quant_t0_share": null,
-            "alliance": null,
-            "toxic": false
-          },
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        },
-        {
-          "code": "600809.SH",
-          "name": "山西汾酒",
-          "line": "T_FIRST_BOARD",
-          "status": "released_observation",
-          "card": "runtime/runs/postclose-research-20261207.receipt.json",
-          "card_sha256": "1e0fd9e21bd4458b6cb24e2f94e4c4f94ee9df4ef0d861234bb5a955fd052375",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": "NEUTRAL_ROTATION",
-          "l2_t1_pending": false,
-          "seat_intel": {
-            "tags": [],
-            "quant_t0_share": null,
-            "alliance": null,
-            "toxic": false
-          },
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        },
-        {
-          "code": "002173.SZ",
-          "name": "创新医疗",
-          "line": "T_FIRST_BOARD",
-          "status": "released_observation",
-          "card": "runtime/runs/postclose-research-20261207.receipt.json",
-          "card_sha256": "b90ce4e5983aecfa736b77469b6395c0d16027c563a29dcc8464d5db04273498",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": "NEUTRAL_ROTATION",
-          "l2_t1_pending": false,
-          "seat_intel": {
-            "tags": [],
-            "quant_t0_share": null,
-            "alliance": null,
-            "toxic": false
-          },
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        },
-        {
-          "code": "301061.SZ",
-          "name": "匠心家居",
-          "line": "T_FIRST_BOARD",
-          "status": "released_observation",
-          "card": "runtime/runs/postclose-research-20261207.receipt.json",
-          "card_sha256": "961485567d3d91259951922dfc41878d56db432e681d08fbe30fe3a75beb5abb",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": "NEUTRAL_ROTATION",
-          "l2_t1_pending": false,
-          "seat_intel": {
-            "tags": [],
-            "quant_t0_share": null,
-            "alliance": null,
-            "toxic": false
-          },
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        },
-        {
-          "code": "002868.SZ",
-          "name": "绿康生化",
-          "line": "T_FIRST_BOARD",
-          "status": "released_observation",
-          "card": "runtime/runs/postclose-research-20261207.receipt.json",
-          "card_sha256": "df788884794205adc8f926bfe164c16f62896a23d4c918634335fe513cae7dd9",
-          "tier_level": "T3_DEFENSIVE",
-          "l0_regime": "NEUTRAL_ROTATION",
-          "l2_t1_pending": false,
-          "seat_intel": {
-            "tags": [],
-            "quant_t0_share": null,
-            "alliance": null,
-            "toxic": false
-          },
-          "l2_mother": null,
-          "l2_seat_fp": null,
-          "risk_badges": []
-        }
-      ],
+      "released_cards": [],
       "qa": {
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 5 张观察卡，暂扣/剔除 0 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
     }
   },
-  "released_count": 9,
+  "released_count": 4,
   "released_cards": [
     {
       "code": "002093.SZ",
@@ -354,106 +253,6 @@
       "l2_mother": null,
       "l2_seat_fp": null,
       "risk_badges": []
-    },
-    {
-      "code": "600381.SH",
-      "name": "青海春天",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/postclose-research-20261207.receipt.json",
-      "card_sha256": "41e16f31ef701e789c054ecfc4bd32f1e3feaf208ebfec7a2c7366a23e64772f",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
-    },
-    {
-      "code": "600809.SH",
-      "name": "山西汾酒",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/postclose-research-20261207.receipt.json",
-      "card_sha256": "1e0fd9e21bd4458b6cb24e2f94e4c4f94ee9df4ef0d861234bb5a955fd052375",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
-    },
-    {
-      "code": "002173.SZ",
-      "name": "创新医疗",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/postclose-research-20261207.receipt.json",
-      "card_sha256": "b90ce4e5983aecfa736b77469b6395c0d16027c563a29dcc8464d5db04273498",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
-    },
-    {
-      "code": "301061.SZ",
-      "name": "匠心家居",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/postclose-research-20261207.receipt.json",
-      "card_sha256": "961485567d3d91259951922dfc41878d56db432e681d08fbe30fe3a75beb5abb",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
-    },
-    {
-      "code": "002868.SZ",
-      "name": "绿康生化",
-      "line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "card": "runtime/runs/postclose-research-20261207.receipt.json",
-      "card_sha256": "df788884794205adc8f926bfe164c16f62896a23d4c918634335fe513cae7dd9",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "l2_seat_fp": null,
-      "risk_badges": []
     }
   ],
   "stocks": [
@@ -487,7 +286,7 @@
       "vwap": 7.75,
       "vwap_deviation_pct": -0.65,
       "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
+      "observed_at": "2026-12-08T09:03:56+08:00",
       "target_trade_date": "2026-12-08",
       "seed_trade_date": "2026-12-07",
       "benchmark": {
@@ -559,7 +358,7 @@
       "vwap": 228.46,
       "vwap_deviation_pct": 0.53,
       "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
+      "observed_at": "2026-12-08T09:03:56+08:00",
       "target_trade_date": "2026-12-08",
       "seed_trade_date": "2026-12-07",
       "benchmark": {
@@ -631,7 +430,7 @@
       "vwap": 542.33,
       "vwap_deviation_pct": -0.09,
       "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
+      "observed_at": "2026-12-08T09:03:56+08:00",
       "target_trade_date": "2026-12-08",
       "seed_trade_date": "2026-12-07",
       "benchmark": {
@@ -703,7 +502,7 @@
       "vwap": 18.66,
       "vwap_deviation_pct": -0.11,
       "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
+      "observed_at": "2026-12-08T09:03:56+08:00",
       "target_trade_date": "2026-12-08",
       "seed_trade_date": "2026-12-07",
       "benchmark": {
@@ -733,346 +532,6 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-12-08 09:25 竞价平高开且分时站稳均价线",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "600381.SH",
-      "name": "青海春天",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": null,
-      "change_pct": 8.47,
-      "turnover_yi": null,
-      "turnover_rate": null,
-      "vwap": 5.6,
-      "vwap_deviation_pct": null,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] "
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "2026-12-08 09:25 竞价平高开且分时站稳均价线"
-        ],
-        "invalidation_conditions": [
-          "2026-12-08 09:25 大幅低开或盘中跌破均价线"
-        ],
-        "on_reliable_invalidation": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察"
-      },
-      "hypothesis": "[B_STRONG_TREND] ",
-      "risk_reason": "注意次日竞价承接与板块分化风险",
-      "qa_verdict": "accepted",
-      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-12-08 09:25 竞价平高开且分时站稳均价线",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "600809.SH",
-      "name": "山西汾酒",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": null,
-      "change_pct": 8.54,
-      "turnover_yi": null,
-      "turnover_rate": null,
-      "vwap": 153.07,
-      "vwap_deviation_pct": null,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] "
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "2026-12-08 09:25 竞价平高开且分时站稳均价线"
-        ],
-        "invalidation_conditions": [
-          "2026-12-08 09:25 大幅低开或盘中跌破均价线"
-        ],
-        "on_reliable_invalidation": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察"
-      },
-      "hypothesis": "[B_STRONG_TREND] ",
-      "risk_reason": "注意次日竞价承接与板块分化风险",
-      "qa_verdict": "accepted",
-      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-12-08 09:25 竞价平高开且分时站稳均价线",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "002173.SZ",
-      "name": "创新医疗",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": null,
-      "change_pct": 10.01,
-      "turnover_yi": null,
-      "turnover_rate": null,
-      "vwap": 17.02,
-      "vwap_deviation_pct": null,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[A_FIRST_BOARD] "
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "2026-12-08 09:25 竞价平高开且分时站稳均价线"
-        ],
-        "invalidation_conditions": [
-          "2026-12-08 09:25 大幅低开或盘中跌破均价线"
-        ],
-        "on_reliable_invalidation": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察"
-      },
-      "hypothesis": "[A_FIRST_BOARD] ",
-      "risk_reason": "注意次日竞价承接与板块分化风险",
-      "qa_verdict": "accepted",
-      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-12-08 09:25 竞价平高开且分时站稳均价线",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "301061.SZ",
-      "name": "匠心家居",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": null,
-      "change_pct": 19.06,
-      "turnover_yi": null,
-      "turnover_rate": null,
-      "vwap": 49.6,
-      "vwap_deviation_pct": null,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[B_STRONG_TREND] "
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "2026-12-08 09:25 竞价平高开且分时站稳均价线"
-        ],
-        "invalidation_conditions": [
-          "2026-12-08 09:25 大幅低开或盘中跌破均价线"
-        ],
-        "on_reliable_invalidation": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察"
-      },
-      "hypothesis": "[B_STRONG_TREND] ",
-      "risk_reason": "注意次日竞价承接与板块分化风险",
-      "qa_verdict": "accepted",
-      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
-      "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "2026-12-08 09:25 竞价平高开且分时站稳均价线",
-      "cycle_position": "T-1(2026-12-07盘后定案) -> T=2026-12-08 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
-      "exit_rule_T1": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察",
-      "origin_batch_id": "20261207-dual-v31-t1208",
-      "events": [],
-      "points": [],
-      "gaps": []
-    },
-    {
-      "code": "002868.SZ",
-      "name": "绿康生化",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "released_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T3_DEFENSIVE",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "seat_intel": {
-        "tags": [],
-        "quant_t0_share": null,
-        "alliance": null,
-        "toxic": false
-      },
-      "l2_mother": null,
-      "risk_badges": [],
-      "price": null,
-      "change_pct": 10.01,
-      "turnover_yi": null,
-      "turnover_rate": null,
-      "vwap": 17.81,
-      "vwap_deviation_pct": null,
-      "source_data_at": "2026-12-07T15:00:00+08:00",
-      "observed_at": "2026-12-08T04:16:15+08:00",
-      "target_trade_date": "2026-12-08",
-      "seed_trade_date": "2026-12-07",
-      "benchmark": {
-        "desc": "[A_FIRST_BOARD] "
-      },
-      "original_conditions": {
-        "trade_date": "2026-12-08",
-        "deadline_at": "2026-12-08T09:30:00+08:00",
-        "support_conditions": [
-          "2026-12-08 09:25 竞价平高开且分时站稳均价线"
-        ],
-        "invalidation_conditions": [
-          "2026-12-08 09:25 大幅低开或盘中跌破均价线"
-        ],
-        "on_reliable_invalidation": "T+1日严格跌破开盘价*0.97触发止损观察 | 14:55无动能退出观察"
-      },
-      "hypothesis": "[A_FIRST_BOARD] ",
-      "risk_reason": "注意次日竞价承接与板块分化风险",
-      "qa_verdict": "accepted",
-      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
-      "adversarial_verdict": "NVIDIA 3.5 独审通过",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "waiting",
-      "original_condition_status": "t_minus1_postmarket",
-      "auction_badge": "T-1_T_FIRST_BOARD",
       "auction_confirmed": false,
       "auction_rejected": false,
       "auction_verdict": "PENDING(2026-12-08 09:25 竞价核验)",
