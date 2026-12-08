@@ -57,6 +57,7 @@
         <div class="section-heading"><h2 id="watchlist-title">股票观察卡</h2><span style="display:flex;gap:10px;align-items:center"><span class="mode-switch" role="group" aria-label="战役时段页面"><a class="mode-button phase-tab" data-phase-filter="T-1_POSTMARKET" href="./sniper.html">今日(T)</a><a class="mode-button phase-tab" data-phase-filter="T-1_PM_WATCH" href="./t-minus1.html">未来(T−)</a><a class="mode-button phase-tab" data-phase-filter="T+1_EXIT_DONE" href="./t-plus1.html">往日(T+)</a></span><button id="toggle-all-details" class="toggle-all-btn" type="button" title="展开/折叠全部详情">展开全部</button><span id="list-caption">一股一卡 · 独立跟踪</span></span></div>
         <p class="session-description">T＝今天的票；T+1＝昨天的票；T−1＝明天的票。均按交易日推进，离场状态单独显示。</p>
         <p id="feed-notice" class="feed-notice" role="status" hidden></p>
+        <p class="phase-hint" style="margin:4px 0 0;font-size:12px;opacity:.65">盘后 T-线推在「未来(T−)」页，目标日当天自动轮转到本页「今日(T)」；「往日(T+)」只放历史兑现。</p>
         <div id="stock-grid" class="stock-grid" aria-label="股票观察卡片"></div>
         <div id="empty-state" class="empty-state"><span class="empty-orbit" aria-hidden="true">◎</span><h3>正在载入观察名单</h3><p>QA 交接到达后，行情与原始观察条件会显示在每只股票的卡片里。</p></div>
       </section>
