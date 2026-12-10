@@ -6,8 +6,8 @@
   "status": "ready",
   "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-11T01:05:34+08:00",
-  "source_label": "2026-12-10盘后双线全链（合同 v3.8 + V38.9，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 5 张观察卡（上海家化/爱美客/宋城演艺/福达股份/望变电气，目标观察日 2026-12-11）。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-11T01:26:35+08:00",
+  "source_label": "2026-12-10盘后双线全链（合同 v3.8 + V38.9，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 6 张观察卡（九号公司/上海家化/爱美客/宋城演艺/福达股份/望变电气，目标观察日 2026-12-11）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-10",
   "run_id": "20261210-dual-v31-t1211",
   "target_trade_date": "2026-12-11",
@@ -19,7 +19,7 @@
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
     "status": "released_observation",
     "monitoring_handoff": true,
-    "qa_completed_at": "2026-12-11T01:05:34+08:00"
+    "qa_completed_at": "2026-12-11T01:26:35+08:00"
   },
   "lines": {
     "T_PULLBACK": {
@@ -29,32 +29,46 @@
       "research_status": "completed",
       "precheck_status": "passed",
       "card_count": 4,
-      "released_count": 3,
-      "held_count": 1,
+      "released_count": 4,
+      "held_count": 0,
       "withdrawn_count": 0,
-      "held_candidates": [
+      "held_candidates": [],
+      "released_cards": [
         {
           "code": "689009.SH",
           "name": "九号公司",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-11",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-11T09:30:00+08:00",
-          "reason": "{'expected_name': '九号公司', 'tencent_name': '九号公司-WD', 'eastmoney_name': '九号公司', 'matched': False, 'tencent_raw': 'v_sh689009=\"1~九号公司-WD~689009~33.93~31.10~31.20~32351742~18854517~13497225~33.93~221~33.92~237~33.91~16~33.90~29~33.89~2~33.94~41~33.95~93~33.97~32~33.98~26~33.99~107~~20261210161458~2.83~9.10~35.11~31.17~33.93/32351742/1085658226~32351742~108566~5.76~18.80~~35.11~31.17~12.67~190.', 'eastmoney_raw': {'version': '467d4ed7679169130549767b1ab5682b', 'result': {'pages': 1, 'data': [{'SECURITY_CODE': '689009', 'SECURITY_NAME_ABBR': '九号公司'}], 'count': 1}, 'success': True, 'message': 'ok', 'code': 0}}",
-          "signal_boundary": "not_a_trading_signal"
-        }
-      ],
-      "released_cards": [
+          "line": "T_PULLBACK",
+          "status": "released_observation",
+          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+          "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
+          "tier_level": "T3_DEFENSIVE",
+          "l0_regime": {
+            "regime": "NEUTRAL_ROTATION",
+            "medium_regime": "BULL_MID",
+            "zz500_close_vs_ma20": 0.9484,
+            "zz500_ret_20": -2.7634,
+            "up_ratio_ma10": 0.522862,
+            "spoon": 0.805555,
+            "up_ratio": 0.834738,
+            "amt_vs_ma5": 1.0435,
+            "prev_lu_oc": 1.6236,
+            "seal_rate": null,
+            "seal_rate_gap": "closing_limit_summary_missing",
+            "exogenous_pulse": false
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": null,
+          "l2_seat_fp": null,
+          "risk_badges": []
+        },
         {
           "code": "600315.SH",
           "name": "上海家化",
           "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-          "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+          "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
           "tier_level": "T2_CAPACITY",
           "l0_regime": {
             "regime": "NEUTRAL_ROTATION",
@@ -81,8 +95,8 @@
           "name": "爱美客",
           "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-          "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+          "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
           "tier_level": "T2_CAPACITY",
           "l0_regime": {
             "regime": "NEUTRAL_ROTATION",
@@ -109,8 +123,8 @@
           "name": "宋城演艺",
           "line": "T_PULLBACK",
           "status": "released_observation",
-          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-          "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+          "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+          "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
           "tier_level": "T2_CAPACITY",
           "l0_regime": {
             "regime": "NEUTRAL_ROTATION",
@@ -134,13 +148,13 @@
         }
       ],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261210-t_pullback-010517.json",
+        "path": "runtime/qa/postclose-qa-20261210-t_pullback-012616.json",
         "bytes": 139174,
-        "sha256": "0cb329b0c56429931c3dd50ad2759928b4270d93ba9ce939d90c3f1932a21862",
+        "sha256": "74a92b81cc00a17922beb86d6bff09b478196e1016f76517fadd84a66119b09c",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 3 张观察卡，暂扣/剔除 1 张。"
+      "reason": "本线放行 4 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
       "run_id": "20261210-firstboard-v26",
@@ -186,8 +200,8 @@
           "name": "福达股份",
           "line": "T_FIRST_BOARD",
           "status": "released_observation",
-          "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_010534.json",
-          "card_sha256": "b1da5692718e137865ae5db6ef7cae5123fc1db09a52ee11c571f327350ddacd",
+          "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_012635.json",
+          "card_sha256": "9dfd525983ca09221b323034e11f28ec1fb49549c80ce487d0e4915678ebfb96",
           "tier_level": "T3_DEFENSIVE",
           "l0_regime": "NEUTRAL_ROTATION",
           "l2_t1_pending": false,
@@ -206,8 +220,8 @@
           "name": "望变电气",
           "line": "T_FIRST_BOARD",
           "status": "released_observation",
-          "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_010534.json",
-          "card_sha256": "b1da5692718e137865ae5db6ef7cae5123fc1db09a52ee11c571f327350ddacd",
+          "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_012635.json",
+          "card_sha256": "9dfd525983ca09221b323034e11f28ec1fb49549c80ce487d0e4915678ebfb96",
           "tier_level": "T3_DEFENSIVE",
           "l0_regime": "NEUTRAL_ROTATION",
           "l2_t1_pending": false,
@@ -223,24 +237,52 @@
         }
       ],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261210-t_first_board-010530.json",
+        "path": "runtime/qa/postclose-qa-20261210-t_first_board-012631.json",
         "bytes": 38758,
-        "sha256": "df1f2955d5f789ef2858509da669fa5761ca9bf02dc04c9869aec58e1a5b8e51",
+        "sha256": "5f2fc76b5b49651a8d3eaea4ce64a7e89e6bcf21f3e439fcea4236b98e89d8db",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
       "reason": "本线放行 2 张观察卡，暂扣/剔除 2 张。"
     }
   },
-  "released_count": 5,
+  "released_count": 6,
   "released_cards": [
+    {
+      "code": "689009.SH",
+      "name": "九号公司",
+      "line": "T_PULLBACK",
+      "status": "released_observation",
+      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+      "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "medium_regime": "BULL_MID",
+        "zz500_close_vs_ma20": 0.9484,
+        "zz500_ret_20": -2.7634,
+        "up_ratio_ma10": 0.522862,
+        "spoon": 0.805555,
+        "up_ratio": 0.834738,
+        "amt_vs_ma5": 1.0435,
+        "prev_lu_oc": 1.6236,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "l2_seat_fp": null,
+      "risk_badges": []
+    },
     {
       "code": "600315.SH",
       "name": "上海家化",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-      "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+      "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
       "tier_level": "T2_CAPACITY",
       "l0_regime": {
         "regime": "NEUTRAL_ROTATION",
@@ -267,8 +309,8 @@
       "name": "爱美客",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-      "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+      "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
       "tier_level": "T2_CAPACITY",
       "l0_regime": {
         "regime": "NEUTRAL_ROTATION",
@@ -295,8 +337,8 @@
       "name": "宋城演艺",
       "line": "T_PULLBACK",
       "status": "released_observation",
-      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_010525.json",
-      "card_sha256": "806cd947d470e4246e52d2f9394df47e1b1e111dee831b22482921d15f400e33",
+      "card": "runtime/runs/20261210-postmarket-v37/research_cards_20261211_012625.json",
+      "card_sha256": "8099e50337049c4a1a0418a9cf398cb6afca958f6424ad8460ec2cf9b0c6cf6b",
       "tier_level": "T2_CAPACITY",
       "l0_regime": {
         "regime": "NEUTRAL_ROTATION",
@@ -323,8 +365,8 @@
       "name": "福达股份",
       "line": "T_FIRST_BOARD",
       "status": "released_observation",
-      "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_010534.json",
-      "card_sha256": "b1da5692718e137865ae5db6ef7cae5123fc1db09a52ee11c571f327350ddacd",
+      "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_012635.json",
+      "card_sha256": "9dfd525983ca09221b323034e11f28ec1fb49549c80ce487d0e4915678ebfb96",
       "tier_level": "T3_DEFENSIVE",
       "l0_regime": "NEUTRAL_ROTATION",
       "l2_t1_pending": false,
@@ -343,8 +385,8 @@
       "name": "望变电气",
       "line": "T_FIRST_BOARD",
       "status": "released_observation",
-      "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_010534.json",
-      "card_sha256": "b1da5692718e137865ae5db6ef7cae5123fc1db09a52ee11c571f327350ddacd",
+      "card": "runtime/runs/20261210-firstboard-v26/research_cards_20261211_012635.json",
+      "card_sha256": "9dfd525983ca09221b323034e11f28ec1fb49549c80ce487d0e4915678ebfb96",
       "tier_level": "T3_DEFENSIVE",
       "l0_regime": "NEUTRAL_ROTATION",
       "l2_t1_pending": false,
@@ -360,6 +402,89 @@
     }
   ],
   "stocks": [
+    {
+      "code": "689009.SH",
+      "name": "九号公司",
+      "phase": "T-1_POSTMARKET",
+      "line": "T_PULLBACK",
+      "research_line": "T_PULLBACK",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T3_DEFENSIVE",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "medium_regime": "BULL_MID",
+        "zz500_close_vs_ma20": 0.9484,
+        "zz500_ret_20": -2.7634,
+        "up_ratio_ma10": 0.522862,
+        "spoon": 0.805555,
+        "up_ratio": 0.834738,
+        "amt_vs_ma5": 1.0435,
+        "prev_lu_oc": 1.6236,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": null,
+      "risk_badges": [],
+      "price": 33.93,
+      "change_pct": 9.1,
+      "turnover_yi": 10.8566,
+      "turnover_rate": 5.76,
+      "vwap": 33.54,
+      "vwap_deviation_pct": 1.16,
+      "source_data_at": "2026-12-10T15:00:00+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
+      "target_trade_date": "2026-12-11",
+      "seed_trade_date": "2026-12-10",
+      "benchmark": {
+        "desc": "[TRACK_A_PULLBACK] Track A唯一候选（池内无其他Track A标的可横向对比）。所属板块BK1522，sector_rel_strength_3d=-0.651（板块3日相对弱势，为最大反证）。V38.9实测：vol_r=0.07（极度缩量，显著低于Track B的2.57-4.19，呈现Track A缩量回踩蓄势特征），ccfs=0.82，amt_r=3.61，er_t1=6.28，net_wan=20766.68万，tail_wan=322.99万",
+        "target_open_pct": [
+          -2.5,
+          2.0
+        ]
+      },
+      "original_conditions": {
+        "trade_date": "2026-12-11",
+        "deadline_at": "2026-12-11T09:30:00+08:00",
+        "support_conditions": [
+          "开盘涨幅-2.5%~+2.0%",
+          "盘中分时站稳VWAP=33.54且净流入维持正值（net_wan>0），量比vol_r从0.07回升至>0.3视为攻击性确认"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<-2.5%",
+          "开盘涨幅>+2.0%",
+          "盘中放量跌破VWAP=33.54或跌破T-1前日低点，且tail_wan转负"
+        ],
+        "on_reliable_invalidation": "T+1（2026-12-11）若实际成交价严格低于当日开盘价*0.97触发退出风险观察，或14:55分时量能萎缩至早盘50%以下无动能退出观察"
+      },
+      "hypothesis": "[TRACK_A_PULLBACK] Track A唯一候选（池内无其他Track A标的可横向对比）。所属板块BK1522，sector_rel_strength_3d=-0.651（板块3日相对弱势，为最大反证）。V38.9实测：vol_r=0.07（极度缩量，显著低于Track B的2.57-4.19，呈现Track A缩量回踩蓄势特征），ccfs=0.82，amt_r=3.61，er_t1=6.28，net_wan=20766.68万，tail_wan=322.99万，close=33.93>vwap=33.54（收盘站稳均价线，资金承接良好）。L2逐笔缺失（missing_venvoo_trade_file），无法核验席位指纹，记为gap。相对Track B落选标的，九号公司vol_r=0.07体现缩量蓄势而非放量分歧，符合T-线Track A通道定义。 | 极度缩量（vol_r=0.07）伴随9.1%涨幅，呈现缩量涨停/接近涨停蓄势结构，次日若板块BK1522未进一步走弱，有望惯性冲高或高位震荡，需观察量能是否从0.07补放至0.3以上确认攻击性。",
+      "risk_reason": "最大反证：所属板块BK1522的sector_rel_strength_3d=-0.651（板块3日相对弱势），若次日板块持续低迷可能拖累个股；L2逐笔文件缺失（missing_venvoo_trade_file），无法验证是否存在机构席位锁仓或游资点火，未查范围包括盘口逐笔净流与L2席位指纹；当日涨幅已达9.1%接近涨停，次日追高空间有限。",
+      "qa_verdict": "accepted",
+      "qa_reason": "Mistral 4 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_PULLBACK",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-12-11 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳VWAP=33.54且净流入维持正值（net_wan>0），量比vol_r从0.07回升至>0.3视为攻击性确认",
+      "cycle_position": "T-1(2026-12-10盘后定案) -> T=2026-12-11 09:25竞价核验 -> T+1破开盘3%或14:55退出观察",
+      "exit_rule_T1": "T+1（2026-12-11）若实际成交价严格低于当日开盘价*0.97触发退出风险观察，或14:55分时量能萎缩至早盘50%以下无动能退出观察",
+      "origin_batch_id": "20261210-dual-v31-t1211",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "600315.SH",
       "name": "上海家化",
@@ -394,7 +519,7 @@
       "vwap": 18.09,
       "vwap_deviation_pct": 1.66,
       "source_data_at": "2026-12-10T15:00:00+08:00",
-      "observed_at": "2026-12-11T01:05:34+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
       "target_trade_date": "2026-12-11",
       "seed_trade_date": "2026-12-10",
       "benchmark": {
@@ -477,7 +602,7 @@
       "vwap": 86.67,
       "vwap_deviation_pct": 2.09,
       "source_data_at": "2026-12-10T15:00:00+08:00",
-      "observed_at": "2026-12-11T01:05:34+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
       "target_trade_date": "2026-12-11",
       "seed_trade_date": "2026-12-10",
       "benchmark": {
@@ -560,7 +685,7 @@
       "vwap": 5.23,
       "vwap_deviation_pct": 1.72,
       "source_data_at": "2026-12-10T15:00:00+08:00",
-      "observed_at": "2026-12-11T01:05:34+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
       "target_trade_date": "2026-12-11",
       "seed_trade_date": "2026-12-10",
       "benchmark": {
@@ -635,7 +760,7 @@
       "vwap": null,
       "vwap_deviation_pct": null,
       "source_data_at": "2026-12-10T15:00:00+08:00",
-      "observed_at": "2026-12-11T01:05:34+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
       "target_trade_date": "2026-12-11",
       "seed_trade_date": "2026-12-10",
       "benchmark": {
@@ -709,7 +834,7 @@
       "vwap": null,
       "vwap_deviation_pct": null,
       "source_data_at": "2026-12-10T15:00:00+08:00",
-      "observed_at": "2026-12-11T01:05:34+08:00",
+      "observed_at": "2026-12-11T01:26:35+08:00",
       "target_trade_date": "2026-12-11",
       "seed_trade_date": "2026-12-10",
       "benchmark": {
