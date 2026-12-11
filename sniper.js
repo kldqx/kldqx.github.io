@@ -456,17 +456,34 @@
     svg.append(refLine, refText, wick, body, highText, lowText);
     miniCol.append(svg);
 
-    // 右侧：买卖动态红绿粗条
+    const isStarBoard = String(stock.code || "").trim().startsWith("68");
+    const outerHands = isStarBoard ? (outer / 100) : outer;
+    const innerHands = isStarBoard ? (inner / 100) : inner;
+
+    const isLimitUpSealed = numeric(stock.b1Vol) && stock.b1Vol > 0 && (!numeric(stock.a1Vol) || stock.a1Vol === 0) && (!numeric(stock.a1Price) || stock.a1Price === 0);
+    const isLimitDownSealed = numeric(stock.a1Vol) && stock.a1Vol > 0 && (!numeric(stock.b1Vol) || stock.b1Vol === 0) && (!numeric(stock.b1Price) || stock.b1Price === 0);
+
+    // 右侧：买卖动态红绿粗条（识别涨停/跌停封死盘口，避免一字板散户砸买一被反直觉画成满绿条）
     const barCol = el("div", "energy-bar-col");
-    
     const header = el("div", "energy-bar-header");
-    header.innerHTML = `<span class="buy-label">🔥 外盘买 ${buyPct}%</span><span class="sell-label">内盘卖 ${sellPct}% 💧</span>`;
-
     const track = el("div", "energy-bar-track");
-    track.innerHTML = `<div class="energy-bar-buy" style="width: ${buyPct}%;"></div><div class="energy-bar-divider"></div><div class="energy-bar-sell" style="width: ${sellPct}%;"></div>`;
-
     const footer = el("div", "energy-bar-footer");
-    footer.innerHTML = `<span>${(outer / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 ¥${b1P} (${b1V}) · 卖一 ¥${a1P} (${a1V})</span><span>${(inner / 10000).toFixed(1)}万手</span>`;
+
+    if (isLimitUpSealed) {
+      const sealHandsStr = stock.b1Vol >= 10000 ? `${(stock.b1Vol / 10000).toFixed(2)}万手` : `${stock.b1Vol}手`;
+      header.innerHTML = `<span class="buy-label">🔥 涨停封死 · 买一封单 ${sealHandsStr}</span><span class="sell-label">成交外盘 ${buyPct}% / 内盘 ${sellPct}%</span>`;
+      track.innerHTML = `<div class="energy-bar-buy" style="width: 100%;"></div>`;
+      footer.innerHTML = `<span>外${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 ¥${b1P} (${b1V}) · 卖一 封死(0)</span><span>内${(innerHands / 10000).toFixed(1)}万手</span>`;
+    } else if (isLimitDownSealed) {
+      const sealHandsStr = stock.a1Vol >= 10000 ? `${(stock.a1Vol / 10000).toFixed(2)}万手` : `${stock.a1Vol}手`;
+      header.innerHTML = `<span class="buy-label">成交外盘 ${buyPct}% / 内盘 ${sellPct}%</span><span class="sell-label">跌停封死 · 卖一封单 ${sealHandsStr} 💧</span>`;
+      track.innerHTML = `<div class="energy-bar-sell" style="width: 100%;"></div>`;
+      footer.innerHTML = `<span>外${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 封死(0) · 卖一 ¥${a1P} (${a1V})</span><span>内${(innerHands / 10000).toFixed(1)}万手</span>`;
+    } else {
+      header.innerHTML = `<span class="buy-label">🔥 外盘买 ${buyPct}%</span><span class="sell-label">内盘卖 ${sellPct}% 💧</span>`;
+      track.innerHTML = `<div class="energy-bar-buy" style="width: ${buyPct}%;"></div><div class="energy-bar-divider"></div><div class="energy-bar-sell" style="width: ${sellPct}%;"></div>`;
+      footer.innerHTML = `<span>${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 ¥${b1P} (${b1V}) · 卖一 ¥${a1P} (${a1V})</span><span>${(innerHands / 10000).toFixed(1)}万手</span>`;
+    }
 
     barCol.append(header, track, footer);
     widget.append(miniCol, barCol);
@@ -1083,10 +1100,40 @@
       const buyPct = totalTradeHand > 0 ? Math.min(95, Math.max(5, Math.round((outerHand / totalTradeHand) * 100))) : 50;
       const sellPct = 100 - buyPct;
 
+      // 实时分时均价 VWAP 计算（兼容 00/30/60 手数与 sh68 科创板股数口径 + 日内高低价物理边界校验）
+      const isStar = /^sh68/i.test(sym);
+      let vwap = null;
+      let rawVol = volHand;
+      let rawAmtYuan = turnoverWan > 0 ? turnoverWan * 10000 : 0;
+      if (parts.length > 35 && parts[35] && parts[35].includes("/")) {
+        const segs = parts[35].split("/");
+        if (segs.length >= 3) {
+          const p35Vol = parseFloat(segs[1]) || 0;
+          const p35Amt = parseFloat(segs[2]) || 0;
+          if (p35Vol > 0 && p35Amt > 0) {
+            rawVol = p35Vol;
+            rawAmtYuan = p35Amt;
+          }
+        }
+      }
+      if (rawVol > 0 && rawAmtYuan > 0 && lowP > 0 && highP > 0) {
+        const loBound = Math.min(lowP, price) * 0.985;
+        const hiBound = Math.max(highP, price) * 1.015;
+        const candShares = isStar ? (rawAmtYuan / rawVol) : (rawAmtYuan / (rawVol * 100));
+        const candAlt = isStar ? (rawAmtYuan / (rawVol * 100)) : (rawAmtYuan / rawVol);
+        if (candShares >= loBound && candShares <= hiBound) {
+          vwap = Math.round(candShares * 1000) / 1000;
+        } else if (candAlt >= loBound && candAlt <= hiBound) {
+          vwap = Math.round(candAlt * 1000) / 1000;
+        }
+      } else if (price > 0 && highP > 0 && highP === lowP) {
+        vwap = price;
+      }
+
       result[sym] = {
         price, prevClose, openP, volHand, turnoverYi, changePct,
         highP, lowP, outerHand, innerHand, b1Price, b1Vol, a1Price, a1Vol,
-        buyPct, sellPct,
+        buyPct, sellPct, vwap,
         sourceDataAt: isoTime
       };
     }
@@ -1139,6 +1186,9 @@
           stock.price = quote.price;
           stock.change_pct = quote.changePct;
           stock.turnover_yi = quote.turnoverYi;
+          if (numeric(quote.vwap) && quote.vwap > 0) {
+            stock.vwap = quote.vwap;
+          }
           stock.vwap_deviation_pct = numeric(stock.price) && stock.price > 0 && numeric(stock.vwap) && stock.vwap > 0
             ? (stock.price / stock.vwap - 1) * 100 : null;
 
@@ -1149,6 +1199,9 @@
             ref.change.className = `stock-change ${tone(quote.changePct)}`;
             if (ref.metricRefs && ref.metricRefs[0]) {
               ref.metricRefs[0].replaceChildren(document.createTextNode(numberText(quote.turnoverYi)), el("small", "", "亿"));
+            }
+            if (ref.metricRefs && ref.metricRefs[1]) {
+              ref.metricRefs[1].textContent = numeric(stock.vwap) && stock.vwap > 0 ? numberText(stock.vwap) : "—";
             }
             if (ref.metricRefs && ref.metricRefs[2]) {
               ref.metricRefs[2].textContent = percent(stock.vwap_deviation_pct);
