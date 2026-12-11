@@ -403,16 +403,22 @@
     const highP = numeric(stock.high) && stock.high > 0 ? Math.max(stock.high, price, openP) : Math.max(price, openP);
     const lowP = numeric(stock.low) && stock.low > 0 ? Math.min(stock.low, price, openP) : Math.min(price, openP);
 
-    const outer = numeric(stock.outerHand) ? stock.outerHand : 50000;
-    const inner = numeric(stock.innerHand) ? stock.innerHand : 45000;
-    const totalHand = outer + inner;
-    const buyPct = totalHand > 0 ? Math.min(95, Math.max(5, Math.round((outer / totalHand) * 100))) : 50;
-    const sellPct = 100 - buyPct;
+    const isStarBoard = /^(?:sh\.?)?68/i.test(String(stock.code || "").trim());
+    const hasOuterInner = numeric(stock.outerHand) && numeric(stock.innerHand) && (stock.outerHand + stock.innerHand) > 0;
+    const outerHands = hasOuterInner ? (isStarBoard ? (stock.outerHand / 100) : stock.outerHand) : null;
+    const innerHands = hasOuterInner ? (isStarBoard ? (stock.innerHand / 100) : stock.innerHand) : null;
+    const totalHand = hasOuterInner ? (stock.outerHand + stock.innerHand) : 0;
+    const buyPct = totalHand > 0 ? Math.min(95, Math.max(5, Math.round((stock.outerHand / totalHand) * 100))) : null;
+    const sellPct = buyPct !== null ? (100 - buyPct) : null;
 
-    const b1P = numeric(stock.b1Price) ? stock.b1Price.toFixed(2) : price.toFixed(2);
-    const b1V = numeric(stock.b1Vol) ? stock.b1Vol : "--";
-    const a1P = numeric(stock.a1Price) ? stock.a1Price.toFixed(2) : (price * 1.001).toFixed(2);
-    const a1V = numeric(stock.a1Vol) ? stock.a1Vol : "--";
+    const b1Hands = numeric(stock.b1Vol) ? (isStarBoard ? (stock.b1Vol / 100) : stock.b1Vol) : null;
+    const a1Hands = numeric(stock.a1Vol) ? (isStarBoard ? (stock.a1Vol / 100) : stock.a1Vol) : null;
+    const fmtHands = (h) => h === null ? "—" : (h >= 10000 ? `${(h / 10000).toFixed(2)}万手` : `${Math.round(h)}手`);
+
+    const b1P = numeric(stock.b1Price) && stock.b1Price > 0 ? `¥${stock.b1Price.toFixed(2)}` : "—";
+    const b1V = b1Hands !== null ? fmtHands(b1Hands) : "—";
+    const a1P = numeric(stock.a1Price) && stock.a1Price > 0 ? `¥${stock.a1Price.toFixed(2)}` : "—";
+    const a1V = a1Hands !== null ? fmtHands(a1Hands) : "—";
 
     // 烛台几何计算 (viewBox 0 0 130 80)
     const minP = Math.min(lowP, prevClose) * 0.998;
@@ -456,12 +462,11 @@
     svg.append(refLine, refText, wick, body, highText, lowText);
     miniCol.append(svg);
 
-    const isStarBoard = String(stock.code || "").trim().startsWith("68");
-    const outerHands = isStarBoard ? (outer / 100) : outer;
-    const innerHands = isStarBoard ? (inner / 100) : inner;
-
-    const isLimitUpSealed = numeric(stock.b1Vol) && stock.b1Vol > 0 && (!numeric(stock.a1Vol) || stock.a1Vol === 0) && (!numeric(stock.a1Price) || stock.a1Price === 0);
-    const isLimitDownSealed = numeric(stock.a1Vol) && stock.a1Vol > 0 && (!numeric(stock.b1Vol) || stock.b1Vol === 0) && (!numeric(stock.b1Price) || stock.b1Price === 0);
+    const isLimitUpSealed = b1Hands !== null && b1Hands > 0 && (!numeric(stock.a1Vol) || stock.a1Vol === 0) && (!numeric(stock.a1Price) || stock.a1Price === 0);
+    const isLimitDownSealed = a1Hands !== null && a1Hands > 0 && (!numeric(stock.b1Vol) || stock.b1Vol === 0) && (!numeric(stock.b1Price) || stock.b1Price === 0);
+    const outerWanStr = outerHands !== null ? `${(outerHands / 10000).toFixed(1)}万手` : "—";
+    const innerWanStr = innerHands !== null ? `${(innerHands / 10000).toFixed(1)}万手` : "—";
+    const pctPairStr = buyPct !== null ? `成交外盘 ${buyPct}% / 内盘 ${sellPct}%` : "成交外内盘 —";
 
     // 右侧：买卖动态红绿粗条（识别涨停/跌停封死盘口，避免一字板散户砸买一被反直觉画成满绿条）
     const barCol = el("div", "energy-bar-col");
@@ -470,19 +475,21 @@
     const footer = el("div", "energy-bar-footer");
 
     if (isLimitUpSealed) {
-      const sealHandsStr = stock.b1Vol >= 10000 ? `${(stock.b1Vol / 10000).toFixed(2)}万手` : `${stock.b1Vol}手`;
-      header.innerHTML = `<span class="buy-label">🔥 涨停封死 · 买一封单 ${sealHandsStr}</span><span class="sell-label">成交外盘 ${buyPct}% / 内盘 ${sellPct}%</span>`;
+      header.innerHTML = `<span class="buy-label">🔥 涨停封死 · 买一封单 ${fmtHands(b1Hands)}</span><span class="sell-label">${pctPairStr}</span>`;
       track.innerHTML = `<div class="energy-bar-buy" style="width: 100%;"></div>`;
-      footer.innerHTML = `<span>外${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 ¥${b1P} (${b1V}) · 卖一 封死(0)</span><span>内${(innerHands / 10000).toFixed(1)}万手</span>`;
+      footer.innerHTML = `<span>外${outerWanStr}</span><span class="quote-b1a1">买一 ${b1P} (${b1V}) · 卖一 封死(0)</span><span>内${innerWanStr}</span>`;
     } else if (isLimitDownSealed) {
-      const sealHandsStr = stock.a1Vol >= 10000 ? `${(stock.a1Vol / 10000).toFixed(2)}万手` : `${stock.a1Vol}手`;
-      header.innerHTML = `<span class="buy-label">成交外盘 ${buyPct}% / 内盘 ${sellPct}%</span><span class="sell-label">跌停封死 · 卖一封单 ${sealHandsStr} 💧</span>`;
+      header.innerHTML = `<span class="buy-label">${pctPairStr}</span><span class="sell-label">跌停封死 · 卖一封单 ${fmtHands(a1Hands)} 💧</span>`;
       track.innerHTML = `<div class="energy-bar-sell" style="width: 100%;"></div>`;
-      footer.innerHTML = `<span>外${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 封死(0) · 卖一 ¥${a1P} (${a1V})</span><span>内${(innerHands / 10000).toFixed(1)}万手</span>`;
-    } else {
+      footer.innerHTML = `<span>外${outerWanStr}</span><span class="quote-b1a1">买一 封死(0) · 卖一 ${a1P} (${a1V})</span><span>内${innerWanStr}</span>`;
+    } else if (buyPct !== null) {
       header.innerHTML = `<span class="buy-label">🔥 外盘买 ${buyPct}%</span><span class="sell-label">内盘卖 ${sellPct}% 💧</span>`;
       track.innerHTML = `<div class="energy-bar-buy" style="width: ${buyPct}%;"></div><div class="energy-bar-divider"></div><div class="energy-bar-sell" style="width: ${sellPct}%;"></div>`;
-      footer.innerHTML = `<span>${(outerHands / 10000).toFixed(1)}万手</span><span class="quote-b1a1">买一 ¥${b1P} (${b1V}) · 卖一 ¥${a1P} (${a1V})</span><span>${(innerHands / 10000).toFixed(1)}万手</span>`;
+      footer.innerHTML = `<span>${outerWanStr}</span><span class="quote-b1a1">买一 ${b1P} (${b1V}) · 卖一 ${a1P} (${a1V})</span><span>${innerWanStr}</span>`;
+    } else {
+      header.innerHTML = `<span class="buy-label">外盘买 —</span><span class="sell-label">内盘卖 —</span>`;
+      track.innerHTML = `<div class="energy-bar-buy" style="width: 0%;"></div><div class="energy-bar-sell" style="width: 0%;"></div>`;
+      footer.innerHTML = `<span>—</span><span class="quote-b1a1">买一 ${b1P} (${b1V}) · 卖一 ${a1P} (${a1V})</span><span>—</span>`;
     }
 
     barCol.append(header, track, footer);
