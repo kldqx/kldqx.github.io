@@ -4,10 +4,10 @@
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
   "status": "ready",
-  "phase": "T-1_POSTMARKET",
+  "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-13T23:35:46+08:00",
-  "source_label": "2026-12-14 盘后狙击线放行 3 张观察卡（三峡旅游/大商股份/光线传媒）；晚间1进2首板已按用户指令暂停，首板票将于09:25快车道产出。signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-14T09:25:56.543673+08:00",
+  "source_label": "2026-12-14 09:25首板T线快车道（合同 v3.8 + V38.9）：放行 4 张观察卡（凯撒文化/上海电影/浙文互联/蓝色光标）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-11",
   "run_id": "20261211-dual-v31-t1214",
   "target_trade_date": "2026-12-14",
@@ -156,16 +156,63 @@
     },
     "T_FIRST_BOARD": {
       "run_id": "20261211-firstboard-v26",
-      "status": "paused_by_user",
-      "release_status": "paused_by_user",
+      "status": "released_observation",
+      "release_status": "released_observation",
       "research_status": "completed",
       "precheck_status": "passed",
       "card_count": 2,
-      "released_count": 0,
+      "released_count": 4,
       "held_count": 0,
       "withdrawn_count": 0,
       "held_candidates": [],
-      "released_cards": [],
+      "released_cards": [
+        {
+          "code": "002425.SZ",
+          "name": "凯撒文化",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T1_CORE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": [
+            "SEAT_INST_NORTHBOUND",
+            "SEAT_ALLIANCE"
+          ]
+        },
+        {
+          "code": "601595.SH",
+          "name": "上海电影",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T1_CORE",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": [
+            "CONTINUOUS_AUCTION_TRACE",
+            "SEAT_HOTMONEY_CORE",
+            "SEAT_INST_NORTHBOUND",
+            "SEAT_ALLIANCE"
+          ]
+        },
+        {
+          "code": "600986.SH",
+          "name": "浙文互联",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": [
+            "CONTINUOUS_AUCTION_TRACE"
+          ]
+        },
+        {
+          "code": "300058.SZ",
+          "name": "蓝色光标",
+          "line": "T_FIRST_BOARD",
+          "status": "released_observation",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": "NEUTRAL_ROTATION",
+          "risk_badges": []
+        }
+      ],
       "qa": {
         "path": "runtime/qa/postclose-qa-20261211-t_first_board.json",
         "bytes": 27536,
@@ -173,7 +220,7 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "2026-12-13 用户指令暂停晚间1进2首板晋级推票；首板线改由09:25强势板块快车道(0进1)产出。"
+      "reason": "09:25首板快车道放行 4 张观察卡（凯撒文化/上海电影/浙文互联/蓝色光标）。"
     }
   },
   "released_count": 5,
@@ -351,6 +398,408 @@
   ],
   "stocks": [
     {
+      "code": "002425.SZ",
+      "name": "凯撒文化",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [
+        "SEAT_INST_NORTHBOUND",
+        "SEAT_ALLIANCE"
+      ],
+      "seat_intel": {
+        "tags": [
+          "INST_NORTHBOUND",
+          "QUANT_T0_CHANNEL",
+          "WATCH_WEAK"
+        ],
+        "quant_t0_share": 0.138,
+        "alliance": {
+          "detected": true,
+          "co_lift_max": 1.55
+        },
+        "toxic": false,
+        "seat_date": "2026-11-18"
+      },
+      "price": 3.03,
+      "change_pct": 4.48,
+      "source_data_at": "2026-12-14T09:25:00+08:00",
+      "observed_at": "2026-12-14T09:25:56.573658+08:00",
+      "target_trade_date": "2026-12-14",
+      "seed_trade_date": "2026-12-14",
+      "benchmark": {
+        "open_pct": 4.48,
+        "sectors": [
+          "BK0486"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+          "近20日龙虎榜席位记忆(2026-11-18): INST_NORTHBOUND/QUANT_T0_CHANNEL"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+        "auction_gate_authority": "system_deterministic_v389_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0486)领涨开盘+4.48%，结合V38.9与Exit 8观察；近20日席位(2026-11-18): INST_NORTHBOUND+QUANT_T0_CHANNEL。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.8+V38.9)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "auction_confirmed",
+      "auction_reason": "auction_support_conditions_met",
+      "cycle_position": "T=2026-12-14 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "origin_batch_id": "20261214-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": [],
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+4.48% / 竞价额0.05亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.573658+08:00",
+        "source_data_at": "2026-12-14T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 3.03,
+        "open_change_pct": 4.48,
+        "turnover_yi": 0.0462,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [+0.0%, +5.5%]",
+            "status": "pass",
+            "observed": "+4.48%",
+            "threshold": "[+0.0%, +5.5%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "turnover_yi": 0.0462
+    },
+    {
+      "code": "601595.SH",
+      "name": "上海电影",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [
+        "CONTINUOUS_AUCTION_TRACE",
+        "SEAT_HOTMONEY_CORE",
+        "SEAT_INST_NORTHBOUND",
+        "SEAT_ALLIANCE"
+      ],
+      "seat_intel": {
+        "tags": [
+          "HOTMONEY_CORE",
+          "INST_NORTHBOUND",
+          "QUANT_T0_CHANNEL"
+        ],
+        "quant_t0_share": 0.256,
+        "alliance": {
+          "detected": true,
+          "co_lift_max": 3.39
+        },
+        "toxic": false,
+        "seat_date": "2026-11-25"
+      },
+      "price": 31.16,
+      "change_pct": 3.01,
+      "source_data_at": "2026-12-14T09:25:54+08:00",
+      "observed_at": "2026-12-14T09:25:56.573658+08:00",
+      "target_trade_date": "2026-12-14",
+      "seed_trade_date": "2026-12-14",
+      "benchmark": {
+        "open_pct": 3.01,
+        "sectors": [
+          "BK0486"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正",
+          "近20日龙虎榜席位记忆(2026-11-25): HOTMONEY_CORE/INST_NORTHBOUND"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+        "auction_gate_authority": "system_deterministic_v389_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0486)领涨开盘+3.01%，结合V38.9与Exit 8观察；近20日席位(2026-11-25): HOTMONEY_CORE+INST_NORTHBOUND。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.8+V38.9)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "auction_confirmed",
+      "auction_reason": "auction_support_conditions_met",
+      "cycle_position": "T=2026-12-14 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "origin_batch_id": "20261214-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": [],
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+3.01% / 竞价额0.09亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.573658+08:00",
+        "source_data_at": "2026-12-14T09:25:54+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 31.16,
+        "open_change_pct": 3.01,
+        "turnover_yi": 0.0858,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [+0.0%, +5.5%]",
+            "status": "pass",
+            "observed": "+3.01%",
+            "threshold": "[+0.0%, +5.5%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "turnover_yi": 0.0858
+    },
+    {
+      "code": "600986.SH",
+      "name": "浙文互联",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [
+        "CONTINUOUS_AUCTION_TRACE"
+      ],
+      "price": 6.58,
+      "change_pct": 3.62,
+      "source_data_at": "2026-12-14T09:25:35+08:00",
+      "observed_at": "2026-12-14T09:25:56.573658+08:00",
+      "target_trade_date": "2026-12-14",
+      "seed_trade_date": "2026-12-14",
+      "benchmark": {
+        "open_pct": 3.62,
+        "sectors": [
+          "BK0486",
+          "BK1293"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+        "auction_gate_authority": "system_deterministic_v389_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0486/BK1293)领涨开盘+3.62%，结合V38.9与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.8+V38.9)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "auction_confirmed",
+      "auction_reason": "auction_support_conditions_met",
+      "cycle_position": "T=2026-12-14 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "origin_batch_id": "20261214-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": [],
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+3.62% / 竞价额0.13亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.573658+08:00",
+        "source_data_at": "2026-12-14T09:25:35+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 6.58,
+        "open_change_pct": 3.62,
+        "turnover_yi": 0.1344,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [+0.0%, +5.5%]",
+            "status": "pass",
+            "observed": "+3.62%",
+            "threshold": "[+0.0%, +5.5%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "turnover_yi": 0.1344
+    },
+    {
+      "code": "300058.SZ",
+      "name": "蓝色光标",
+      "phase": "T_FIRST_BOARD",
+      "line": "T_FIRST_BOARD",
+      "research_line": "T_FIRST_BOARD",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": "NEUTRAL_ROTATION",
+      "l2_t1_pending": false,
+      "risk_badges": [],
+      "price": 12.17,
+      "change_pct": 2.35,
+      "source_data_at": "2026-12-14T09:25:00+08:00",
+      "observed_at": "2026-12-14T09:25:56.573658+08:00",
+      "target_trade_date": "2026-12-14",
+      "seed_trade_date": "2026-12-14",
+      "benchmark": {
+        "open_pct": 2.35,
+        "sectors": [
+          "BK0486",
+          "BK1293"
+        ]
+      },
+      "original_conditions": {
+        "support_conditions": [
+          "开盘涨幅+0.0%~+5.5%",
+          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<=0.0%",
+          "开盘涨幅>+5.5%",
+          "开盘15分钟内放量跌破分时均价线VWAP"
+        ],
+        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+        "auction_gate_authority": "system_deterministic_v389_tday"
+      },
+      "hypothesis": "09:25 T日首板快车道：强势板块(BK0486/BK1293)领涨开盘+2.35%，结合V38.9与Exit 8观察。",
+      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
+      "qa_verdict": "accepted",
+      "qa_reason": "09:25确定性硬闸门(v3.8+V38.9)通过",
+      "adversarial_verdict": "09:25确定性快车道放行",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "original_condition_status": "t_day_0925_fastlane",
+      "auction_badge": "T_FIRST_BOARD_0925",
+      "auction_confirmed": true,
+      "auction_rejected": false,
+      "auction_verdict": "auction_confirmed",
+      "auction_reason": "auction_support_conditions_met",
+      "cycle_position": "T=2026-12-14 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
+      "origin_batch_id": "20261214-fastlane-0925",
+      "events": [],
+      "points": [],
+      "gaps": [],
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+2.35% / 竞价额0.28亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.573658+08:00",
+        "source_data_at": "2026-12-14T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 12.17,
+        "open_change_pct": 2.35,
+        "turnover_yi": 0.2758,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [+0.0%, +5.5%]",
+            "status": "pass",
+            "observed": "+2.35%",
+            "threshold": "[+0.0%, +5.5%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "turnover_yi": 0.2758
+    },
+    {
       "code": "002627.SZ",
       "name": "三峡旅游",
       "phase": "T-1_POSTMARKET",
@@ -381,14 +830,14 @@
         "cancel_r": null
       },
       "risk_badges": [],
-      "price": 7.17,
-      "change_pct": 4.67,
-      "turnover_yi": 2.2661,
+      "price": 7.06,
+      "change_pct": -1.53,
+      "turnover_yi": 0.0455,
       "turnover_rate": 4.58,
       "vwap": 7.06,
       "vwap_deviation_pct": 1.56,
-      "source_data_at": "2026-12-11T15:00:00+08:00",
-      "observed_at": "2026-12-11T21:15:54+08:00",
+      "source_data_at": "2026-12-14T09:25:00+08:00",
+      "observed_at": "2026-12-14T09:25:56.574665+08:00",
       "target_trade_date": "2026-12-14",
       "seed_trade_date": "2026-12-11",
       "benchmark": {
@@ -425,17 +874,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-14 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳 VWAP 7.06 或关键支撑 7.06 一线，且主动净流入维持正值",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘-1.53% / 竞价额0.05亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.574665+08:00",
+        "source_data_at": "2026-12-14T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 7.06,
+        "open_change_pct": -1.53,
+        "turnover_yi": 0.0455,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "pass",
+            "observed": "-1.53%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-11盘后定案) -> T=2026-12-14 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若 2026-12-14 涨停封死则 T+1（2026-12-15）开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为 T+1 收盘/14:55 动能退出观察",
       "origin_batch_id": "20261211-dual-v31-t1214",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "600694.SH",
@@ -471,13 +949,13 @@
         "L2_FP_RETAIL_LASA_ANALOG"
       ],
       "price": 15.36,
-      "change_pct": 4.49,
-      "turnover_yi": 3.9009,
+      "change_pct": 0.0,
+      "turnover_yi": 0.0155,
       "turnover_rate": 6.83,
       "vwap": 15.07,
       "vwap_deviation_pct": 1.92,
-      "source_data_at": "2026-12-11T15:00:00+08:00",
-      "observed_at": "2026-12-11T21:15:54+08:00",
+      "source_data_at": "2026-12-14T09:25:41+08:00",
+      "observed_at": "2026-12-14T09:25:56.574665+08:00",
       "target_trade_date": "2026-12-14",
       "seed_trade_date": "2026-12-11",
       "benchmark": {
@@ -514,17 +992,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-14 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳 VWAP 15.07 且尾盘资金不出现大幅撤离（tail 承接维持）",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+0.00% / 竞价额0.02亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.574665+08:00",
+        "source_data_at": "2026-12-14T09:25:41+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 15.36,
+        "open_change_pct": 0.0,
+        "turnover_yi": 0.0155,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "pass",
+            "observed": "+0.00%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-11盘后定案) -> T=2026-12-14 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若 2026-12-14 涨停封死则 T+1（2026-12-15）开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为 T+1 收盘/14:55 动能退出观察",
       "origin_batch_id": "20261211-dual-v31-t1214",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "300251.SZ",
@@ -557,14 +1064,14 @@
         "cancel_r": null
       },
       "risk_badges": [],
-      "price": 11.38,
-      "change_pct": 6.06,
-      "turnover_yi": 17.3082,
+      "price": 11.3,
+      "change_pct": -0.7,
+      "turnover_yi": 0.0664,
       "turnover_rate": 5.65,
       "vwap": 11.1,
       "vwap_deviation_pct": 2.52,
-      "source_data_at": "2026-12-11T15:00:00+08:00",
-      "observed_at": "2026-12-11T21:15:54+08:00",
+      "source_data_at": "2026-12-14T09:25:00+08:00",
+      "observed_at": "2026-12-14T09:25:56.747093+08:00",
       "target_trade_date": "2026-12-14",
       "seed_trade_date": "2026-12-11",
       "benchmark": {
@@ -601,17 +1108,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-14 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳 VWAP 11.10 且量能维持（vol_r 不萎缩至 1.0 以下）",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘-0.70% / 竞价额0.07亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-14T09:25:56.747093+08:00",
+        "source_data_at": "2026-12-14T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 11.3,
+        "open_change_pct": -0.7,
+        "turnover_yi": 0.0664,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "pass",
+            "observed": "-0.70%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-11盘后定案) -> T=2026-12-14 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若 2026-12-14 涨停封死则 T+1（2026-12-15）开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为 T+1 收盘/14:55 动能退出观察",
       "origin_batch_id": "20261211-dual-v31-t1214",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "689009.SH",
@@ -1848,77 +2384,6 @@
       "open": null,
       "high": 14.67,
       "low": 13.68,
-      "volume": null,
-      "amount": null,
-      "quote_source": "TENCENT_QUOTE"
-    },
-    {
-      "code": "600986.SH",
-      "name": "浙文互联",
-      "phase": "T_FIRST_BOARD",
-      "line": "T_FIRST_BOARD",
-      "research_line": "T_FIRST_BOARD",
-      "status": "prior_batch_observation",
-      "signal_boundary": "not_a_trading_signal",
-      "tier_level": "T2_CAPACITY",
-      "l0_regime": "NEUTRAL_ROTATION",
-      "l2_t1_pending": false,
-      "risk_badges": [],
-      "price": 6.1,
-      "change_pct": -3.02,
-      "source_data_at": "2026-12-09T15:36:23.240814+08:00",
-      "observed_at": "2026-12-09T15:35:02.854718+08:00",
-      "target_trade_date": "2026-12-09",
-      "seed_trade_date": "2026-12-09",
-      "benchmark": {
-        "open_pct": 0.48,
-        "sectors": [
-          "BK1220"
-        ]
-      },
-      "original_conditions": {
-        "support_conditions": [
-          "开盘涨幅+0.0%~+5.5%",
-          "09:30-09:45分时站稳均价线VWAP且主动净买入为正"
-        ],
-        "invalidation_conditions": [
-          "开盘涨幅<=0.0%",
-          "开盘涨幅>+5.5%",
-          "开盘15分钟内放量跌破分时均价线VWAP"
-        ],
-        "t_plus_1_exit_anchor": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
-        "auction_gate_authority": "system_deterministic_v388_tday"
-      },
-      "hypothesis": "09:25 T日首板快车道：强势板块(BK1220)领涨开盘+0.48%，结合V38.8与Exit 8观察。",
-      "risk_reason": "开盘涨幅<=0.0%; 开盘涨幅>+5.5%; 开盘15分钟内放量跌破分时均价线VWAP",
-      "qa_verdict": "accepted",
-      "qa_reason": "09:25确定性硬闸门(v3.6+V38.8)通过",
-      "adversarial_verdict": "09:25确定性快车道放行",
-      "buy_permission": false,
-      "recommendation": "observe_candidate",
-      "monitoring_eligible": true,
-      "monitoring_status": "ready",
-      "observation_eligible": true,
-      "observation_status": "active",
-      "original_condition_status": "t_day_0925_fastlane",
-      "auction_badge": "T_FIRST_BOARD_0925",
-      "auction_confirmed": true,
-      "auction_rejected": false,
-      "auction_verdict": "CONFIRMED(09:25强势板块首板快车道 +0.48%)",
-      "auction_reason": "开盘涨幅+0.0%~+5.5%; 09:30-09:45分时站稳均价线VWAP且主动净买入为正",
-      "cycle_position": "T=2026-12-09 09:25强势板块抓板 -> Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
-      "exit_rule_T1": "Exit 8: 若T日封死涨停，则T+1日冲高兑现——冲高至+5%即卖出（若T日开盘涨幅>+5%则放宽至+8%）；若T日未封死涨停，则持有至T+1日收盘/14:55动能退出观察（严禁T+1开盘无脑割） [2026-12-06 全年影子回测validated: n=31368, T+1冲高cap=5%领先持有收盘+1.73pt, 悲观版仍+1.37pt]",
-      "origin_batch_id": "20261209-fastlane-0925",
-      "events": [],
-      "points": [],
-      "gaps": [],
-      "turnover_yi": 2.2444,
-      "close_review_summary": "600986.SH 浙文互联 [T_FIRST_BOARD] 收盘6.10（-3.02%），开盘+0.48%（开收-3.48%），最大浮盈+0.64%。",
-      "observation_1455_note": "14:55/收盘观察：现价6.10（-3.02%），高6.33/低6.05",
-      "prevClose": null,
-      "open": null,
-      "high": 6.33,
-      "low": 6.05,
       "volume": null,
       "amount": null,
       "quote_source": "TENCENT_QUOTE"
@@ -4454,5 +4919,10 @@
       "source_data_at": "2026-12-09T15:36:30.326312+08:00",
       "quote_source": "TENCENT_QUOTE"
     }
-  ]
+  ],
+  "premarket_fast_check": {
+    "checked_at": "2026-12-14T08:30:08+08:00",
+    "status": "clean",
+    "critical_alert_count": 0
+  }
 }
