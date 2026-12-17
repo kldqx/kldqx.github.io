@@ -4,9 +4,9 @@
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
   "status": "ready",
-  "phase": "T-1_POSTMARKET",
+  "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-16T22:41:54+08:00",
+  "generated_at": "2026-12-17T09:25:40.260676+08:00",
   "source_label": "2026-12-16盘后双线全链（合同 v3.8 + V38.9，Mistral 4 前脑 + NVIDIA 3.5 逐卡独审）：放行 3 张观察卡（东信和平/夏厦精密/汇绿生态，目标观察日 2026-12-17）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-16",
   "run_id": "20261216-dual-v31-t1217",
@@ -172,7 +172,7 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
+      "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
     }
   },
   "released_count": 3,
@@ -328,14 +328,14 @@
         "cancel_r": 0.405
       },
       "risk_badges": [],
-      "price": 16.16,
-      "change_pct": 3.13,
-      "turnover_yi": 14.9756,
+      "price": 15.45,
+      "change_pct": -4.39,
+      "turnover_yi": 0.2593,
       "turnover_rate": 16.87,
       "vwap": 15.3,
       "vwap_deviation_pct": 5.62,
-      "source_data_at": "2026-12-16T15:00:00+08:00",
-      "observed_at": "2026-12-16T22:41:54+08:00",
+      "source_data_at": "2026-12-17T09:25:00+08:00",
+      "observed_at": "2026-12-17T09:25:40.289507+08:00",
       "target_trade_date": "2026-12-17",
       "seed_trade_date": "2026-12-16",
       "benchmark": {
@@ -373,16 +373,45 @@
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
       "auction_confirmed": false,
-      "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-17 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳VWAP=15.3元或前日低点，且l2.active_net_ratio维持>0",
+      "auction_rejected": true,
+      "auction_verdict": "auction_rejected",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "fail",
+        "status_label": "竞价未达标",
+        "reason": "original_condition_failed",
+        "reason_label": "开盘-4.39% / 竞价额0.26亿 · support_not_met:open_pct=-4.39% not in [-2.50%, 2.00%]",
+        "evaluated_at": "2026-12-17T09:25:40.289507+08:00",
+        "source_data_at": "2026-12-17T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 15.45,
+        "open_change_pct": -4.39,
+        "turnover_yi": 0.2593,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "fail",
+            "observed": "-4.39%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 0,
+          "fail": 1,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "support_not_met:open_pct=-4.39% not in [-2.50%, 2.00%]",
       "cycle_position": "T-1(2026-12-16盘后定案) -> T=2026-12-17 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若2026-12-17涨停封死则T+1（2026-12-18）开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察",
       "origin_batch_id": "20261216-dual-v31-t1217",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "001306.SZ",
@@ -417,14 +446,14 @@
       "risk_badges": [
         "L2_FP_QUANT_ALGO_ANALOG"
       ],
-      "price": 70.05,
-      "change_pct": 2.02,
-      "turnover_yi": 2.7713,
+      "price": 69.14,
+      "change_pct": -1.3,
+      "turnover_yi": 0.0075,
       "turnover_rate": 6.42,
       "vwap": 69.3,
       "vwap_deviation_pct": 1.08,
-      "source_data_at": "2026-12-16T15:00:00+08:00",
-      "observed_at": "2026-12-16T22:41:54+08:00",
+      "source_data_at": "2026-12-17T09:25:00+08:00",
+      "observed_at": "2026-12-17T09:25:40.289507+08:00",
       "target_trade_date": "2026-12-17",
       "seed_trade_date": "2026-12-16",
       "benchmark": {
@@ -461,17 +490,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-17 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳VWAP=69.3元，且板块BK0545相对强度维持正值",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘-1.30% / 竞价额0.01亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-17T09:25:40.289507+08:00",
+        "source_data_at": "2026-12-17T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 69.14,
+        "open_change_pct": -1.3,
+        "turnover_yi": 0.0075,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "pass",
+            "observed": "-1.30%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-16盘后定案) -> T=2026-12-17 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若2026-12-17涨停封死则T+1开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察",
       "origin_batch_id": "20261216-dual-v31-t1217",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "001267.SZ",
@@ -506,14 +564,14 @@
       "risk_badges": [
         "L2_FP_QUANT_ALGO_ANALOG"
       ],
-      "price": 20.32,
-      "change_pct": 3.41,
-      "turnover_yi": 4.4962,
+      "price": 20.42,
+      "change_pct": 0.49,
+      "turnover_yi": 0.0158,
       "turnover_rate": 3.68,
       "vwap": 20.09,
       "vwap_deviation_pct": 1.14,
-      "source_data_at": "2026-12-16T15:00:00+08:00",
-      "observed_at": "2026-12-16T22:41:54+08:00",
+      "source_data_at": "2026-12-17T09:25:00+08:00",
+      "observed_at": "2026-12-17T09:25:40.289507+08:00",
       "target_trade_date": "2026-12-17",
       "seed_trade_date": "2026-12-16",
       "benchmark": {
@@ -550,17 +608,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-17 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-2.5%~+2.0%; 盘中分时站稳VWAP=20.09元，且板块BK1136相对强度维持>1.5",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘+0.49% / 竞价额0.02亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-17T09:25:40.289507+08:00",
+        "source_data_at": "2026-12-17T09:25:00+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 20.42,
+        "open_change_pct": 0.49,
+        "turnover_yi": 0.0158,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-2.5%, +2.0%]",
+            "status": "pass",
+            "observed": "+0.49%",
+            "threshold": "[-2.5%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-16盘后定案) -> T=2026-12-17 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若2026-12-17涨停封死则T+1开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察",
       "origin_batch_id": "20261216-dual-v31-t1217",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "002979.SZ",
@@ -5783,5 +5870,10 @@
       "source_data_at": "2026-12-09T15:36:30.326312+08:00",
       "quote_source": "TENCENT_QUOTE"
     }
-  ]
+  ],
+  "premarket_fast_check": {
+    "checked_at": "2026-12-17T08:30:07+08:00",
+    "status": "clean",
+    "critical_alert_count": 0
+  }
 }
