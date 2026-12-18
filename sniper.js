@@ -10,7 +10,11 @@
   const LIFECYCLE_PHASE_RE = /^T[+-]/;
   const hasLifecyclePhases = feed => Array.isArray(feed?.stocks) && feed.stocks.some(st => LIFECYCLE_PHASE_RE.test(st?.phase || ""));
   // Page aliases are retained for old bookmarks; only target trading dates group rows.
+  let middayWatchDoc = null;
   function phaseFilteredStocks(feed, filter, asOf = window.LifecycleModel.today()) {
+    if (filter === "MIDDAY_WATCH") {
+      return Array.isArray(middayWatchDoc?.stocks) ? middayWatchDoc.stocks : [];
+    }
     const stocks = Array.isArray(feed?.stocks) ? feed.stocks : [];
     const view = filter === "T-1_PM_WATCH" ? "before" : filter === "T+1_EXIT_DONE" ? "after" : "today";
     const rows = window.LifecycleModel.recordsForView(stocks, view, asOf, feed.handoff?.target_trade_date);
@@ -303,6 +307,12 @@
           && feed.manual_watch_revision < lastQuotes.manual_watch_revision)throw Error("manual_revision_older");
         const nextScope=scope(feed);
         if(nextScope !== currentScope){matchedReview=null;reviewError=null;currentScope=nextScope;}
+        try {
+          const mw = await request("./midday-watch.json", expectedGeneration);
+          if (expectedGeneration === generation && mw && Array.isArray(mw.stocks) && mw.signal_boundary === BOUNDARY) {
+            middayWatchDoc = mw;
+          }
+        } catch (_mwErr) { /* 午盘临时观察独立容错，不影响正式池 */ }
         lastQuotes=feed;quoteError=false;acceptReview();publish();
       } catch (error) {
         if (expectedGeneration !== generation) return;
@@ -1310,7 +1320,7 @@
     for (const tab of document.querySelectorAll(".phase-tab")) {
       const f = tab.dataset.phaseFilter;
       const n = phaseFilteredStocks(feed, f, asOf).length;
-      const label = f === "T-1_POSTMARKET" ? "今日(T)" : f === "T-1_PM_WATCH" ? "未来(T−)" : "往日(T+)";
+      const label = f === "T-1_POSTMARKET" ? "今日(T)" : f === "T-1_PM_WATCH" ? "未来(T−)" : f === "MIDDAY_WATCH" ? "午盘临时观察" : "往日(T+)";
       tab.textContent = label + " " + n;
     }
     const holdingCount=feed.holding_summary?.holding_count ?? stocks.filter(s=>s.manual_label === "bought").length;
@@ -1348,7 +1358,18 @@
     const phaseIndex = feed.phase === "INTRADAY" && timeValue(feed.generated_at) !== null
       ? (clock(feed.generated_at) >= "13:00:00" ? 6 : 4) : PHASE_STEPS[feed.phase] ?? -1;
     for (const step of document.querySelectorAll(".phase-track li")) {const index=Number(step.dataset.step);step.className=index === phaseIndex ? "active" : index < phaseIndex ? "complete" : "";}
-    byId("feed-notice").hidden=!feed.error && !handoffMessage;byId("feed-notice").textContent=handoffMessage ? handoffMessage.join(" · ") : feed.error ? "当前数据暂时不可用，页面会自动重试。" : "";
+    if (phaseFilter === "MIDDAY_WATCH") {
+      const mwSecs = Array.isArray(middayWatchDoc?.top_sectors)
+        ? middayWatchDoc.top_sectors.slice(0, 4).map(s => `${s.name}(${s.vol_surge}x/${s.mean_pct >= 0 ? "+" : ""}${s.mean_pct}%)`).join(" · ")
+        : "";
+      const mwNotice = (middayWatchDoc?.unaudited_notice || "盘中临时观察 · 未经独立QA · 不计入正式台账 · signal_boundary=not_a_trading_signal")
+        + (mwSecs ? ` ｜ 上午强资金板块：${mwSecs}` : "");
+      byId("feed-notice").hidden = false;
+      byId("feed-notice").textContent = mwNotice;
+      byId("list-caption").textContent = middayWatchDoc?.generated_at ? `午盘扫描 · ${deadlineText(middayWatchDoc.generated_at)}` : "盘中临时观察 · 未审";
+    } else {
+      byId("feed-notice").hidden=!feed.error && !handoffMessage;byId("feed-notice").textContent=handoffMessage ? handoffMessage.join(" · ") : feed.error ? "当前数据暂时不可用，页面会自动重试。" : "";
+    }
     byId("empty-state").hidden=stocks.length>0;
     if (!stocks.length) {
       byId("empty-state").querySelector("h3").textContent=handoffMessage ? handoffMessage[0] : "当前日期组暂无观察标的";

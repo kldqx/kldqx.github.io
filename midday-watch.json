@@ -1,0 +1,397 @@
+{
+  "schema": "midday-temporary-watch/v1",
+  "signal_boundary": "not_a_trading_signal",
+  "unaudited_notice": "盘中临时观察 · 未经独立QA · 不计入正式台账 · signal_boundary=not_a_trading_signal",
+  "generated_at": "2026-12-18T11:57:15+08:00",
+  "target_trade_date": "2026-12-18",
+  "seat_cluster_source": "E:\\A股资金流向自主看盘\\data\\seat_clusters\\seat_clusters_latest.json",
+  "top_sectors": [
+    {
+      "bk": "BK1272",
+      "name": "旅游及景区",
+      "vol_surge": 0.93,
+      "mean_pct": 2.81,
+      "red_ratio": 1.0,
+      "n": 24
+    },
+    {
+      "bk": "BK0725",
+      "name": "装修装饰",
+      "vol_surge": 0.913,
+      "mean_pct": 1.2,
+      "red_ratio": 0.6471,
+      "n": 17
+    },
+    {
+      "bk": "BK1373",
+      "name": "电能综合服务",
+      "vol_surge": 0.849,
+      "mean_pct": 0.91,
+      "red_ratio": 0.8667,
+      "n": 15
+    },
+    {
+      "bk": "BK1594",
+      "name": "化学制剂",
+      "vol_surge": 0.847,
+      "mean_pct": 0.87,
+      "red_ratio": 0.6542,
+      "n": 107
+    },
+    {
+      "bk": "BK1377",
+      "name": "火力发电",
+      "vol_surge": 0.845,
+      "mean_pct": 1.83,
+      "red_ratio": 0.9677,
+      "n": 31
+    }
+  ],
+  "count": 6,
+  "stocks": [
+    {
+      "code": "300859.SZ",
+      "name": "西域旅游",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 22.53,
+      "change_pct": 6.02,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块旅游及景区(BK1272)，上午半日爆量1.30x、现涨+6.02%(开+0.05%)、外盘买52%、流通盘34.9亿；近20日龙虎榜(2026-12-10): HOTMONEY_CORE+INST_NORTHBOUND 华鑫证券有限责任公司上海徐汇(3410万)、深股通专用(-156万)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约22.30元且维持放量",
+          "所属板块旅游及景区(BK1272)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线22.30元或跌破开盘价21.26元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1272"
+        ],
+        "sector_names": [
+          "旅游及景区"
+        ],
+        "vol_surge": 1.3,
+        "turnover_pct": 9.32,
+        "float_cap_yi": 34.9,
+        "outer_buy_pct": 52,
+        "lu20": true,
+        "seat_tags": [
+          "HOTMONEY_CORE",
+          "INST_NORTHBOUND"
+        ],
+        "seat_date": "2026-12-10",
+        "alliance": false,
+        "seat_names": [
+          "华鑫证券有限责任公司上海徐汇(3410万)",
+          "深股通专用(-156万)",
+          "华龙证券股份有限公司湖南分公(1046万)"
+        ]
+      }
+    },
+    {
+      "code": "002872.SZ",
+      "name": "天圣制药",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T1_CORE",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 7.07,
+      "change_pct": 3.51,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块化学制剂(BK1594)，上午半日爆量0.80x、现涨+3.51%(开+0.44%)、外盘买54%、流通盘15.2亿；近20日龙虎榜(2026-12-09): HOTMONEY_CORE+INST_NORTHBOUND 中信证券股份有限公司上海虹口(934万)、机构专用(771万)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约7.07元且维持放量",
+          "所属板块化学制剂(BK1594)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线7.07元或跌破开盘价6.86元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1594"
+        ],
+        "sector_names": [
+          "化学制剂"
+        ],
+        "vol_surge": 0.8,
+        "turnover_pct": 11.21,
+        "float_cap_yi": 15.2,
+        "outer_buy_pct": 54,
+        "lu20": true,
+        "seat_tags": [
+          "HOTMONEY_CORE",
+          "INST_NORTHBOUND"
+        ],
+        "seat_date": "2026-12-09",
+        "alliance": false,
+        "seat_names": [
+          "中信证券股份有限公司上海虹口(934万)",
+          "机构专用(771万)",
+          "机构专用(326万)"
+        ]
+      }
+    },
+    {
+      "code": "001896.SZ",
+      "name": "豫能控股",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 8.54,
+      "change_pct": 5.56,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块火力发电(BK1377)，上午半日爆量1.44x、现涨+5.56%(开+1.61%)、外盘买55%、流通盘130.3亿；近20日带涨停基因(LU20)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约8.41元且维持放量",
+          "所属板块火力发电(BK1377)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线8.41元或跌破开盘价8.22元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1377"
+        ],
+        "sector_names": [
+          "火力发电"
+        ],
+        "vol_surge": 1.44,
+        "turnover_pct": 5.77,
+        "float_cap_yi": 130.3,
+        "outer_buy_pct": 55,
+        "lu20": true,
+        "seat_tags": [],
+        "seat_date": null,
+        "alliance": false,
+        "seat_names": []
+      }
+    },
+    {
+      "code": "000430.SZ",
+      "name": "张家界",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 5.82,
+      "change_pct": 3.56,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块旅游及景区(BK1272)，上午半日爆量1.07x、现涨+3.56%(开+1.07%)、外盘买56%、流通盘21.6亿；近20日带涨停基因(LU20)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约5.81元且维持放量",
+          "所属板块旅游及景区(BK1272)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线5.81元或跌破开盘价5.68元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1272"
+        ],
+        "sector_names": [
+          "旅游及景区"
+        ],
+        "vol_surge": 1.07,
+        "turnover_pct": 5.39,
+        "float_cap_yi": 21.6,
+        "outer_buy_pct": 56,
+        "lu20": true,
+        "seat_tags": [],
+        "seat_date": null,
+        "alliance": false,
+        "seat_names": []
+      }
+    },
+    {
+      "code": "002059.SZ",
+      "name": "云南旅游",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 3.65,
+      "change_pct": 3.11,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块旅游及景区(BK1272)，上午半日爆量0.87x、现涨+3.11%(开-0.56%)、外盘买58%、流通盘36.1亿；近20日带涨停基因(LU20)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约3.62元且维持放量",
+          "所属板块旅游及景区(BK1272)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线3.62元或跌破开盘价3.52元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1272"
+        ],
+        "sector_names": [
+          "旅游及景区"
+        ],
+        "vol_surge": 0.87,
+        "turnover_pct": 3.62,
+        "float_cap_yi": 36.1,
+        "outer_buy_pct": 58,
+        "lu20": true,
+        "seat_tags": [],
+        "seat_date": null,
+        "alliance": false,
+        "seat_names": []
+      }
+    },
+    {
+      "code": "600576.SH",
+      "name": "祥源文旅",
+      "phase": "MIDDAY_WATCH",
+      "line": "MIDDAY_WATCH",
+      "research_line": "MIDDAY_WATCH",
+      "status": "unaudited_midday_watch",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "observation_tier": "UNAUDITED_MIDDAY_WATCH",
+      "price": 5.03,
+      "change_pct": 2.24,
+      "source_data_at": "2026-12-18T11:57:15+08:00",
+      "observed_at": "2026-12-18T11:57:15+08:00",
+      "target_trade_date": "2026-12-18",
+      "seed_trade_date": "2026-12-18",
+      "hypothesis": "【午盘临时观察·未经独立QA】强资金板块旅游及景区(BK1272)，上午半日爆量0.76x、现涨+2.24%(开+0.00%)、外盘买54%、流通盘33.2亿；近20日带涨停基因(LU20)。",
+      "qa_verdict": "unaudited_midday_watch",
+      "qa_reason": "盘中11:30资金爆量扫描·未经独立QA·仅供临时观察",
+      "adversarial_verdict": "午盘临时观察(未审)",
+      "buy_permission": false,
+      "recommendation": "observe_only",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "active",
+      "auction_confirmed": false,
+      "original_conditions": {
+        "support_conditions": [
+          "午后分时站稳上午均价线约5.01元且维持放量",
+          "所属板块旅游及景区(BK1272)维持强势红盘"
+        ],
+        "invalidation_conditions": [
+          "午后放量跌破上午均价线5.01元或跌破开盘价4.92元即放弃"
+        ],
+        "t_plus_1_exit_anchor": "盘中临时观察票（未审），不计入正式台账"
+      },
+      "midday_metrics": {
+        "sectors": [
+          "BK1272"
+        ],
+        "sector_names": [
+          "旅游及景区"
+        ],
+        "vol_surge": 0.76,
+        "turnover_pct": 2.46,
+        "float_cap_yi": 33.2,
+        "outer_buy_pct": 54,
+        "lu20": true,
+        "seat_tags": [],
+        "seat_date": null,
+        "alliance": false,
+        "seat_names": []
+      }
+    }
+  ]
+}
