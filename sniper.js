@@ -1320,7 +1320,7 @@
     for (const tab of document.querySelectorAll(".phase-tab")) {
       const f = tab.dataset.phaseFilter;
       const n = phaseFilteredStocks(feed, f, asOf).length;
-      const label = f === "T-1_POSTMARKET" ? "今日(T)" : f === "T-1_PM_WATCH" ? "未来(T−)" : f === "MIDDAY_WATCH" ? "午盘临时观察" : "往日(T+)";
+      const label = f === "T-1_POSTMARKET" ? "今日(T)" : f === "T-1_PM_WATCH" ? "未来(T−)" : f === "MIDDAY_WATCH" ? "盘中临时观察" : "往日(T+)";
       tab.textContent = label + " " + n;
     }
     const holdingCount=feed.holding_summary?.holding_count ?? stocks.filter(s=>s.manual_label === "bought").length;
