@@ -6,87 +6,62 @@
   "status": "ready",
   "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-22T09:26:36.192272+08:00",
-  "source_label": "2026-12-21盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（嵘泰股份，目标观察日 2026-12-22）。signal_boundary=not_a_trading_signal",
-  "seed_date": "2026-12-21",
-  "run_id": "20261221-dual-v31-t1222",
-  "target_trade_date": "2026-12-22",
+  "generated_at": "2026-12-23T09:28:25+08:00",
+  "source_label": "2026-12-22盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-23）。signal_boundary=not_a_trading_signal",
+  "seed_date": "2026-12-22",
+  "run_id": "20261222-dual-v31-t1223",
+  "target_trade_date": "2026-12-23",
   "manual_watch_revision": 0,
   "handoff": {
-    "batch_id": "20261221-dual-v31-t1222",
-    "research_date": "2026-12-21",
-    "target_trade_date": "2026-12-22",
+    "batch_id": "20261222-dual-v31-t1223",
+    "research_date": "2026-12-22",
+    "target_trade_date": "2026-12-23",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "released_observation",
-    "monitoring_handoff": true,
-    "qa_completed_at": "2026-12-22T04:18:51+08:00"
+    "status": "held_not_released",
+    "monitoring_handoff": false,
+    "qa_completed_at": "2026-12-22T23:41:34+08:00"
   },
   "lines": {
     "T_PULLBACK": {
-      "run_id": "20261221-postmarket-v37",
-      "status": "released_observation",
-      "release_status": "released_observation",
-      "research_status": "completed",
+      "run_id": "20261222-postmarket-v37",
+      "status": "held_not_released",
+      "release_status": "held_not_released",
+      "research_status": "qa_all_rejected",
       "precheck_status": "passed",
       "card_count": 1,
-      "released_count": 1,
-      "held_count": 0,
+      "released_count": 0,
+      "held_count": 1,
       "withdrawn_count": 0,
-      "held_candidates": [],
-      "released_cards": [
+      "held_candidates": [
         {
-          "code": "605133.SH",
-          "name": "嵘泰股份",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261221-postmarket-v37/research_cards_20261222.json",
-          "card_sha256": "6d04e6e694d7379826297b63b9d9d1030a2d2c13fb3bcb2cfe93e67a979d4101",
-          "tier_level": "T2_CAPACITY",
-          "l0_regime": {
-            "regime": "NEUTRAL_ROTATION",
-            "medium_regime": "BULL_MID",
-            "zz500_close_vs_ma20": 1.188,
-            "zz500_ret_20": 7.8552,
-            "up_ratio_ma10": 0.494332,
-            "spoon": 0.666667,
-            "up_ratio": 0.841611,
-            "amt_vs_ma5": 0.9796,
-            "prev_lu_oc": 1.0844,
-            "seal_rate": null,
-            "seal_rate_gap": "closing_limit_summary_missing",
-            "exogenous_pulse": false
-          },
-          "l2_t1_pending": true,
-          "seat_intel": null,
-          "l2_mother": {
-            "max_m_wan": 633.4,
-            "eq_reg": 0.523,
-            "cancel_r": 0.0
-          },
-          "l2_seat_fp": {
-            "style": "QUANT_ALGO_ANALOG",
-            "source": "inferred_from_l2_microstructure",
-            "lhb_confirmed": false
-          },
-          "risk_badges": [
-            "L2_FP_QUANT_ALGO_ANALOG"
-          ]
+          "code": "603997.SH",
+          "name": "继峰股份",
+          "research_line": "T_PULLBACK",
+          "target_trade_date": "2026-12-23",
+          "status": "held_not_released",
+          "observation_status": "held_not_released",
+          "observation_eligible": false,
+          "monitoring_eligible": false,
+          "deadline": "2026-12-23T09:30:00+08:00",
+          "reason": "DEFENSIVE_WEAK Track B: missing or non-positive L2 tail net inflow (-4595138.0)",
+          "signal_boundary": "not_a_trading_signal"
         }
       ],
+      "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261221-t_pullback.json",
-        "bytes": 18635,
-        "sha256": "43496b720d1684ff8c8508c422dd84439f98383ab3263fd3362c49117da3077b",
+        "path": "runtime/qa/postclose-qa-20261222-t_pullback-233859.json",
+        "bytes": 6535,
+        "sha256": "ddc431bb5fcd559a1b5e1986a13578ebc55bf730c230bc6865103a27cc78d8e0",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 1 张观察卡，暂扣/剔除 0 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 1 张。"
     },
     "T_FIRST_BOARD": {
-      "run_id": "20261221-t_first_board",
+      "run_id": "20261222-firstboard-v26",
       "status": "held_not_released",
       "release_status": "held_not_released",
-      "research_status": "paused_by_user",
+      "research_status": "failed",
       "precheck_status": "passed",
       "card_count": 0,
       "released_count": 0,
@@ -101,47 +76,8 @@
       "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
     }
   },
-  "released_count": 1,
-  "released_cards": [
-    {
-      "code": "605133.SH",
-      "name": "嵘泰股份",
-      "line": "T_PULLBACK",
-      "status": "released_observation",
-      "card": "runtime/runs/20261221-postmarket-v37/research_cards_20261222.json",
-      "card_sha256": "6d04e6e694d7379826297b63b9d9d1030a2d2c13fb3bcb2cfe93e67a979d4101",
-      "tier_level": "T2_CAPACITY",
-      "l0_regime": {
-        "regime": "NEUTRAL_ROTATION",
-        "medium_regime": "BULL_MID",
-        "zz500_close_vs_ma20": 1.188,
-        "zz500_ret_20": 7.8552,
-        "up_ratio_ma10": 0.494332,
-        "spoon": 0.666667,
-        "up_ratio": 0.841611,
-        "amt_vs_ma5": 0.9796,
-        "prev_lu_oc": 1.0844,
-        "seal_rate": null,
-        "seal_rate_gap": "closing_limit_summary_missing",
-        "exogenous_pulse": false
-      },
-      "l2_t1_pending": true,
-      "seat_intel": null,
-      "l2_mother": {
-        "max_m_wan": 633.4,
-        "eq_reg": 0.523,
-        "cancel_r": 0.0
-      },
-      "l2_seat_fp": {
-        "style": "QUANT_ALGO_ANALOG",
-        "source": "inferred_from_l2_microstructure",
-        "lhb_confirmed": false
-      },
-      "risk_badges": [
-        "L2_FP_QUANT_ALGO_ANALOG"
-      ]
-    }
-  ],
+  "released_count": 0,
+  "released_cards": [],
   "stocks": [
     {
       "code": "605133.SH",
@@ -149,7 +85,7 @@
       "phase": "T-1_POSTMARKET",
       "line": "T_PULLBACK",
       "research_line": "T_PULLBACK",
-      "status": "released_observation",
+      "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
       "tier_level": "T2_CAPACITY",
       "l0_regime": {
@@ -176,14 +112,14 @@
       "risk_badges": [
         "L2_FP_QUANT_ALGO_ANALOG"
       ],
-      "price": 27.06,
-      "change_pct": 2.19,
-      "turnover_yi": 0.0396,
+      "price": 27.94,
+      "change_pct": 5.51,
+      "turnover_yi": 6.8323,
       "turnover_rate": 6.44,
       "vwap": 26.17,
       "vwap_deviation_pct": 1.18,
-      "source_data_at": "2026-12-22T09:26:06+08:00",
-      "observed_at": "2026-12-22T09:26:36.208292+08:00",
+      "source_data_at": "2026-12-22T15:35:07+08:00",
+      "observed_at": "2026-12-22T15:35:09.195616+08:00",
       "target_trade_date": "2026-12-22",
       "seed_trade_date": "2026-12-21",
       "benchmark": {
@@ -259,11 +195,13 @@
       "points": [],
       "gaps": [],
       "premarket_alert_badges": [],
-      "premarket_alert_critical": false
+      "premarket_alert_critical": false,
+      "close_review_summary": "605133.SH 嵘泰股份 [T_PULLBACK] 收盘27.94（+5.51%），开盘+2.19%（开收+3.25%），最大浮盈+8.61%。",
+      "observation_1455_note": "14:55/收盘观察：现价27.94（+5.51%），高28.76/低26.59，对比T-1均价26.17"
     }
   ],
   "premarket_fast_check": {
-    "checked_at": "2026-12-22T08:30:02+08:00",
+    "checked_at": "2026-12-23T08:30:03+08:00",
     "status": "clean",
     "critical_alert_count": 0
   }
