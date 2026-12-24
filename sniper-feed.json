@@ -4,64 +4,89 @@
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
   "status": "ready",
-  "phase": "T_AUCTION_0925",
+  "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-24T09:26:00+08:00",
-  "source_label": "2026-12-22盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-23）。signal_boundary=not_a_trading_signal",
-  "seed_date": "2026-12-22",
-  "run_id": "20261222-dual-v31-t1223",
-  "target_trade_date": "2026-12-23",
+  "generated_at": "2026-12-24T21:41:21+08:00",
+  "source_label": "2026-12-24盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（横店影视，目标观察日 2026-12-25）。signal_boundary=not_a_trading_signal",
+  "seed_date": "2026-12-24",
+  "run_id": "20261224-dual-v31-t1225",
+  "target_trade_date": "2026-12-25",
   "manual_watch_revision": 0,
   "handoff": {
-    "batch_id": "20261222-dual-v31-t1223",
-    "research_date": "2026-12-22",
-    "target_trade_date": "2026-12-23",
+    "batch_id": "20261224-dual-v31-t1225",
+    "research_date": "2026-12-24",
+    "target_trade_date": "2026-12-25",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "held_not_released",
-    "monitoring_handoff": false,
-    "qa_completed_at": "2026-12-22T23:41:34+08:00"
+    "status": "released_observation",
+    "monitoring_handoff": true,
+    "qa_completed_at": "2026-12-24T21:41:21+08:00"
   },
   "lines": {
     "T_PULLBACK": {
-      "run_id": "20261222-postmarket-v37",
-      "status": "held_not_released",
-      "release_status": "held_not_released",
-      "research_status": "qa_all_rejected",
+      "run_id": "20261224-postmarket-v37",
+      "status": "released_observation",
+      "release_status": "released_observation",
+      "research_status": "completed",
       "precheck_status": "passed",
       "card_count": 1,
-      "released_count": 0,
-      "held_count": 1,
+      "released_count": 1,
+      "held_count": 0,
       "withdrawn_count": 0,
-      "held_candidates": [
+      "held_candidates": [],
+      "released_cards": [
         {
-          "code": "603997.SH",
-          "name": "继峰股份",
-          "research_line": "T_PULLBACK",
-          "target_trade_date": "2026-12-23",
-          "status": "held_not_released",
-          "observation_status": "held_not_released",
-          "observation_eligible": false,
-          "monitoring_eligible": false,
-          "deadline": "2026-12-23T09:30:00+08:00",
-          "reason": "DEFENSIVE_WEAK Track B: missing or non-positive L2 tail net inflow (-4595138.0)",
-          "signal_boundary": "not_a_trading_signal"
+          "code": "603103.SH",
+          "name": "横店影视",
+          "line": "T_PULLBACK",
+          "status": "released_observation",
+          "card": "runtime/runs/20261224-postmarket-v37/research_cards_20261225.json",
+          "card_sha256": "b89630c72ccc4a32b3d09fbd2a416ecb0a4a453184ddcf717ae613da0fa48c94",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": {
+            "regime": "DEFENSIVE_WEAK",
+            "medium_regime": "BULL_MID",
+            "zz500_close_vs_ma20": 0.661,
+            "zz500_ret_20": 6.0982,
+            "up_ratio_ma10": 0.466854,
+            "spoon": 0.416667,
+            "up_ratio": 0.521197,
+            "amt_vs_ma5": 0.8809,
+            "prev_lu_oc": -0.0299,
+            "seal_rate": null,
+            "seal_rate_gap": "closing_limit_summary_missing",
+            "exogenous_pulse": false
+          },
+          "l2_t1_pending": true,
+          "seat_intel": null,
+          "l2_mother": {
+            "max_m_wan": 195.2,
+            "eq_reg": 0.251,
+            "cancel_r": 0.0
+          },
+          "l2_seat_fp": {
+            "style": "RETAIL_LASA_ANALOG",
+            "source": "inferred_from_l2_microstructure",
+            "lhb_confirmed": false
+          },
+          "risk_badges": [
+            "L2_FP_RETAIL_LASA_ANALOG"
+          ]
         }
       ],
-      "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261222-t_pullback-233859.json",
-        "bytes": 6535,
-        "sha256": "ddc431bb5fcd559a1b5e1986a13578ebc55bf730c230bc6865103a27cc78d8e0",
+        "path": "runtime/qa/postclose-qa-20261224-t_pullback.json",
+        "bytes": 15082,
+        "sha256": "f6e804fe7602a8f419baf03a4d0ce3312ac3610d287724a4b084921795e7ffcd",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 1 张。"
+      "reason": "本线放行 1 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
-      "run_id": "20261222-firstboard-v26",
+      "run_id": "20261224-t_first_board",
       "status": "held_not_released",
       "release_status": "held_not_released",
-      "research_status": "failed",
+      "research_status": "paused_by_user",
       "precheck_status": "passed",
       "card_count": 0,
       "released_count": 0,
@@ -73,12 +98,140 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
     }
   },
-  "released_count": 0,
-  "released_cards": [],
+  "released_count": 1,
+  "released_cards": [
+    {
+      "code": "603103.SH",
+      "name": "横店影视",
+      "line": "T_PULLBACK",
+      "status": "released_observation",
+      "card": "runtime/runs/20261224-postmarket-v37/research_cards_20261225.json",
+      "card_sha256": "b89630c72ccc4a32b3d09fbd2a416ecb0a4a453184ddcf717ae613da0fa48c94",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": {
+        "regime": "DEFENSIVE_WEAK",
+        "medium_regime": "BULL_MID",
+        "zz500_close_vs_ma20": 0.661,
+        "zz500_ret_20": 6.0982,
+        "up_ratio_ma10": 0.466854,
+        "spoon": 0.416667,
+        "up_ratio": 0.521197,
+        "amt_vs_ma5": 0.8809,
+        "prev_lu_oc": -0.0299,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": true,
+      "seat_intel": null,
+      "l2_mother": {
+        "max_m_wan": 195.2,
+        "eq_reg": 0.251,
+        "cancel_r": 0.0
+      },
+      "l2_seat_fp": {
+        "style": "RETAIL_LASA_ANALOG",
+        "source": "inferred_from_l2_microstructure",
+        "lhb_confirmed": false
+      },
+      "risk_badges": [
+        "L2_FP_RETAIL_LASA_ANALOG"
+      ]
+    }
+  ],
   "stocks": [
+    {
+      "code": "603103.SH",
+      "name": "横店影视",
+      "phase": "T-1_POSTMARKET",
+      "line": "T_PULLBACK",
+      "research_line": "T_PULLBACK",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": {
+        "regime": "DEFENSIVE_WEAK",
+        "medium_regime": "BULL_MID",
+        "zz500_close_vs_ma20": 0.661,
+        "zz500_ret_20": 6.0982,
+        "up_ratio_ma10": 0.466854,
+        "spoon": 0.416667,
+        "up_ratio": 0.521197,
+        "amt_vs_ma5": 0.8809,
+        "prev_lu_oc": -0.0299,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": true,
+      "seat_intel": null,
+      "l2_mother": {
+        "max_m_wan": 195.2,
+        "eq_reg": 0.251,
+        "cancel_r": 0.0
+      },
+      "risk_badges": [
+        "L2_FP_RETAIL_LASA_ANALOG"
+      ],
+      "price": 19.23,
+      "change_pct": 1.91,
+      "turnover_yi": 4.7927,
+      "turnover_rate": 3.98,
+      "vwap": 18.96,
+      "vwap_deviation_pct": 1.42,
+      "source_data_at": "2026-12-24T15:00:00+08:00",
+      "observed_at": "2026-12-24T21:41:21+08:00",
+      "target_trade_date": "2026-12-25",
+      "seed_trade_date": "2026-12-24",
+      "benchmark": {
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] 【先板块】sector=BK1222且sector_qualified=true，v38_factors.sector_rel_strength_3d=1.814；V38.9影子验证中sector.relative_strength为本批少数validated因子（n=308, spearman_ic=0.34809, quintile_spread_pct=5.4641），板块相对强度证据成立；但pack未提供sect",
+        "target_open_pct": [
+          -5.0,
+          2.0
+        ]
+      },
+      "original_conditions": {
+        "trade_date": "2026-12-25",
+        "deadline_at": "2026-12-25T09:30:00+08:00",
+        "support_conditions": [
+          "开盘涨幅-5.0%~+2.0%",
+          "盘中分时价站稳前一交易日VWAP 18.96元上方，且每30分钟窗口主动净流入（l2.active_net_yuan同口径）持续为正、l2.bid_ask_imbalance维持>=0.2，方视为分歧承接延续的支持信号"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<-5.0%",
+          "开盘涨幅>+2.0%",
+          "盘中放量跌破分时均价线VWAP"
+        ],
+        "on_reliable_invalidation": "Exit 8: 若T日(2026-12-25)涨停封死则T+1开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察；另因本股l2_t1_pending=true，T+1逐笔补采到位前所有锚点仅为观察记录，不构成任何交易动作（signal_boundary=not_a_trading_signal）。"
+      },
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] 【先板块】sector=BK1222且sector_qualified=true，v38_factors.sector_rel_strength_3d=1.814；V38.9影子验证中sector.relative_strength为本批少数validated因子（n=308, spearman_ic=0.34809, quintile_spread_pct=5.4641），板块相对强度证据成立；但pack未提供sector_flow序列，板块所处T-3~T-5启动期次无法核验，记gap。【再选股-通道内】track=TRACK_B_DIVERGENCE_ABSORB，Track B内部择优指标实测：ccfs=0.601, er_t1=0.84, net_wan=838.56万, tail_wan=+455.2万；但本批Track B仅本1只候选（peers=[]），通道内无落选标的，横向胜出对比无法成立，记unverifiable gap，且严禁拿Track A缩量标准（vol_r<=0.75）一刀切淘汰本Track B放量票（vol_r=1.47, amt_r=1.48）。【弹性与席位据实】float_cap_yi=122.0（<=150亿）、has_20d_limit=true，但elasticity_tier=STANDARD非HIGH_ATTACK，换手率与20日聪明席位非毒证据缺失（dig_8b.seat_cluster=null，seat_intel未提供），故不冒充高弹性进攻票，降级为T2_CAPACITY观察卡，用户>=+6%进攻弹性及格线本股无实测证据支撑，如实注明；l2_mother实测max_m_wan=195.2, eq_reg=0.251, cancel_r=0.0；l2_seat_fp.style=RETAIL_LASA_ANALOG为负向风险灯（仅微结构推断，lhb_confirmed=false，非LHB实锤）；dig_8b.pattern=null、pattern_tier=NEUTRAL、trap_risk=false，similar_cases次日t1_ret/t2_ret缺失记gap。【V38.9实测胜出逻辑】T-2巨量净流出-8061.87万后T-1放量承接：vol_r=1.47/amt_r=1.48放量，l2.active_net_yuan=+838.56、l2.large_order_net_yuan=+738.93、l2.opening_auction_net_yuan=+518.27、price_flow.tail_wan=+455.2尾盘正承接，close=19.23站稳vwap=18.96上方（l2.price_vs_vwap=+0.014），l2.bid_ask_imbalance=0.2831偏多、l2.cancel_rate=0.0无撤单异常，lake_seed.night_z=0.9794628924656443（seed_rank=9, arch=GAMMA）高种子分；硬排雷核验：active_net>0且close>vwap，未触发'active_net<0且close<vwap'出货陷阱排除，pack未标注ST/*ST/退市/停牌（未独立核验，记gap）。【诚实降级说明】净流入绝对规模小（838.56万对流通122亿仅约0.007%）、active_net_ratio仅0.0175、收盘竞价转负（-459.98）、所处DEFENSIVE_WEAK弱市，本卡不是强卡，仅因rank=1、sector_qualified=true、trap_risk=false且放量分歧承接结构实测成立，在禁止躺平红线下以1卡（target_cards=[1,1]）附严格失效条件提交，供独立QA严审，QA可直接剔除。 | 多日量价结构假说（分歧吸收）：T-2出现-8061.87万巨量净流出后，T-1以vol_r=1.47/amt_r=1.48放量承接，全天主动净流入+838.56、尾盘+455.2、收盘19.23站稳VWAP 18.96上方1.4%，形成'前日出货筹码在低位被承接'的TRACK_B_DIVERGENCE_ABSORB结构；若2026-12-25竞价不低开且分时继续站稳VWAP、主动流入持续为正，则承接假说成立；反之若承接仅为RETAIL_LASA_ANALOG指纹所暗示的零售级脉冲，则T+1易失效。",
+      "risk_reason": "最大反证：①T-2净流出-8061.87万约为T-1流入+838.56万的9.6倍，承接规模不足以吸收前日出货，可能只是弱反抽而非真资金承接；②l2_seat_fp=RETAIL_LASA_ANALOG负向风险灯（虽仅为推断、非实锤）；③l2.closing_auction_net_yuan=-459.98收盘竞价转负，与tail_wan=+455.2符号冲突尚未解明；④l0_regime=DEFENSIVE_WEAK弱市背景，spoon=0.417防御档，弱市中分歧承接延续概率降低；⑤l2_t1_pending=true，T+1逐笔尚未补采，证据链未闭合。未查范围：T-3整行数据缺失、T-2首尾项缺失、peers为空导致無法横向对比、sector_flow板块资金序列未提供、seat_intel/LHB榜单未提供（seat_date无从谈起）、seal_rate_gap=closing_limit_summary_missing涨停封单summary缺失、l2.active_net_yuan与price_flow.net_wan单位歧义未解、ST/停牌状态未独立核验。",
+      "qa_verdict": "accepted",
+      "qa_reason": "Mistral 5 Flash 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_PULLBACK",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-12-25 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "开盘涨幅-5.0%~+2.0%; 盘中分时价站稳前一交易日VWAP 18.96元上方，且每30分钟窗口主动净流入（l2.active_net_yuan同口径）持续为正、l2.bid_ask_imbalance维持>=0.2，方视为分歧承接延续的支持信号",
+      "cycle_position": "T-1(2026-12-24盘后定案) -> T=2026-12-25 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
+      "exit_rule_T1": "Exit 8: 若T日(2026-12-25)涨停封死则T+1开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察；另因本股l2_t1_pending=true，T+1逐笔补采到位前所有锚点仅为观察记录，不构成任何交易动作（signal_boundary=not_a_trading_signal）。",
+      "origin_batch_id": "20261224-dual-v31-t1225",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "605133.SH",
       "name": "嵘泰股份",
@@ -199,10 +352,5 @@
       "close_review_summary": "605133.SH 嵘泰股份 [T_PULLBACK] 收盘27.94（+5.51%），开盘+2.19%（开收+3.25%），最大浮盈+8.61%。",
       "observation_1455_note": "14:55/收盘观察：现价27.94（+5.51%），高28.76/低26.59，对比T-1均价26.17"
     }
-  ],
-  "premarket_fast_check": {
-    "checked_at": "2026-12-24T08:30:03+08:00",
-    "status": "clean",
-    "critical_alert_count": 0
-  }
+  ]
 }
