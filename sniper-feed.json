@@ -4,9 +4,9 @@
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
   "status": "ready",
-  "phase": "T-1_POSTMARKET",
+  "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-24T21:41:21+08:00",
+  "generated_at": "2026-12-25T09:28:47.718070+08:00",
   "source_label": "2026-12-24盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（横店影视，目标观察日 2026-12-25）。signal_boundary=not_a_trading_signal",
   "seed_date": "2026-12-24",
   "run_id": "20261224-dual-v31-t1225",
@@ -98,7 +98,7 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
+      "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
     }
   },
   "released_count": 1,
@@ -176,14 +176,14 @@
       "risk_badges": [
         "L2_FP_RETAIL_LASA_ANALOG"
       ],
-      "price": 19.23,
-      "change_pct": 1.91,
-      "turnover_yi": 4.7927,
+      "price": 18.88,
+      "change_pct": -1.82,
+      "turnover_yi": 0.0382,
       "turnover_rate": 3.98,
       "vwap": 18.96,
       "vwap_deviation_pct": 1.42,
-      "source_data_at": "2026-12-24T15:00:00+08:00",
-      "observed_at": "2026-12-24T21:41:21+08:00",
+      "source_data_at": "2026-12-25T09:28:32+08:00",
+      "observed_at": "2026-12-25T09:28:47.741970+08:00",
       "target_trade_date": "2026-12-25",
       "seed_trade_date": "2026-12-24",
       "benchmark": {
@@ -220,17 +220,46 @@
       "observation_status": "waiting",
       "original_condition_status": "t_minus1_postmarket",
       "auction_badge": "T-1_T_PULLBACK",
-      "auction_confirmed": false,
+      "auction_confirmed": true,
       "auction_rejected": false,
-      "auction_verdict": "PENDING(2026-12-25 09:25 竞价核验)",
-      "auction_evaluation": null,
-      "auction_reason": "开盘涨幅-5.0%~+2.0%; 盘中分时价站稳前一交易日VWAP 18.96元上方，且每30分钟窗口主动净流入（l2.active_net_yuan同口径）持续为正、l2.bid_ask_imbalance维持>=0.2，方视为分歧承接延续的支持信号",
+      "auction_verdict": "auction_confirmed",
+      "auction_evaluation": {
+        "schema": "auction-rule-evaluation/v1",
+        "status": "pass",
+        "status_label": "竞价条件满足",
+        "reason": "all_original_conditions_met",
+        "reason_label": "开盘-1.82% / 竞价额0.04亿 · auction_support_conditions_met",
+        "evaluated_at": "2026-12-25T09:28:47.741970+08:00",
+        "source_data_at": "2026-12-25T09:28:32+08:00",
+        "source_id": "TENCENT_QUOTE",
+        "open_price": 18.88,
+        "open_change_pct": -1.82,
+        "turnover_yi": 0.0382,
+        "rows": [
+          {
+            "condition_id": "auction_open_pct",
+            "label": "09:25 开盘涨幅 [-5.0%, +2.0%]",
+            "status": "pass",
+            "observed": "-1.82%",
+            "threshold": "[-5.0%, +2.0%]"
+          }
+        ],
+        "counts": {
+          "pass": 1,
+          "fail": 0,
+          "missing": 0,
+          "pending": 0
+        }
+      },
+      "auction_reason": "auction_support_conditions_met",
       "cycle_position": "T-1(2026-12-24盘后定案) -> T=2026-12-25 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
       "exit_rule_T1": "Exit 8: 若T日(2026-12-25)涨停封死则T+1开盘/冲高兑现观察；若未封死，取消*0.97盘中窄止损，改为T+1收盘/14:55动能退出观察；另因本股l2_t1_pending=true，T+1逐笔补采到位前所有锚点仅为观察记录，不构成任何交易动作（signal_boundary=not_a_trading_signal）。",
       "origin_batch_id": "20261224-dual-v31-t1225",
       "events": [],
       "points": [],
-      "gaps": []
+      "gaps": [],
+      "premarket_alert_badges": [],
+      "premarket_alert_critical": false
     },
     {
       "code": "605133.SH",
@@ -352,5 +381,10 @@
       "close_review_summary": "605133.SH 嵘泰股份 [T_PULLBACK] 收盘27.94（+5.51%），开盘+2.19%（开收+3.25%），最大浮盈+8.61%。",
       "observation_1455_note": "14:55/收盘观察：现价27.94（+5.51%），高28.76/低26.59，对比T-1均价26.17"
     }
-  ]
+  ],
+  "premarket_fast_check": {
+    "checked_at": "2026-12-25T08:30:03+08:00",
+    "status": "clean",
+    "critical_alert_count": 0
+  }
 }
