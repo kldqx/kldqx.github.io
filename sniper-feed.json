@@ -6,84 +6,42 @@
   "status": "ready",
   "phase": "T_AUCTION_0925",
   "page": "T",
-  "generated_at": "2026-12-28T09:25:43+08:00",
-  "source_label": "2026-12-24盘后双线全链（合同 v3.10 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（横店影视，目标观察日 2026-12-25）。signal_boundary=not_a_trading_signal",
-  "seed_date": "2026-12-24",
-  "run_id": "20261224-dual-v31-t1225",
-  "target_trade_date": "2026-12-25",
+  "generated_at": "2026-12-29T09:28:49+08:00",
+  "source_label": "2026-12-28盘后双线全链（合同 v3.11 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-29）。signal_boundary=not_a_trading_signal",
+  "seed_date": "2026-12-28",
+  "run_id": "20261228-dual-v31-t1229",
+  "target_trade_date": "2026-12-29",
   "manual_watch_revision": 0,
   "handoff": {
-    "batch_id": "20261224-dual-v31-t1225",
-    "research_date": "2026-12-24",
-    "target_trade_date": "2026-12-25",
+    "batch_id": "20261228-dual-v31-t1229",
+    "research_date": "2026-12-28",
+    "target_trade_date": "2026-12-29",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "released_observation",
+    "status": "held_not_released",
     "monitoring_handoff": false,
-    "qa_completed_at": "2026-12-24T21:41:21+08:00"
+    "qa_completed_at": "2026-12-29T00:37:07+08:00"
   },
   "lines": {
     "T_PULLBACK": {
-      "run_id": "20261224-postmarket-v37",
-      "status": "released_observation",
-      "release_status": "released_observation",
-      "research_status": "completed",
+      "run_id": "20261228-postmarket-v37",
+      "status": "held_not_released",
+      "release_status": "held_not_released",
+      "research_status": "empty_input_pool",
       "precheck_status": "passed",
-      "card_count": 1,
-      "released_count": 1,
+      "card_count": 0,
+      "released_count": 0,
       "held_count": 0,
       "withdrawn_count": 0,
       "held_candidates": [],
-      "released_cards": [
-        {
-          "code": "603103.SH",
-          "name": "横店影视",
-          "line": "T_PULLBACK",
-          "status": "released_observation",
-          "card": "runtime/runs/20261224-postmarket-v37/research_cards_20261225.json",
-          "card_sha256": "b89630c72ccc4a32b3d09fbd2a416ecb0a4a453184ddcf717ae613da0fa48c94",
-          "tier_level": "T2_CAPACITY",
-          "l0_regime": {
-            "regime": "DEFENSIVE_WEAK",
-            "medium_regime": "BULL_MID",
-            "zz500_close_vs_ma20": 0.661,
-            "zz500_ret_20": 6.0982,
-            "up_ratio_ma10": 0.466854,
-            "spoon": 0.416667,
-            "up_ratio": 0.521197,
-            "amt_vs_ma5": 0.8809,
-            "prev_lu_oc": -0.0299,
-            "seal_rate": null,
-            "seal_rate_gap": "closing_limit_summary_missing",
-            "exogenous_pulse": false
-          },
-          "l2_t1_pending": true,
-          "seat_intel": null,
-          "l2_mother": {
-            "max_m_wan": 195.2,
-            "eq_reg": 0.251,
-            "cancel_r": 0.0
-          },
-          "l2_seat_fp": {
-            "style": "RETAIL_LASA_ANALOG",
-            "source": "inferred_from_l2_microstructure",
-            "lhb_confirmed": false
-          },
-          "risk_badges": [
-            "L2_FP_RETAIL_LASA_ANALOG"
-          ]
-        }
-      ],
+      "released_cards": [],
       "qa": {
-        "path": "runtime/qa/postclose-qa-20261224-t_pullback.json",
-        "bytes": 15082,
-        "sha256": "f6e804fe7602a8f419baf03a4d0ce3312ac3610d287724a4b084921795e7ffcd",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 1 张观察卡，暂扣/剔除 0 张。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
-      "run_id": "20261224-t_first_board",
+      "run_id": "20261228-t_first_board",
       "status": "held_not_released",
       "release_status": "held_not_released",
       "research_status": "paused_by_user",
@@ -101,47 +59,8 @@
       "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
     }
   },
-  "released_count": 1,
-  "released_cards": [
-    {
-      "code": "603103.SH",
-      "name": "横店影视",
-      "line": "T_PULLBACK",
-      "status": "released_observation",
-      "card": "runtime/runs/20261224-postmarket-v37/research_cards_20261225.json",
-      "card_sha256": "b89630c72ccc4a32b3d09fbd2a416ecb0a4a453184ddcf717ae613da0fa48c94",
-      "tier_level": "T2_CAPACITY",
-      "l0_regime": {
-        "regime": "DEFENSIVE_WEAK",
-        "medium_regime": "BULL_MID",
-        "zz500_close_vs_ma20": 0.661,
-        "zz500_ret_20": 6.0982,
-        "up_ratio_ma10": 0.466854,
-        "spoon": 0.416667,
-        "up_ratio": 0.521197,
-        "amt_vs_ma5": 0.8809,
-        "prev_lu_oc": -0.0299,
-        "seal_rate": null,
-        "seal_rate_gap": "closing_limit_summary_missing",
-        "exogenous_pulse": false
-      },
-      "l2_t1_pending": true,
-      "seat_intel": null,
-      "l2_mother": {
-        "max_m_wan": 195.2,
-        "eq_reg": 0.251,
-        "cancel_r": 0.0
-      },
-      "l2_seat_fp": {
-        "style": "RETAIL_LASA_ANALOG",
-        "source": "inferred_from_l2_microstructure",
-        "lhb_confirmed": false
-      },
-      "risk_badges": [
-        "L2_FP_RETAIL_LASA_ANALOG"
-      ]
-    }
-  ],
+  "released_count": 0,
+  "released_cards": [],
   "stocks": [
     {
       "code": "603103.SH",
@@ -149,7 +68,7 @@
       "phase": "T-1_POSTMARKET",
       "line": "T_PULLBACK",
       "research_line": "T_PULLBACK",
-      "status": "released_observation",
+      "status": "prior_batch_observation",
       "signal_boundary": "not_a_trading_signal",
       "tier_level": "T2_CAPACITY",
       "l0_regime": {
@@ -385,7 +304,7 @@
     }
   ],
   "premarket_fast_check": {
-    "checked_at": "2026-12-28T08:30:06+08:00",
+    "checked_at": "2026-12-29T08:30:07+08:00",
     "status": "clean",
     "critical_alert_count": 0
   }
