@@ -4,44 +4,84 @@
   "workspace_id": "01c9c9660c33cf342a49a83a7c76311f2afa1a00a4fed72b827d9db7c027beaf",
   "mode": "live",
   "status": "ready",
-  "phase": "T_AUCTION_0925",
+  "phase": "T-1_POSTMARKET",
   "page": "T",
-  "generated_at": "2026-12-29T09:28:49+08:00",
-  "source_label": "2026-12-28盘后双线全链（合同 v3.11 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 0 张观察卡（0张放行，目标观察日 2026-12-29）。signal_boundary=not_a_trading_signal",
-  "seed_date": "2026-12-28",
-  "run_id": "20261228-dual-v31-t1229",
-  "target_trade_date": "2026-12-29",
+  "generated_at": "2026-12-29T22:42:34+08:00",
+  "source_label": "2026-12-29盘后双线全链（合同 v3.11 + V38.9，Mistral 5 Flash 前脑 + NVIDIA 3.5 逐卡独审）：放行 1 张观察卡（瑞斯康达，目标观察日 2026-12-30）。signal_boundary=not_a_trading_signal",
+  "seed_date": "2026-12-29",
+  "run_id": "20261229-dual-v31-t1230",
+  "target_trade_date": "2026-12-30",
   "manual_watch_revision": 0,
   "handoff": {
-    "batch_id": "20261228-dual-v31-t1229",
-    "research_date": "2026-12-28",
-    "target_trade_date": "2026-12-29",
+    "batch_id": "20261229-dual-v31-t1230",
+    "research_date": "2026-12-29",
+    "target_trade_date": "2026-12-30",
     "research_line": "T_PULLBACK+T_FIRST_BOARD",
-    "status": "held_not_released",
-    "monitoring_handoff": false,
-    "qa_completed_at": "2026-12-29T00:37:07+08:00"
+    "status": "released_observation",
+    "monitoring_handoff": true,
+    "qa_completed_at": "2026-12-29T22:42:34+08:00"
   },
   "lines": {
     "T_PULLBACK": {
-      "run_id": "20261228-postmarket-v37",
-      "status": "held_not_released",
-      "release_status": "held_not_released",
-      "research_status": "empty_input_pool",
+      "run_id": "20261229-postmarket-v37",
+      "status": "released_observation",
+      "release_status": "released_observation",
+      "research_status": "completed",
       "precheck_status": "passed",
-      "card_count": 0,
-      "released_count": 0,
+      "card_count": 1,
+      "released_count": 1,
       "held_count": 0,
       "withdrawn_count": 0,
       "held_candidates": [],
-      "released_cards": [],
+      "released_cards": [
+        {
+          "code": "603803.SH",
+          "name": "瑞斯康达",
+          "line": "T_PULLBACK",
+          "status": "released_observation",
+          "card": "runtime/runs/20261229-postmarket-v37/research_cards_20261230.json",
+          "card_sha256": "69293895ee488006b20f164c6fec56b411ef398db20ef6f40fb3969895ba35db",
+          "tier_level": "T2_CAPACITY",
+          "l0_regime": {
+            "regime": "NEUTRAL_ROTATION",
+            "medium_regime": "NEUTRAL_MID",
+            "zz500_close_vs_ma20": 0.661,
+            "zz500_ret_20": 6.0982,
+            "up_ratio_ma10": 0.365317,
+            "spoon": 0.5,
+            "up_ratio": 0.634969,
+            "amt_vs_ma5": 0.9236,
+            "prev_lu_oc": 1.8558,
+            "seal_rate": null,
+            "seal_rate_gap": "closing_limit_summary_missing",
+            "exogenous_pulse": false
+          },
+          "l2_t1_pending": false,
+          "seat_intel": null,
+          "l2_mother": {
+            "max_m_wan": 2381.3,
+            "eq_reg": null,
+            "cancel_r": null
+          },
+          "l2_seat_fp": {
+            "style": "HOTMONEY_IGNITE_ANALOG",
+            "source": "inferred_from_l2_microstructure",
+            "lhb_confirmed": false
+          },
+          "risk_badges": []
+        }
+      ],
       "qa": {
+        "path": "runtime/qa/postclose-qa-20261229-t_pullback.json",
+        "bytes": 9939,
+        "sha256": "f5141059b8e0c7c0e74822eb36df3548c270b1078762237d36a4b0c4d9086eb9",
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
+      "reason": "本线放行 1 张观察卡，暂扣/剔除 0 张。"
     },
     "T_FIRST_BOARD": {
-      "run_id": "20261228-t_first_board",
+      "run_id": "20261229-t_first_board",
       "status": "held_not_released",
       "release_status": "held_not_released",
       "research_status": "paused_by_user",
@@ -56,12 +96,137 @@
         "status": "completed",
         "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
       },
-      "reason": "09:25首板快车道放行 0 张观察卡（0张放行）。"
+      "reason": "本线放行 0 张观察卡，暂扣/剔除 0 张。"
     }
   },
-  "released_count": 0,
-  "released_cards": [],
+  "released_count": 1,
+  "released_cards": [
+    {
+      "code": "603803.SH",
+      "name": "瑞斯康达",
+      "line": "T_PULLBACK",
+      "status": "released_observation",
+      "card": "runtime/runs/20261229-postmarket-v37/research_cards_20261230.json",
+      "card_sha256": "69293895ee488006b20f164c6fec56b411ef398db20ef6f40fb3969895ba35db",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "medium_regime": "NEUTRAL_MID",
+        "zz500_close_vs_ma20": 0.661,
+        "zz500_ret_20": 6.0982,
+        "up_ratio_ma10": 0.365317,
+        "spoon": 0.5,
+        "up_ratio": 0.634969,
+        "amt_vs_ma5": 0.9236,
+        "prev_lu_oc": 1.8558,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": {
+        "max_m_wan": 2381.3,
+        "eq_reg": null,
+        "cancel_r": null
+      },
+      "l2_seat_fp": {
+        "style": "HOTMONEY_IGNITE_ANALOG",
+        "source": "inferred_from_l2_microstructure",
+        "lhb_confirmed": false
+      },
+      "risk_badges": []
+    }
+  ],
   "stocks": [
+    {
+      "code": "603803.SH",
+      "name": "瑞斯康达",
+      "phase": "T-1_POSTMARKET",
+      "line": "T_PULLBACK",
+      "research_line": "T_PULLBACK",
+      "status": "released_observation",
+      "signal_boundary": "not_a_trading_signal",
+      "tier_level": "T2_CAPACITY",
+      "l0_regime": {
+        "regime": "NEUTRAL_ROTATION",
+        "medium_regime": "NEUTRAL_MID",
+        "zz500_close_vs_ma20": 0.661,
+        "zz500_ret_20": 6.0982,
+        "up_ratio_ma10": 0.365317,
+        "spoon": 0.5,
+        "up_ratio": 0.634969,
+        "amt_vs_ma5": 0.9236,
+        "prev_lu_oc": 1.8558,
+        "seal_rate": null,
+        "seal_rate_gap": "closing_limit_summary_missing",
+        "exogenous_pulse": false
+      },
+      "l2_t1_pending": false,
+      "seat_intel": null,
+      "l2_mother": {
+        "max_m_wan": 2381.3,
+        "eq_reg": null,
+        "cancel_r": null
+      },
+      "risk_badges": [],
+      "price": 8.25,
+      "change_pct": 5.63,
+      "turnover_yi": 2.8475,
+      "turnover_rate": 8.15,
+      "vwap": 8.2,
+      "vwap_deviation_pct": 0.61,
+      "source_data_at": "2026-12-29T15:00:00+08:00",
+      "observed_at": "2026-12-29T22:42:34+08:00",
+      "target_trade_date": "2026-12-30",
+      "seed_trade_date": "2026-12-29",
+      "benchmark": {
+        "desc": "[TRACK_B_DIVERGENCE_ABSORB] V38.9实测：price_flow.net_wan=4602.98万真实主动净流入、tail_wan=84.73万尾盘正承接、close 8.25>vwap 8.20形成VWAP支撑、v38_factors.vol_r=1.61放量、amt_r=1.59；所属板块BK1128 sector_qualified=true且sector_rel_strength_3d=1.355，V38.9中sector.relative",
+        "target_open_pct": [
+          -5.0,
+          2.0
+        ]
+      },
+      "original_conditions": {
+        "trade_date": "2026-12-30",
+        "deadline_at": "2026-12-30T09:30:00+08:00",
+        "support_conditions": [
+          "开盘涨幅-5.0%~+2.0%",
+          "T日盘中站稳VWAP 8.20元且主动净流入持续为正",
+          "T日量比vol_r维持>=1.0不缩量（参照T-1实测1.61）"
+        ],
+        "invalidation_conditions": [
+          "开盘涨幅<-5.0%",
+          "开盘涨幅>+2.0%",
+          "T日收盘跌破8.20元VWAP或量比<0.8失效"
+        ],
+        "on_reliable_invalidation": "Exit 8: T日涨幅5.63%未涨停封死，故T+1以14:55动能与0.97×VWAP（≈7.95元）为退出锚，跌破则T+1收盘退出观察"
+      },
+      "hypothesis": "[TRACK_B_DIVERGENCE_ABSORB] V38.9实测：price_flow.net_wan=4602.98万真实主动净流入、tail_wan=84.73万尾盘正承接、close 8.25>vwap 8.20形成VWAP支撑、v38_factors.vol_r=1.61放量、amt_r=1.59；所属板块BK1128 sector_qualified=true且sector_rel_strength_3d=1.355，V38.9中sector.relative_strength因子validated（spearman_ic=0.34809，quintile_spread_pct=5.4641）。本池仅1股，TRACK_B_DIVERGENCE_ABSORB通道独立择优胜出，符合优先Track B规则；peers=[]，同板块横向对比为gap。 | T-1序列[vol_r=1.61, net_wan=4602.98, tail_wan=0.64]显示放量分歧后真实资金承接（l2_mother.max_m_wan=2381.3万大单存在），若T日09:25竞价温和且盘中站稳VWAP 8.20元、主动净流入延续，则T+1存在短线惯性溢价的多日量价承接假说（observe-only假设，非交易指令）。",
+      "risk_reason": "l2逐笔文件缺失（missing_venvoo_trade_file）导致l2.active_net_yuan无法核验；l0_regime=NEUTRAL_ROTATION下amt_vs_ma5=0.92量能低于5日均线，尾盘tail_wan仅84.73万承接偏弱，且peers=[]无法完成同板块横向对比，sector_rel_strength_3d=1.355仅为3日窗口易失效。",
+      "qa_verdict": "accepted",
+      "qa_reason": "Mistral 5 Flash 前脑推选 + NVIDIA 3.5 逐卡三支柱独审通过",
+      "adversarial_verdict": "NVIDIA 3.5 独审通过",
+      "buy_permission": false,
+      "recommendation": "observe_candidate",
+      "monitoring_eligible": true,
+      "monitoring_status": "ready",
+      "observation_eligible": true,
+      "observation_status": "waiting",
+      "original_condition_status": "t_minus1_postmarket",
+      "auction_badge": "T-1_T_PULLBACK",
+      "auction_confirmed": false,
+      "auction_rejected": false,
+      "auction_verdict": "PENDING(2026-12-30 09:25 竞价核验)",
+      "auction_evaluation": null,
+      "auction_reason": "开盘涨幅-5.0%~+2.0%; T日盘中站稳VWAP 8.20元且主动净流入持续为正; T日量比vol_r维持>=1.0不缩量（参照T-1实测1.61）",
+      "cycle_position": "T-1(2026-12-29盘后定案) -> T=2026-12-30 09:25竞价核验 -> Exit 8(T+1收盘/14:55动能退出观察，去0.97窄止损)",
+      "exit_rule_T1": "Exit 8: T日涨幅5.63%未涨停封死，故T+1以14:55动能与0.97×VWAP（≈7.95元）为退出锚，跌破则T+1收盘退出观察",
+      "origin_batch_id": "20261229-dual-v31-t1230",
+      "events": [],
+      "points": [],
+      "gaps": []
+    },
     {
       "code": "603103.SH",
       "name": "横店影视",
@@ -302,10 +467,5 @@
       "close_review_summary": "605133.SH 嵘泰股份 [T_PULLBACK] 收盘27.94（+5.51%），开盘+2.19%（开收+3.25%），最大浮盈+8.61%。",
       "observation_1455_note": "14:55/收盘观察：现价27.94（+5.51%），高28.76/低26.59，对比T-1均价26.17"
     }
-  ],
-  "premarket_fast_check": {
-    "checked_at": "2026-12-29T08:30:07+08:00",
-    "status": "clean",
-    "critical_alert_count": 0
-  }
+  ]
 }
